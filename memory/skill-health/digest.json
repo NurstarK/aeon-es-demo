@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-11-27T14:21:00Z",
+  "last_analyzed": "2026-11-28T14:09:02Z",
   "quality_score": 4,
-  "assessment": "Well-structured, dated digest with linked sources and honest hedging on unverified items (ePrint attribution, Sky News fetch); the specific claims could not be checked here, and a few references (Cybersteward, MonsterCloud, the llama.cpp fork) lack links or detail.",
+  "assessment": "Well-structured digest on its topic with a TL;DR, sourced items, and per-item action notes, and it hedges where appropriate (e.g., downloads are not unique victims; the DeepCrossAttention claim is marked unverified). Specifics (URLs, commit hash, issue number, counts) could not be checked from here, but nothing reads as invented.",
   "flags": [],
-  "avg_score": 3,
+  "avg_score": 3.25,
   "history": [
     {
       "date": "2026-11-26",
@@ -22,6 +22,12 @@
       "date": "2026-11-27",
       "score": 4,
       "ts": "2026-11-27T14:21:00Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-11-28",
+      "score": 4,
+      "ts": "2026-11-28T14:09:02Z",
       "harness": "claude"
     }
   ]

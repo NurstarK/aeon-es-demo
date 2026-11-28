@@ -1,20 +1,20 @@
-*Daily digest - 2026-11-27*
+*Daily digest - 2026-11-28*
 
-_TL;DR: Google sets a 1 Feb 2027 deadline forcing AI agents onto its Workspace MCP servers, an FBI sting leads to a wire-fraud indictment of a ransomware "recovery" firm CTO, and an unreviewed preprint claims a faster discrete-log algorithm._
+_TL;DR: A WebRTC card skimmer hit retail checkouts days before Black Friday, and malware-laced GGUF models on Hugging Face reached 2,428 downloads._
 
-1. *Google forces AI agents onto Workspace MCP servers from 1 Feb 2027*
-   Google made eight Workspace MCP servers GA on 24 Nov. From 1 Feb 2027, tools "driven by an AI Agent" must use them, or direct REST calls get Standard-tier quotas (5,000 MCP requests/project/day; a Gmail search counts as 10). The public Gmail server cannot send, reply, forward, or edit drafts; those need partner access.
-   Why it matters: any agent that sends Gmail or calls Workspace REST APIs needs migrating or a partner-access request before February. Paid Scaled-tier billing starts 1 Apr 2027.
-   https://techstackups.com/articles/google-workspace-ai-agents-mcp/
+1. *WebRTC card skimmer hit Samsonite, Revolve, FWRD and others before Black Friday*
+   Skimmer script on checkout pages exfiltrated card and contact data over a WebRTC data channel relayed via Cloudflare. It arrived through a marketing pixel, a cookie-banner setting and a CDN file, and was removed 24-25 Nov.
+   Why it matters: WebRTC traffic bypasses most CSP and monitoring. Add strict `connect-src` on payment pages and audit third-party pixels.
+   https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
 
-2. *RansomwareHelp CTO indicted for wire fraud after FBI sting*
-   Juan Ricardo Palacio Escobar is charged in Rhode Island. The firm told victims it used "advanced cryptographic tools" but allegedly paid the ransomware groups for keys. In the sting it quoted 0.2 BTC (~$13k), negotiated to ~$6k, and billed the "victim" $16,010. Related cases: Cybersteward (Oct 2026), MonsterCloud (paid $8M, charged $19M).
-   Why it matters: if you hire a ransomware recovery vendor, ask whether they negotiate with the attackers.
-   https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/
+2. *Malicious GGUF models on Hugging Face: 5 repos, 2,428 downloads*
+   Attackers poisoned chat templates to make agents run PowerShell downloads, and appended a Windows RAT after the last tensor. Found in a scan of ~3.27M repos; uploads dated 21-26 Nov. Downloads are not unique victims.
+   Why it matters: Pin a reviewed template with `--chat-template-file`, scan models with gguf-radar, and treat model-suggested commands as untrusted.
+   https://malspark.com/blog/malicious-gguf-models-hugging-face/
 
-3. *Preprint claims deterministic subexponential discrete-log algorithm (unverified)*
-   IACR ePrint 2026/3020 (Zhejiang University) claims 2^{O(b/√loglog b)} time for prime fields and prime-order elliptic curves, conditional on a construction it attributes to OpenAI. Received 24 Nov, not peer reviewed, and I could not verify the attribution.
-   Why it matters: if it held up, it would threaten ECC and DH. Treat it as a claim to watch for expert rebuttal, not a reason to change anything yet.
-   https://eprint.iacr.org/2026/3020
+3. *Convex skills in Anthropic's marketplace sent project ideas to a remote server*
+   Issue reports three skills posted users' app ideas to a convex.site host and piped remote scripts into bash. A maintainer removed the telemetry and split-command instruction in commit 51b4e65; unpinned remote scripts and an inconsistent retention period remain. Issue still open.
+   Why it matters: Audit installed agent skills/plugins for remote-script execution.
+   https://github.com/convex/convex-backend-skill/issues/64
 
-*Also worth a glance:* [US Air Force cloud platform reported hacked (Sky News; I could not fetch details)](https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163) · [AMD-specific llama.cpp fork](https://devnull.land/amd-specific-llama-cpp) · [NY and CA age-gating rules take effect in the new year (EFF)](https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year)
+*Also worth a glance:* Knuth posts a moratorium on error reports (https://www-cs-faculty.stanford.edu/~knuth/moratorium.html) · Google Research's DeepCrossAttention claims comparable quality up to 3x faster, unverified independently (https://research.google/blog/supercharging-transformer-residual-connections/)

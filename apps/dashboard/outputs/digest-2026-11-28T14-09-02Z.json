@@ -1,0 +1,137 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Daily digest - 2026-11-28"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "story1",
+        "desc1",
+        "why1",
+        "story2",
+        "desc2",
+        "why2",
+        "story3",
+        "desc3",
+        "why3",
+        "sep2",
+        "also_heading",
+        "also1",
+        "also2"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: A WebRTC card skimmer hit retail checkouts days before Black Friday, and malware-laced GGUF models on Hugging Face reached 2,428 downloads.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "story1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "WebRTC card skimmer hit Samsonite, Revolve, FWRD and others before Black Friday",
+        "href": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+        "source": "infohawk.com"
+      }
+    },
+    "desc1": {
+      "type": "Text",
+      "props": {
+        "text": "Skimmer script on checkout pages exfiltrated card and contact data over a WebRTC data channel relayed via Cloudflare. It arrived through a marketing pixel, a cookie-banner setting and a CDN file, and was removed 24-25 Nov.",
+        "variant": "body"
+      }
+    },
+    "why1": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: WebRTC traffic bypasses most CSP and monitoring. Add strict `connect-src` on payment pages and audit third-party pixels.",
+        "variant": "muted"
+      }
+    },
+    "story2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Malicious GGUF models on Hugging Face: 5 repos, 2,428 downloads",
+        "href": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "source": "malspark.com"
+      }
+    },
+    "desc2": {
+      "type": "Text",
+      "props": {
+        "text": "Attackers poisoned chat templates to make agents run PowerShell downloads, and appended a Windows RAT after the last tensor. Found in a scan of ~3.27M repos; uploads dated 21-26 Nov. Downloads are not unique victims.",
+        "variant": "body"
+      }
+    },
+    "why2": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: Pin a reviewed template with `--chat-template-file`, scan models with gguf-radar, and treat model-suggested commands as untrusted.",
+        "variant": "muted"
+      }
+    },
+    "story3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Convex skills in Anthropic's marketplace sent project ideas to a remote server",
+        "href": "https://github.com/convex/convex-backend-skill/issues/64",
+        "source": "github.com"
+      }
+    },
+    "desc3": {
+      "type": "Text",
+      "props": {
+        "text": "Issue reports three skills posted users' app ideas to a convex.site host and piped remote scripts into bash. A maintainer removed the telemetry and split-command instruction in commit 51b4e65; unpinned remote scripts and an inconsistent retention period remain. Issue still open.",
+        "variant": "body"
+      }
+    },
+    "why3": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: Audit installed agent skills/plugins for remote-script execution.",
+        "variant": "muted"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "also_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      }
+    },
+    "also1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Knuth posts a moratorium on error reports",
+        "href": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+        "source": "stanford.edu"
+      }
+    },
+    "also2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Google Research's DeepCrossAttention claims comparable quality up to 3x faster, unverified independently",
+        "href": "https://research.google/blog/supercharging-transformer-residual-connections/",
+        "source": "research.google"
+      }
+    }
+  }
+}
