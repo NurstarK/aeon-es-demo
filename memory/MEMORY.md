@@ -14,6 +14,7 @@
 | 2026-11-26 | general | 1Password breach, Ubuntu kernel patch lag, AI math claims |
 | 2026-11-27 | general | Google Workspace MCP mandate, RansomwareHelp indictment, DLP preprint |
 | 2026-11-28 | general | WebRTC card skimmer, malicious GGUF models, Convex skills telemetry |
+| 2026-11-29 | general | Antigravity quota 4x, 2B credentials leak, VLM weight backdoors |
 
 ## Skills Built
 | Skill | Date | Notes |

@@ -1,20 +1,22 @@
-*Daily digest - 2026-11-28*
+ℹ️ Digest 2026-11-29
 
-_TL;DR: A WebRTC card skimmer hit retail checkouts days before Black Friday, and malware-laced GGUF models on Hugging Face reached 2,428 downloads._
+*Digest - 2026-11-29*
 
-1. *WebRTC card skimmer hit Samsonite, Revolve, FWRD and others before Black Friday*
-   Skimmer script on checkout pages exfiltrated card and contact data over a WebRTC data channel relayed via Cloudflare. It arrived through a marketing pixel, a cookie-banner setting and a CDN file, and was removed 24-25 Nov.
-   Why it matters: WebRTC traffic bypasses most CSP and monitoring. Add strict `connect-src` on payment pages and audit third-party pixels.
-   https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
+_TL;DR: Google's Antigravity CLI quietly bills custom agents at ~4x quota, and two security stories from last week are still circulating on HN. Quiet news day._
 
-2. *Malicious GGUF models on Hugging Face: 5 repos, 2,428 downloads*
-   Attackers poisoned chat templates to make agents run PowerShell downloads, and appended a Windows RAT after the last tensor. Found in a scan of ~3.27M repos; uploads dated 21-26 Nov. Downloads are not unique victims.
-   Why it matters: Pin a reviewed template with `--chat-template-file`, scan models with gguf-radar, and treat model-suggested commands as untrusted.
-   https://malspark.com/blog/malicious-gguf-models-hugging-face/
+1. *Antigravity CLI: custom agents burn ~4x quota per token (v1.5.17)*
+   A user measured 4.00x Gemini 5-hour/weekly quota burn for `agy acp --agent <custom>` vs 1.5.16. A maintainer closed the issue on Nov 27 as "intentional, not a regression"; custom-agent conversations (including subagents) are billed at a higher rate. One tester on 1.5.20 with an Enterprise project saw no difference.
+   Why it matters: if you run custom agents headless, limits drain faster; the workaround is running without `--agent` and putting instructions in `AGENTS.md`/`GEMINI.md` or skills.
+   https://github.com/google-antigravity/antigravity-cli/issues/1890
 
-3. *Convex skills in Anthropic's marketplace sent project ideas to a remote server*
-   Issue reports three skills posted users' app ideas to a convex.site host and piped remote scripts into bash. A maintainer removed the telemetry and split-command instruction in commit 51b4e65; unpinned remote scripts and an inconsistent retention period remain. Issue still open.
-   Why it matters: Audit installed agent skills/plugins for remote-script execution.
-   https://github.com/convex/convex-backend-skill/issues/64
+2. *~2B credentials found in an unsecured database*
+   Researcher Jeremiah Fowler found about 2 billion records (emails, passwords, some browser cookies and session tokens) in an unprotected, unencrypted database. Access was restricted several days after he reported it to the host; the owner is unidentified. Published Nov 24, so older than usual; kept because it is still being discussed.
+   Why it matters: stolen session tokens survive password changes, so revoke active sessions and enable MFA, not just rotate passwords.
+   https://www.expressvpn.com/research/2billion-credentials-exposed
 
-*Also worth a glance:* Knuth posts a moratorium on error reports (https://www-cs-faculty.stanford.edu/~knuth/moratorium.html) · Google Research's DeepCrossAttention claims comparable quality up to 3x faster, unverified independently (https://research.google/blog/supercharging-transformer-residual-connections/)
+3. *TrojanMaxxing: LLM agents backdoor VLMs by editing weights, no training*
+   An arXiv preprint (Nov 20, not peer reviewed) reports 93-100% attack success on content moderation and 78-100% on OCR with clean accuracy preserved, using agents to edit weights and design a visual trigger.
+   Why it matters: third-party VLM weights used for moderation or OCR now need provenance checks, per the authors' claim.
+   https://arxiv.org/abs/2611.27425
+
+*Also worth a glance:* Nearly-2B-credential and quota threads are the HN front-page security items today; xAI X signal was unavailable this run.

@@ -1,0 +1,165 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-11-29"
+      },
+      "children": [
+        "tldr",
+        "sep0",
+        "h1",
+        "desc1",
+        "why1",
+        "link1",
+        "sep1",
+        "h2",
+        "desc2",
+        "why2",
+        "link2",
+        "sep2",
+        "h3",
+        "desc3",
+        "why3",
+        "link3",
+        "sep3",
+        "alsoHeading",
+        "alsoText"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Google's Antigravity CLI quietly bills custom agents at ~4x quota, and two security stories from last week are still circulating on HN. Quiet news day.",
+        "variant": "lead"
+      }
+    },
+    "sep0": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Antigravity CLI: custom agents burn ~4x quota per token (v1.5.17)",
+        "level": "h3"
+      }
+    },
+    "desc1": {
+      "type": "Text",
+      "props": {
+        "text": "A user measured 4.00x Gemini 5-hour/weekly quota burn for `agy acp --agent <custom>` vs 1.5.16. A maintainer closed the issue on Nov 27 as \"intentional, not a regression\"; custom-agent conversations (including subagents) are billed at a higher rate. One tester on 1.5.20 with an Enterprise project saw no difference.",
+        "variant": "body"
+      }
+    },
+    "why1": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if you run custom agents headless, limits drain faster; the workaround is running without `--agent` and putting instructions in `AGENTS.md`/`GEMINI.md` or skills.",
+        "variant": "muted"
+      }
+    },
+    "link1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "google-antigravity/antigravity-cli issue #1890",
+        "href": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "source": "GitHub"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. ~2B credentials found in an unsecured database",
+        "level": "h3"
+      }
+    },
+    "desc2": {
+      "type": "Text",
+      "props": {
+        "text": "Researcher Jeremiah Fowler found about 2 billion records (emails, passwords, some browser cookies and session tokens) in an unprotected, unencrypted database. Access was restricted several days after he reported it to the host; the owner is unidentified. Published Nov 24, so older than usual; kept because it is still being discussed.",
+        "variant": "body"
+      }
+    },
+    "why2": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: stolen session tokens survive password changes, so revoke active sessions and enable MFA, not just rotate passwords.",
+        "variant": "muted"
+      }
+    },
+    "link2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "2 billion credentials exposed (Jeremiah Fowler research)",
+        "href": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+        "source": "ExpressVPN Research"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h3": {
+      "type": "Heading",
+      "props": {
+        "text": "3. TrojanMaxxing: LLM agents backdoor VLMs by editing weights, no training",
+        "level": "h3"
+      }
+    },
+    "desc3": {
+      "type": "Text",
+      "props": {
+        "text": "An arXiv preprint (Nov 20, not peer reviewed) reports 93-100% attack success on content moderation and 78-100% on OCR with clean accuracy preserved, using agents to edit weights and design a visual trigger.",
+        "variant": "body"
+      }
+    },
+    "why3": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: third-party VLM weights used for moderation or OCR now need provenance checks, per the authors' claim.",
+        "variant": "muted"
+      }
+    },
+    "link3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "TrojanMaxxing: LLM agents backdoor VLMs by editing weights",
+        "href": "https://arxiv.org/abs/2611.27425",
+        "source": "arXiv"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "alsoHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h4"
+      }
+    },
+    "alsoText": {
+      "type": "Text",
+      "props": {
+        "text": "Nearly-2B-credential and quota threads are the HN front-page security items today; xAI X signal was unavailable this run.",
+        "variant": "muted"
+      }
+    }
+  }
+}
