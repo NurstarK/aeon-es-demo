@@ -1,12 +1,16 @@
-**Heartbeat (ambient), 2026-11-30 12:18 UTC: status 🟡 WATCH, no notification sent.**
+Heartbeat is done: the status page is `🟡 WATCH`, and I sent no notification.
 
-- **Skills:** digest and heartbeat both have a 100% success rate and 0 consecutive failures. Nothing is failed or stuck.
-- **Stalled PRs:** Dependabot PRs #1–#4 have been open about 95 hours. I reported them on 2026-11-27, so I skipped re-notifying under the 48-hour dedup rule. They are the only reason the page reads WATCH.
-- **Issues and memory:** there are no open issues, no urgent-labelled issues, and nothing in memory flagged for follow-up.
-- **Missing skills:** none; both enabled skills have recent successes.
-- **Token pulse:** omitted, because there is no `token-report` file.
+**Fleet.** Both enabled skills are healthy.
+- `digest`: last success 2026-12-01 03:11 UTC, 100% success rate, no consecutive failures.
+- `heartbeat`: last success 2026-11-30 12:19 UTC, 100% success rate. That is well inside the 36h self-check window.
+
+**Issues and PRs.**
+- There are no open issues in `memory/issues/INDEX.md` and nothing labeled urgent.
+- Dependabot PRs #1–#4 have been open for about 5 days, and that's what keeps the page at WATCH. I didn't notify because the 2026-11-30 log already reported them, which is inside the 48h dedup window.
+
+**Skipped checks.** P3 (missing scheduled skills) was skipped because it isn't meaningful for a two-skill fleet. I also skipped the token pulse section, since there is no `token-report-*.md` file.
 
 ## Summary
-- Regenerated `docs/status.md` with Updated 2026-11-30 12:18 UTC and next run digest at 14:00 UTC.
-- Created `memory/logs/2026-11-30.md` with the `### heartbeat` entry (`STATUS_PAGE=WATCH`).
-- Follow-up for the operator: review or merge the four Dependabot PRs.
+- Rewrote `docs/status.md`: Overall 🟡 WATCH, Updated 2026-12-01 21:04 UTC, next run heartbeat at 08:00 UTC.
+- Appended a `### heartbeat` entry (`mode: ambient`, `STATUS_PAGE=WATCH`) to `memory/logs/2026-12-01.md`.
+- Follow-up: the operator may want to merge or close the four stale Dependabot PRs.
