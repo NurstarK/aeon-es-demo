@@ -1,12 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-01T03:11:33Z",
-  "quality_score": 2,
-  "assessment": "Well-structured digest, but its headline claims (an Anthropic lattice-crypto quantum result, CVE-2026-98232, specific kernel fix versions, and multiple URLs and figures) are unsourced in the output and cannot be verified, so it caps at 2.",
-  "flags": [
-    "unverifiable_claim"
-  ],
-  "avg_score": 2.83,
+  "last_analyzed": "2026-12-01T21:05:01Z",
+  "quality_score": 3,
+  "assessment": "Legitimate same-day skip with a clear rationale and a log note; no new digest was generated or sent, so it completes the run without delivering substantive content.",
+  "flags": [],
+  "avg_score": 2.86,
   "history": [
     {
       "date": "2026-11-26",
@@ -42,6 +40,12 @@
       "date": "2026-12-01",
       "score": 2,
       "ts": "2026-12-01T03:11:33Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-01",
+      "score": 3,
+      "ts": "2026-12-01T21:05:01Z",
       "harness": "claude"
     }
   ]
