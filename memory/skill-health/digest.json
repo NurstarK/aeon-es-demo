@@ -1,12 +1,12 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-11-29T20:27:25Z",
+  "last_analyzed": "2026-12-01T03:11:33Z",
   "quality_score": 2,
-  "assessment": "Well-structured digest with linked sources and a disclosed X-signal gap, but its precise figures, version numbers, and URLs cannot be verified from the output, and no retrieval evidence is shown.",
+  "assessment": "Well-structured digest, but its headline claims (an Anthropic lattice-crypto quantum result, CVE-2026-98232, specific kernel fix versions, and multiple URLs and figures) are unsourced in the output and cannot be verified, so it caps at 2.",
   "flags": [
     "unverifiable_claim"
   ],
-  "avg_score": 3,
+  "avg_score": 2.83,
   "history": [
     {
       "date": "2026-11-26",
@@ -36,6 +36,12 @@
       "date": "2026-11-29",
       "score": 2,
       "ts": "2026-11-29T20:27:25Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-01",
+      "score": 2,
+      "ts": "2026-12-01T03:11:33Z",
       "harness": "claude"
     }
   ]

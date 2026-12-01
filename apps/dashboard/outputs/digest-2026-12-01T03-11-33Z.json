@@ -1,0 +1,177 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-01"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "h_item1",
+        "t1",
+        "t1_why",
+        "s1a",
+        "s1b",
+        "sep2",
+        "h_item2",
+        "badge_cve",
+        "t2",
+        "alert2",
+        "s2",
+        "sep3",
+        "h_also",
+        "s_nv",
+        "t_nv_note",
+        "s_dario",
+        "sep4",
+        "thin"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Anthropic's lattice-cryptography results drew same-day assessments from CIRG and Cloudflare saying NIST PQC standards are not broken, and a Linux kernel USB root exploit write-up went public.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h_item1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Anthropic lattice-crypto paper: CIRG and Cloudflare say ML-KEM/ML-DSA are not compromised",
+        "level": "h3"
+      }
+    },
+    "t1": {
+      "type": "Text",
+      "props": {
+        "text": "Anthropic published a quasi-polynomial quantum algorithm against some module-lattice problems (Ring/Module-LWE). CIRG (Nov 30) calls the cost 'galactic' for the NIST parameters (n fixed at 256, rank k raised). Cloudflare says it needs billions of logical qubits and is purely theoretical.",
+        "variant": "body"
+      }
+    },
+    "t1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: no change to the PQC migration, but CIRG advises hybrids, the highest security level each application supports, and crypto-agile designs.",
+        "variant": "body"
+      }
+    },
+    "s1a": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CIRG statement on lattice-crypto paper",
+        "href": "https://cirg.org/statements/1/",
+        "source": "cirg.org"
+      }
+    },
+    "s1b": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Cloudflare: PQ is still safe",
+        "href": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "source": "blog.cloudflare.com"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h_item2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. usb2shell: CVE-2026-98232 gives root from a USB plug-in on Linux 6.5+",
+        "level": "h3"
+      }
+    },
+    "badge_cve": {
+      "type": "Badge",
+      "props": {
+        "text": "CVE-2026-98232",
+        "variant": "destructive"
+      }
+    },
+    "t2": {
+      "type": "Text",
+      "props": {
+        "text": "A stack out-of-bounds bug in SCSI `scsi_cdl_enable()` fires during the automatic device scan with no mount or login. The PoC got root on stock Debian 6.12 with KASLR. Fixed in 6.6.158, 6.12.112, 6.18.54, 7.2.8 and 7.3. The fix has been upstream since Sep 9; the full write-up is dated Nov 30.",
+        "variant": "body"
+      }
+    },
+    "alert2": {
+      "type": "Alert",
+      "props": {
+        "title": "Why it matters",
+        "message": "Any host with physical USB exposure is affected until patched. Check vendor backports, or use USBGuard / `authorized_default=0` and disable `usb-storage`/`uas` where unneeded.",
+        "type": "warning"
+      }
+    },
+    "s2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "usb2shell write-up",
+        "href": "https://usb2shell.com/",
+        "source": "usb2shell.com"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h_also": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h4"
+      }
+    },
+    "s_nv": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Nvdriver: clean-room Rust Linux driver for Nvidia GPUs",
+        "href": "https://github.com/QuixiAI/nvdriver",
+        "source": "github.com",
+        "score": "800+ points on HN"
+      }
+    },
+    "t_nv_note": {
+      "type": "Text",
+      "props": {
+        "text": "Not independently verified.",
+        "variant": "caption"
+      }
+    },
+    "s_dario": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Dario Amodei, 'We Must Pace the Frontier, Part 2'",
+        "href": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "source": "darioamodei.com"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "thin": {
+      "type": "Text",
+      "props": {
+        "text": "Thin day: only two items cleared the verification bar.",
+        "variant": "muted"
+      }
+    }
+  }
+}
