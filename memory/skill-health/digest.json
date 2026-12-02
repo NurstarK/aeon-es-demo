@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-01T21:05:01Z",
-  "quality_score": 3,
-  "assessment": "Legitimate same-day skip with a clear rationale and a log note; no new digest was generated or sent, so it completes the run without delivering substantive content.",
+  "last_analyzed": "2026-12-02T16:47:49Z",
+  "quality_score": 4,
+  "assessment": "Well-structured, substantive digest with source URLs and explicit caveats: vendor-reported benchmarks are labeled, and the NSA item is marked unverified after a 403. Specific figures can't be checked here, and the output doesn't show RSS/X sourcing or delivery.",
   "flags": [],
-  "avg_score": 2.86,
+  "avg_score": 3,
   "history": [
     {
       "date": "2026-11-26",
@@ -46,6 +46,12 @@
       "date": "2026-12-01",
       "score": 3,
       "ts": "2026-12-01T21:05:01Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-02",
+      "score": 4,
+      "ts": "2026-12-02T16:47:49Z",
       "harness": "claude"
     }
   ]

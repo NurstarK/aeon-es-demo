@@ -1,0 +1,289 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-02"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "h_ergo",
+        "ergo_p1",
+        "ergo_stats",
+        "ergo_bars",
+        "ergo_why",
+        "ergo_link",
+        "sep2",
+        "h_ty",
+        "ty_p1",
+        "ty_stats",
+        "ty_why",
+        "ty_link",
+        "sep3",
+        "h_also",
+        "nsa_alert",
+        "crypto_link",
+        "crypto_note",
+        "footer"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Amazon released an open-weights coding model and Astral shipped ty 1.0; quiet day otherwise.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h_ergo": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Amazon Ergo: open-weights agentic coding model",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "ergo_p1": {
+      "type": "Text",
+      "props": {
+        "text": "Amazon Frontier Model Research published Ergo on Dec 1. It claims first place among U.S. open-weights models on all seven coding benchmarks it reports (e.g. Terminal-Bench 4.0 46.2%, FrontierSWE v2 31.5%). On Amazon's own AI SWE benchmark it runs ~50% faster and ~10% cheaper per task ($1.41) than Kimi K3.1 Pro, though Kimi leads on DeepSWE (77.9 vs 74.2). Benchmarks are vendor-reported.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ergo_stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "st_tb",
+        "st_fswe",
+        "st_cost",
+        "st_deep"
+      ]
+    },
+    "st_tb": {
+      "type": "Stat",
+      "props": {
+        "label": "Terminal-Bench 4.0",
+        "value": "46.2%"
+      },
+      "children": []
+    },
+    "st_fswe": {
+      "type": "Stat",
+      "props": {
+        "label": "FrontierSWE v2",
+        "value": "31.5%"
+      },
+      "children": []
+    },
+    "st_cost": {
+      "type": "Stat",
+      "props": {
+        "label": "AI SWE cost per task (Ergo)",
+        "value": "$1.41",
+        "delta": "~10% cheaper than Kimi K3.1 Pro",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "st_deep": {
+      "type": "Stat",
+      "props": {
+        "label": "DeepSWE (Ergo)",
+        "value": "74.2",
+        "delta": "Kimi K3.1 Pro leads at 77.9",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "ergo_bars": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr_tb",
+        "pr_fswe"
+      ]
+    },
+    "pr_tb": {
+      "type": "Progress",
+      "props": {
+        "value": 46.2,
+        "max": 100,
+        "label": "Terminal-Bench 4.0: 46.2%"
+      },
+      "children": []
+    },
+    "pr_fswe": {
+      "type": "Progress",
+      "props": {
+        "value": 31.5,
+        "max": 100,
+        "label": "FrontierSWE v2: 31.5%"
+      },
+      "children": []
+    },
+    "ergo_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: a self-hostable option for agent and coding workloads. The page names no license, parameter count or download location, so check terms before building on it.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ergo_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Amazon Ergo: open-weights agentic coding model",
+        "href": "https://www.aboutamazon.com/amazon-ergo",
+        "source": "aboutamazon.com"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h_ty": {
+      "type": "Heading",
+      "props": {
+        "text": "2. ty 1.0: Astral's Python type checker is production-ready",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "ty_p1": {
+      "type": "Text",
+      "props": {
+        "text": "Astral declares ty stable for all users. On the typing conformance suite, false positives fell from 224 to 14 and false negatives from 405 to 13. It was the fastest checker on 16 of 18 ecosystem projects. `--add-ignore` and diagnostic baselines ease migration.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ty_stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "st_fp",
+        "st_fn",
+        "st_fast"
+      ]
+    },
+    "st_fp": {
+      "type": "Stat",
+      "props": {
+        "label": "False positives",
+        "value": "14",
+        "delta": "down from 224",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "st_fn": {
+      "type": "Stat",
+      "props": {
+        "label": "False negatives",
+        "value": "13",
+        "delta": "down from 405",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "st_fast": {
+      "type": "Stat",
+      "props": {
+        "label": "Fastest checker on ecosystem projects",
+        "value": "16 of 18"
+      },
+      "children": []
+    },
+    "ty_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if mypy or pyright is slow in your CI, ty can be trialed now, and baselines let CI flag only new errors.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ty_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ty 1.0: Astral's Python type checker is production-ready",
+        "href": "https://astral.sh/blog/ty-1.0",
+        "source": "astral.sh"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h_also": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "nsa_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Unverified report",
+        "message": "NSA reportedly advises an immediate post-quantum cryptography transition (HN front page; the NSA page returned 403 and I could not verify the wording or any deadlines)",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "crypto_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Cryptopocalypse",
+        "href": "https://www.argmin.net/p/cryptopocalypse",
+        "source": "argmin.net"
+      },
+      "children": []
+    },
+    "crypto_note": {
+      "type": "Text",
+      "props": {
+        "text": "Essay on the quantum-crypto debate, not read.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "footer": {
+      "type": "Text",
+      "props": {
+        "text": "Quiet news day; only 2 items cleared the bar.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}

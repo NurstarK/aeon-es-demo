@@ -16,6 +16,7 @@
 | 2026-11-28 | general | WebRTC card skimmer, malicious GGUF models, Convex skills telemetry |
 | 2026-11-29 | general | Antigravity quota 4x, 2B credentials leak, VLM weight backdoors |
 | 2026-12-01 | general | Lattice crypto paper, usb2shell kernel CVE, Nvdriver |
+| 2026-12-02 | general | Amazon Ergo open weights, ty 1.0, NSA PQC (unverified) |
 
 ## Skills Built
 | Skill | Date | Notes |
