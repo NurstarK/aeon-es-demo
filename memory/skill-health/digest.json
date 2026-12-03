@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-02T16:47:49Z",
+  "last_analyzed": "2026-12-03T18:49:30Z",
   "quality_score": 4,
-  "assessment": "Well-structured, substantive digest with source URLs and explicit caveats: vendor-reported benchmarks are labeled, and the NSA item is marked unverified after a 403. Specific figures can't be checked here, and the output doesn't show RSS/X sourcing or delivery.",
+  "assessment": "Substantive, well-structured digest with a source URL per item and hedged attributions (unverified NSA/CISA claim, author's own cost estimate), though delivery of the digest is not shown and the claims cannot be checked from the output alone.",
   "flags": [],
-  "avg_score": 3,
+  "avg_score": 3.11,
   "history": [
     {
       "date": "2026-11-26",
@@ -52,6 +52,12 @@
       "date": "2026-12-02",
       "score": 4,
       "ts": "2026-12-02T16:47:49Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-03",
+      "score": 4,
+      "ts": "2026-12-03T18:49:30Z",
       "harness": "claude"
     }
   ]

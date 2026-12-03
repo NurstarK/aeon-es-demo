@@ -1,17 +1,24 @@
-*Digest - 2026-12-02*
+ℹ️ Digest 2026-12-03
 
-_TL;DR: Amazon released an open-weights coding model and Astral shipped ty 1.0; quiet day otherwise._
+*Digest - 2026-12-03*
 
-1. *Amazon Ergo: open-weights agentic coding model*
-   Amazon Frontier Model Research published Ergo on Dec 1. It claims first place among U.S. open-weights models on all seven coding benchmarks it reports (e.g. Terminal-Bench 4.0 46.2%, FrontierSWE v2 31.5%). On Amazon's own AI SWE benchmark it runs ~50% faster and ~10% cheaper per task ($1.41) than Kimi K3.1 Pro, though Kimi leads on DeepSWE (77.9 vs 74.2). Benchmarks are vendor-reported.
-   Why it matters: a self-hostable option for agent and coding workloads. The page names no license, parameter count or download location, so check terms before building on it.
-   https://www.aboutamazon.com/amazon-ergo
+_TL;DR: Cloudflare pulls its post-quantum deadline from 2029 to 2027, Tailscale ships hybrid PQ handshakes by default, and a fully open 9B European model lands._
 
-2. *ty 1.0: Astral's Python type checker is production-ready*
-   Astral declares ty stable for all users. On the typing conformance suite, false positives fell from 224 to 14 and false negatives from 405 to 13. It was the fastest checker on 16 of 18 ecosystem projects. `--add-ignore` and diagnostic baselines ease migration.
-   Why it matters: if mypy or pyright is slow in your CI, ty can be trialed now, and baselines let CI flag only new errors.
-   https://astral.sh/blog/ty-1.0
+1. *Cloudflare moves full post-quantum deadline to 2027*
+   Cloudflare is pulling its target for all RSA/ECC-dependent systems from 2029 to 2027, with PQ Merkle Tree Certificates in Q1 2027 and a requirement that critical vendors adopt PQC. It says 73% of human connections already use PQ encryption and cites a joint NSA/CISA/ONCD statement (not independently verified here).
+   Why it matters: vendors in Cloudflare's chain now face a 2027 PQC deadline; check your own RSA/ECC exposure.
+   https://blog.cloudflare.com/project-quantum-leap/
 
-*Also worth a glance:* NSA reportedly advises an immediate post-quantum cryptography transition (HN front page; the NSA page returned 403 and I could not verify the wording or any deadlines) · [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse) (essay on the quantum-crypto debate, not read)
+2. *Tailscale 1.106 enables hybrid ML-KEM-768 + WireGuard by default*
+   When both peers run 1.106+, the handshake is hybrid post-quantum automatically; older peers fall back to plain WireGuard.
+   Why it matters: upgrading all nodes closes the harvest-now-decrypt-later gap on tailnet traffic with no config.
+   https://tailscale.com/blog/pqc-key-exchange
 
-_Quiet news day; only 2 items cleared the bar._
+3. *OpenEuroLLM releases Prelude 9B under Apache 2.0*
+   Dense 9B base model, ~10T tokens, 35 languages, with weights, training data, code and logs published. Not instruction-tuned yet; instruct version is in progress.
+   Why it matters: a fully reproducible multilingual base model usable commercially.
+   https://openeurollm.eu/blog/prelude-announcement
+
+4. *S3 Wormhole relays traffic via S3 to avoid cross-AZ fees*
+   Colin Percival's tool is free; the author estimates ~$5.92/hr at 10 Gbps vs ~$90/hr for direct cross-AZ transfer (author's estimate). Private preview, access by email request.
+   https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html

@@ -1,0 +1,263 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-03"
+      },
+      "children": [
+        "info",
+        "tldr",
+        "sep1",
+        "item1",
+        "sep2",
+        "item2",
+        "sep3",
+        "item3",
+        "sep4",
+        "item4"
+      ]
+    },
+    "info": {
+      "type": "Text",
+      "props": {
+        "text": "ℹ️ Digest 2026-12-03",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Cloudflare pulls its post-quantum deadline from 2029 to 2027, Tailscale ships hybrid PQ handshakes by default, and a fully open 9B European model lands.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "s1",
+        "s1_desc",
+        "s1_pq",
+        "s1_why"
+      ]
+    },
+    "s1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "1. Cloudflare moves full post-quantum deadline to 2027",
+        "href": "https://blog.cloudflare.com/project-quantum-leap/",
+        "source": "Cloudflare Blog"
+      },
+      "children": []
+    },
+    "s1_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Cloudflare is pulling its target for all RSA/ECC-dependent systems from 2029 to 2027, with PQ Merkle Tree Certificates in Q1 2027 and a requirement that critical vendors adopt PQC. It says 73% of human connections already use PQ encryption and cites a joint NSA/CISA/ONCD statement (not independently verified here).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "s1_pq": {
+      "type": "Progress",
+      "props": {
+        "value": 73,
+        "max": 100,
+        "label": "Human connections already using PQ encryption (per Cloudflare)"
+      },
+      "children": []
+    },
+    "s1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: vendors in Cloudflare's chain now face a 2027 PQC deadline; check your own RSA/ECC exposure.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "s2",
+        "s2_desc",
+        "s2_why"
+      ]
+    },
+    "s2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "2. Tailscale 1.106 enables hybrid ML-KEM-768 + WireGuard by default",
+        "href": "https://tailscale.com/blog/pqc-key-exchange",
+        "source": "Tailscale Blog"
+      },
+      "children": []
+    },
+    "s2_desc": {
+      "type": "Text",
+      "props": {
+        "text": "When both peers run 1.106+, the handshake is hybrid post-quantum automatically; older peers fall back to plain WireGuard.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "s2_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: upgrading all nodes closes the harvest-now-decrypt-later gap on tailnet traffic with no config.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "s3",
+        "s3_desc",
+        "s3_badge",
+        "s3_why"
+      ]
+    },
+    "s3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "3. OpenEuroLLM releases Prelude 9B under Apache 2.0",
+        "href": "https://openeurollm.eu/blog/prelude-announcement",
+        "source": "OpenEuroLLM"
+      },
+      "children": []
+    },
+    "s3_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Dense 9B base model, ~10T tokens, 35 languages, with weights, training data, code and logs published. Not instruction-tuned yet; instruct version is in progress.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "s3_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Apache 2.0",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "s3_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: a fully reproducible multilingual base model usable commercially.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "s4",
+        "s4_desc",
+        "s4_badge",
+        "grid4"
+      ]
+    },
+    "s4": {
+      "type": "StoryLink",
+      "props": {
+        "title": "4. S3 Wormhole relays traffic via S3 to avoid cross-AZ fees",
+        "href": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+        "source": "daemonology.net"
+      },
+      "children": []
+    },
+    "s4_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Colin Percival's tool is free; the author estimates ~$5.92/hr at 10 Gbps vs ~$90/hr for direct cross-AZ transfer (author's estimate). Private preview, access by email request.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "s4_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Private preview",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "grid4": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat_wormhole",
+        "stat_direct"
+      ]
+    },
+    "stat_wormhole": {
+      "type": "Stat",
+      "props": {
+        "label": "S3 Wormhole at 10 Gbps (author's estimate)",
+        "value": "~$5.92/hr"
+      },
+      "children": []
+    },
+    "stat_direct": {
+      "type": "Stat",
+      "props": {
+        "label": "Direct cross-AZ transfer at 10 Gbps (author's estimate)",
+        "value": "~$90/hr"
+      },
+      "children": []
+    }
+  }
+}
