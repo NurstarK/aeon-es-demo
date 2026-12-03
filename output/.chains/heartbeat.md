@@ -1,12 +1,5 @@
-**Heartbeat (ambient), 2026-12-02 16:46 UTC: 🟡 WATCH, no notification sent.**
+⚠️ Heartbeat
 
-- **Skills:** `digest` and `heartbeat` are both at a 100% success rate with 0 consecutive failures. Nothing is failed or stuck.
-- **PRs:** Dependabot PRs #2 and #3 have been open about 6 days. I reported them on 2026-11-27, so I didn't notify again. PRs #6 and #7 are about 17 hours old and not yet stalled. That is why the page reads 🟡 WATCH rather than 🟢.
-- **Issues:** There are no open issues and nothing is labeled urgent.
-- **Memory:** Nothing in `memory/MEMORY.md` is flagged for follow-up.
-- **Token pulse:** I left the section out because there are no token-report files.
-
-## Summary
-- Rewrote `docs/status.md` with the current time and the cron-state timestamps.
-- Created `memory/logs/2026-12-02.md` with the heartbeat entry (`STATUS_PAGE=WATCH`).
-- No follow-up needed beyond the operator eventually merging or closing the stale Dependabot PRs.
+🟡 STALLED: Dependabot PRs #6 (mcp-server group, 4 updates) and #7 (dashboard group, 9 updates) open ~43h, no review. (#2, #3 are ~7d old, already reported 11-27.)
+🔵 ISSUE: GitHub issue #5 "health: digest" open since 2026-11-26. It isn't tracked in memory/issues/INDEX.md, and digest is at 100% success, so it may be stale. Close it or confirm.
+Fleet: digest and heartbeat both 100%, no failures.

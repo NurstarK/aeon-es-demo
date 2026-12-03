@@ -1,0 +1,105 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat"
+      },
+      "children": [
+        "heading",
+        "sep1",
+        "stalledAlert",
+        "sep2",
+        "issueAlert",
+        "sep3",
+        "fleetHeading",
+        "fleetText",
+        "digestProgress",
+        "heartbeatProgress"
+      ]
+    },
+    "heading": {
+      "type": "Heading",
+      "props": {
+        "text": "⚠️ Heartbeat",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stalledAlert": {
+      "type": "Alert",
+      "props": {
+        "title": "🟡 STALLED",
+        "message": "Dependabot PRs #6 (mcp-server group, 4 updates) and #7 (dashboard group, 9 updates) open ~43h, no review. (#2, #3 are ~7d old, already reported 11-27.)",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "issueAlert": {
+      "type": "Alert",
+      "props": {
+        "title": "🔵 ISSUE",
+        "message": "GitHub issue #5 \"health: digest\" open since 2026-11-26. It isn't tracked in memory/issues/INDEX.md, and digest is at 100% success, so it may be stale. Close it or confirm.",
+        "type": "info"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "fleetHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fleet",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "fleetText": {
+      "type": "Text",
+      "props": {
+        "text": "Fleet: digest and heartbeat both 100%, no failures.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "digestProgress": {
+      "type": "Progress",
+      "props": {
+        "value": 100,
+        "max": 100,
+        "label": "digest"
+      },
+      "children": []
+    },
+    "heartbeatProgress": {
+      "type": "Progress",
+      "props": {
+        "value": 100,
+        "max": 100,
+        "label": "heartbeat"
+      },
+      "children": []
+    }
+  }
+}
