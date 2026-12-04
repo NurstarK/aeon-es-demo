@@ -18,6 +18,7 @@
 | 2026-12-01 | general | Lattice crypto paper, usb2shell kernel CVE, Nvdriver |
 | 2026-12-02 | general | Amazon Ergo open weights, ty 1.0, NSA PQC (unverified) |
 | 2026-12-03 | general | Cloudflare PQ 2027, Tailscale ML-KEM, Prelude 9B |
+| 2026-12-04 | general | eMudhra tiny CA keys, Thunderbird rename, Claude jailbreak claim (unverified) |
 
 ## Skills Built
 | Skill | Date | Notes |

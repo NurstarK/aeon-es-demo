@@ -1,24 +1,14 @@
-ℹ️ Digest 2026-12-03
+*Digest - 2026-12-04*
 
-*Digest - 2026-12-03*
+_TL;DR: Quiet news day: one verified WebPKI post-mortem, plus two minor items. Thin digest, nothing padded._
 
-_TL;DR: Cloudflare pulls its post-quantum deadline from 2029 to 2027, Tailscale ships hybrid PQ handshakes by default, and a fully open 9B European model lands._
+1. *eMudhra CA issuing keys were trivially small (one was the value 4)*
+   Several eMudhra intermediate certificates used p384r1 ECDSA keys with one-byte private values, so anyone could derive them and mint browser-trusted certificates. Chrome's CRLSet had already blocked the intermediates in October; Hanno Böck's Dec 3 write-up explains why his badkeys tool missed it and adds 1-byte key checks to its blocklist.
+   Why it matters: if you run key/cert linting (badkeys, paranoid_crypto), update it to catch tiny private keys.
+   https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
 
-1. *Cloudflare moves full post-quantum deadline to 2027*
-   Cloudflare is pulling its target for all RSA/ECC-dependent systems from 2029 to 2027, with PQ Merkle Tree Certificates in Q1 2027 and a requirement that critical vendors adopt PQC. It says 73% of human connections already use PQ encryption and cites a joint NSA/CISA/ONCD statement (not independently verified here).
-   Why it matters: vendors in Cloudflare's chain now face a 2027 PQC deadline; check your own RSA/ECC exposure.
-   https://blog.cloudflare.com/project-quantum-leap/
+2. *Thunderbird parent renamed Thunderbird Technologies Corporation*
+   MZLA Technologies becomes Thunderbird Technologies Corporation, covering the desktop and Android apps, Thundermail, Send and Appointment. No product changes announced.
+   https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/
 
-2. *Tailscale 1.106 enables hybrid ML-KEM-768 + WireGuard by default*
-   When both peers run 1.106+, the handshake is hybrid post-quantum automatically; older peers fall back to plain WireGuard.
-   Why it matters: upgrading all nodes closes the harvest-now-decrypt-later gap on tailnet traffic with no config.
-   https://tailscale.com/blog/pqc-key-exchange
-
-3. *OpenEuroLLM releases Prelude 9B under Apache 2.0*
-   Dense 9B base model, ~10T tokens, 35 languages, with weights, training data, code and logs published. Not instruction-tuned yet; instruct version is in progress.
-   Why it matters: a fully reproducible multilingual base model usable commercially.
-   https://openeurollm.eu/blog/prelude-announcement
-
-4. *S3 Wormhole relays traffic via S3 to avoid cross-AZ fees*
-   Colin Percival's tool is free; the author estimates ~$5.92/hr at 10 Gbps vs ~$90/hr for direct cross-AZ transfer (author's estimate). Private preview, access by email request.
-   https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html
+*Also worth a glance (unverified, single-author claims):* IEEE Spectrum guest piece alleges a "resolved" Claude jailbreak still worked days before Anthropic's IPO, no Anthropic comment included: https://spectrum.ieee.org/anthropic-ipo-security

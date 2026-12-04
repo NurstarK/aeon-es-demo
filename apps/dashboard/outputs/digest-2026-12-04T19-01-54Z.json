@@ -1,0 +1,141 @@
+{
+  "root": "digest-card",
+  "state": {},
+  "elements": {
+    "digest-card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-04"
+      },
+      "children": [
+        "tldr",
+        "sep-1",
+        "item1-heading",
+        "item1-body",
+        "item1-why",
+        "item1-link",
+        "sep-2",
+        "item2-heading",
+        "item2-body",
+        "item2-link",
+        "sep-3",
+        "unverified-alert",
+        "unverified-badge",
+        "unverified-link"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Quiet news day: one verified WebPKI post-mortem, plus two minor items. Thin digest, nothing padded.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item1-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "1. eMudhra CA issuing keys were trivially small (one was the value 4)",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "item1-body": {
+      "type": "Text",
+      "props": {
+        "text": "Several eMudhra intermediate certificates used p384r1 ECDSA keys with one-byte private values, so anyone could derive them and mint browser-trusted certificates. Chrome's CRLSet had already blocked the intermediates in October; Hanno Böck's Dec 3 write-up explains why his badkeys tool missed it and adds 1-byte key checks to its blocklist.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "item1-why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if you run key/cert linting (badkeys, paranoid_crypto), update it to catch tiny private keys.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "item1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "How I almost found the eMudhra d4 Private Key",
+        "href": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "source": "blog.hboeck.de"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item2-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Thunderbird parent renamed Thunderbird Technologies Corporation",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "item2-body": {
+      "type": "Text",
+      "props": {
+        "text": "MZLA Technologies becomes Thunderbird Technologies Corporation, covering the desktop and Android apps, Thundermail, Send and Appointment. No product changes announced.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "item2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Our next chapter: Thunderbird Technologies Corporation",
+        "href": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+        "source": "blog.thunderbird.net"
+      },
+      "children": []
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "unverified-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Also worth a glance (unverified, single-author claims)",
+        "message": "IEEE Spectrum guest piece alleges a \"resolved\" Claude jailbreak still worked days before Anthropic's IPO, no Anthropic comment included.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "unverified-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "unverified",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "unverified-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Anthropic IPO security (IEEE Spectrum guest piece)",
+        "href": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "source": "spectrum.ieee.org"
+      },
+      "children": []
+    }
+  }
+}

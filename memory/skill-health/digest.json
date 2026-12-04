@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-03T18:49:30Z",
-  "quality_score": 4,
-  "assessment": "Substantive, well-structured digest with a source URL per item and hedged attributions (unverified NSA/CISA claim, author's own cost estimate), though delivery of the digest is not shown and the claims cannot be checked from the output alone.",
+  "last_analyzed": "2026-12-04T19:01:54Z",
+  "quality_score": 3,
+  "assessment": "Completes the digest job with specific sourced items, dates, and links, and it marks the single-author IEEE claim as unverified. The specifics can't be confirmed from the output alone, and the run shows no fetch trace, so the score stays at 3 rather than higher.",
   "flags": [],
-  "avg_score": 3.11,
+  "avg_score": 3.1,
   "history": [
     {
       "date": "2026-11-26",
@@ -58,6 +58,12 @@
       "date": "2026-12-03",
       "score": 4,
       "ts": "2026-12-03T18:49:30Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-04",
+      "score": 3,
+      "ts": "2026-12-04T19:01:54Z",
       "harness": "claude"
     }
   ]
