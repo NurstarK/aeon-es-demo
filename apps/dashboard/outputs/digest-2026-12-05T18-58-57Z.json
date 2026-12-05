@@ -1,0 +1,276 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest 2026-12-05",
+        "description": "Digest - 2026-12-05"
+      },
+      "children": [
+        "main"
+      ]
+    },
+    "main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "tldr",
+        "sep_0",
+        "item_1",
+        "sep_1",
+        "item_2",
+        "sep_2",
+        "item_3",
+        "sep_3",
+        "item_4",
+        "sep_4",
+        "also_stack"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Anthropic and OpenAI say they separately found weaknesses in math underlying some deployed cryptography, and moved their own post-quantum migration to H1 2027; an actively exploited OpenEMR bug set and an encryption-liability bill headed for the NDAA round out the day.",
+        "variant": "lead"
+      }
+    },
+    "sep_0": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item_1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h_1",
+        "desc_1",
+        "why_1",
+        "link_1"
+      ]
+    },
+    "h_1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Anthropic and OpenAI: joint statement on cryptography weaknesses",
+        "level": "h3"
+      }
+    },
+    "desc_1": {
+      "type": "Text",
+      "props": {
+        "text": "Researchers at each company, testing unreleased models, separately found flaws in the mathematics of some internet-protecting cryptography. They say NIST's post-quantum standards are unaffected, it is not an immediate public threat, and methods are withheld. Both reported to the US government, which referenced the findings on Dec 2. This resolves the unverified NSA/PQC thread from 12-02 to 12-04 at the primary-source level, though the affected algorithms are not named.",
+        "variant": "body"
+      }
+    },
+    "why_1": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: both companies are pulling PQ migration forward to H1 2027, in line with Cloudflare's 2027 deadline; put PQ migration in this quarter's plan.",
+        "variant": "muted"
+      }
+    },
+    "link_1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Anthropic and OpenAI: joint statement on cryptography weaknesses",
+        "href": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "anthropic.com"
+      }
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item_2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h_2",
+        "desc_2",
+        "why_2",
+        "link_2"
+      ]
+    },
+    "h_2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. OpenEMR under active exploitation: 8 CVEs, ~1,053 attacks in 23 days",
+        "level": "h3"
+      }
+    },
+    "desc_2": {
+      "type": "Text",
+      "props": {
+        "text": "VulnCheck canaries saw attacks from 12 IPs, five CVEs exploited within 24h of assignment. The top one is SQL injection (594 events), alongside file read/write, auth bypass and command injection. None are in CISA KEV as of Nov 30. The post gives no affected or fixed versions.",
+        "variant": "body"
+      }
+    },
+    "why_2": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: OpenEMR serves an estimated 100k providers; anyone running it should update now and not wait for KEV.",
+        "variant": "muted"
+      }
+    },
+    "link_2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "OpenEMR under active exploitation: 8 CVEs, ~1,053 attacks in 23 days",
+        "href": "https://www.vulncheck.com/blog/openemr-under-siege",
+        "source": "vulncheck.com"
+      }
+    },
+    "sep_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item_3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h_3",
+        "desc_3",
+        "why_3",
+        "link_3"
+      ]
+    },
+    "h_3": {
+      "type": "Heading",
+      "props": {
+        "text": "3. OpenSSH changes ssh-keygen default from Ed25519 to ECDSA P-384",
+        "level": "h3"
+      }
+    },
+    "desc_3": {
+      "type": "Text",
+      "props": {
+        "text": "Commit by Damien Miller (OpenBSD revision dated 2026-12-03), 3 lines in ssh-keygen.c. The commit message gives no rationale.",
+        "variant": "body"
+      }
+    },
+    "why_3": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: new keys generated after upgrading will differ; pin `-t ed25519` in scripts if you depend on the old default.",
+        "variant": "muted"
+      }
+    },
+    "link_3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "OpenSSH changes ssh-keygen default from Ed25519 to ECDSA P-384",
+        "href": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "source": "github.com"
+      }
+    },
+    "sep_3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item_4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h_4",
+        "desc_4",
+        "why_4",
+        "link_4"
+      ]
+    },
+    "h_4": {
+      "type": "Heading",
+      "props": {
+        "text": "4. EFF: STOP CSAM Act may ride the NDAA vote next week",
+        "level": "h3"
+      }
+    },
+    "desc_4": {
+      "type": "Text",
+      "props": {
+        "text": "S. 1829 would allow private suits against services accused of \"facilitating\" exploitation under a recklessness standard, including encrypted messengers that cannot read content. Congress is likely to vote the week after Dec 4.",
+        "variant": "body"
+      }
+    },
+    "why_4": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: liability exposure for E2EE providers; EFF is asking that it not be attached to the NDAA.",
+        "variant": "muted"
+      }
+    },
+    "link_4": {
+      "type": "StoryLink",
+      "props": {
+        "title": "EFF: STOP CSAM Act may ride the NDAA vote next week",
+        "href": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+        "source": "eff.org"
+      }
+    },
+    "sep_4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "also_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "also_heading",
+        "also_link_1",
+        "also_link_2"
+      ]
+    },
+    "also_heading": {
+      "type": "Text",
+      "props": {
+        "text": "Also worth a glance:",
+        "variant": "lead"
+      }
+    },
+    "also_link_1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "href": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "source": "consumerrights.wiki"
+      }
+    },
+    "also_link_2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "OpenAI mcpfs MCP filesystem tools",
+        "href": "https://github.com/openai/mcpfs",
+        "source": "github.com"
+      }
+    }
+  }
+}

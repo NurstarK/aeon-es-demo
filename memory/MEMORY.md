@@ -19,6 +19,7 @@
 | 2026-12-02 | general | Amazon Ergo open weights, ty 1.0, NSA PQC (unverified) |
 | 2026-12-03 | general | Cloudflare PQ 2027, Tailscale ML-KEM, Prelude 9B |
 | 2026-12-04 | general | eMudhra tiny CA keys, Thunderbird rename, Claude jailbreak claim (unverified) |
+| 2026-12-05 | general | Anthropic/OpenAI crypto statement, OpenEMR exploitation, OpenSSH ECDSA default |
 
 ## Skills Built
 | Skill | Date | Notes |
