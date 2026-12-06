@@ -1,11 +1,13 @@
-**HEARTBEAT_OK · STATUS_PAGE=WATCH.** The fleet is healthy, and I sent no notification.
+Heartbeat finished with HEARTBEAT_OK. The status page reads 🟡 WATCH.
 
-- **Skills:** digest and heartbeat both have a 100% success rate and 0 consecutive failures. Nothing is failed or stuck. Digest last ran 2026-12-04 19:02 UTC and heartbeat 2026-12-04 09:56 UTC.
-- **PRs:** four Dependabot PRs have been open for more than 24 hours (#2, #3, #6, #7). They were already reported on 11-27 and 12-03, so I didn't re-notify.
-- **Issues:** there are no urgent GitHub issues and no open health issues. Memory has no flagged follow-ups.
-- **Status page:** the overall status is 🟡 WATCH, because of those stalled PRs. The next scheduled run is digest at 14:00 UTC.
+- **Skills:** No skill is failed or stuck. `digest` is at 11/11 successes and `heartbeat` at 10/10.
+- **PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24h. I didn't re-notify because they were already reported earlier. They are why the page is WATCH rather than OK.
+- **Issues and memory:** There are no urgent issues, no open issues, and nothing flagged in memory.
+- **Notification:** None sent.
+- **Files:** I rewrote `docs/status.md` with the 2026-12-06 08:49 UTC timestamp and added a `### heartbeat` entry to `memory/logs/2026-12-06.md`.
 
 ## Summary
-- Regenerated `docs/status.md` with the Updated line set to 2026-12-05 10:37 UTC.
-- Created `memory/logs/2026-12-05.md` with the heartbeat entry.
-- Follow-up: merge or close the four Dependabot PRs to clear the WATCH status.
+- Ran the ambient fleet check and regenerated the status page.
+- Modified `docs/status.md`.
+- Created `memory/logs/2026-12-06.md`.
+- Follow-up: the four stale Dependabot PRs still need review or merging.
