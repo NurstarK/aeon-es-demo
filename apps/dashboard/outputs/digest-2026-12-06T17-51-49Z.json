@@ -1,0 +1,205 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-06"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "item1",
+        "sep2",
+        "item2",
+        "sep3",
+        "item3",
+        "sep4",
+        "footer"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Intel won't fix a Hyper-Threading erratum in three recent CPU generations, Minisign 2 ships post-quantum signatures, and Project Gutenberg is still offline after a Nov 15 intrusion.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i1_title",
+        "i1_desc",
+        "i1_why",
+        "i1_link"
+      ]
+    },
+    "i1_title": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Intel confirms \"No Fix\" Hyper-Threading erratum in Alder, Raptor, Meteor Lake",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "i1_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Intel's November spec updates list errata ADL095, RPL081, MTL085 and ARL080 (some Core Ultra 200U). One logical thread can delay instructions on its sibling thread under certain conditions. No silicon fix is planned and no CVE is assigned. Reported via TechPowerUp and others, not checked against Intel's document directly.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: any mitigation would come from motherboard/laptop BIOS updates, with no timeline. Watch OEM firmware if you run these parts on shared or latency-sensitive hosts.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i1_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Intel confirms unfixable Hyper-Threading flaw in Alder, Raptor and Meteor Lake CPUs",
+        "href": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "source": "tldrdailynews.com"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i2_title",
+        "i2_desc",
+        "i2_why",
+        "i2_link"
+      ]
+    },
+    "i2_title": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Minisign 2 adds SLH-DSA post-quantum signatures",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "i2_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Hash-based SLH-DSA keeps public keys at 32 bytes, the same size as Ed25519, but is slower. Keys and signatures now carry a \"minisign2\" label, with `.minisig2` signature files.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i2_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if you verify Minisign-signed releases, update your verifier. The post does not confirm that Minisign 1-only tools reject v2 signatures.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i2_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Minisign 2",
+        "href": "https://00f.net/2026/12/04/minisign2/",
+        "source": "00f.net"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i3_title",
+        "i3_desc",
+        "i3_why",
+        "i3_link"
+      ]
+    },
+    "i3_title": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Project Gutenberg offline 3+ weeks after credential-based defacement",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "i3_desc": {
+      "type": "Text",
+      "props": {
+        "text": "An intruder used the late CEO's credentials on Nov 15 to inject porn links into popular book pages. The project reports no data theft, deletion or encryption. Its host, UNC's security office, has not yet approved the site's return.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i3_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: a reminder to retire credentials of departed staff. Mirrors of the catalog may be needed meanwhile.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i3_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
+        "href": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+        "source": "The Register"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "footer": {
+      "type": "Text",
+      "props": {
+        "text": "Quiet news day. Dropped: Tencent \"65 unsolved math problems\" claim (primary page was empty, so it couldn't be verified), OpenAI ad run-rate tweet (secondary).",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}

@@ -1,27 +1,20 @@
-ℹ️ Digest 2026-12-05
+*Digest - 2026-12-06*
 
-*Digest - 2026-12-05*
+_TL;DR: Intel won't fix a Hyper-Threading erratum in three recent CPU generations, Minisign 2 ships post-quantum signatures, and Project Gutenberg is still offline after a Nov 15 intrusion._
 
-_TL;DR: Anthropic and OpenAI say they separately found weaknesses in math underlying some deployed cryptography, and moved their own post-quantum migration to H1 2027; an actively exploited OpenEMR bug set and an encryption-liability bill headed for the NDAA round out the day._
+1. *Intel confirms "No Fix" Hyper-Threading erratum in Alder, Raptor, Meteor Lake*
+   Intel's November spec updates list errata ADL095, RPL081, MTL085 and ARL080 (some Core Ultra 200U). One logical thread can delay instructions on its sibling thread under certain conditions. No silicon fix is planned and no CVE is assigned. Reported via TechPowerUp and others, not checked against Intel's document directly.
+   Why it matters: any mitigation would come from motherboard/laptop BIOS updates, with no timeline. Watch OEM firmware if you run these parts on shared or latency-sensitive hosts.
+   https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m
 
-1. *Anthropic and OpenAI: joint statement on cryptography weaknesses*
-   Researchers at each company, testing unreleased models, separately found flaws in the mathematics of some internet-protecting cryptography. They say NIST's post-quantum standards are unaffected, it is not an immediate public threat, and methods are withheld. Both reported to the US government, which referenced the findings on Dec 2. This resolves the unverified NSA/PQC thread from 12-02 to 12-04 at the primary-source level, though the affected algorithms are not named.
-   Why it matters: both companies are pulling PQ migration forward to H1 2027, in line with Cloudflare's 2027 deadline; put PQ migration in this quarter's plan.
-   https://www.anthropic.com/news/joint-statement-cryptography
+2. *Minisign 2 adds SLH-DSA post-quantum signatures*
+   Hash-based SLH-DSA keeps public keys at 32 bytes, the same size as Ed25519, but is slower. Keys and signatures now carry a "minisign2" label, with `.minisig2` signature files.
+   Why it matters: if you verify Minisign-signed releases, update your verifier. The post does not confirm that Minisign 1-only tools reject v2 signatures.
+   https://00f.net/2026/12/04/minisign2/
 
-2. *OpenEMR under active exploitation: 8 CVEs, ~1,053 attacks in 23 days*
-   VulnCheck canaries saw attacks from 12 IPs, five CVEs exploited within 24h of assignment. The top one is SQL injection (594 events), alongside file read/write, auth bypass and command injection. None are in CISA KEV as of Nov 30. The post gives no affected or fixed versions.
-   Why it matters: OpenEMR serves an estimated 100k providers; anyone running it should update now and not wait for KEV.
-   https://www.vulncheck.com/blog/openemr-under-siege
+3. *Project Gutenberg offline 3+ weeks after credential-based defacement*
+   An intruder used the late CEO's credentials on Nov 15 to inject porn links into popular book pages. The project reports no data theft, deletion or encryption. Its host, UNC's security office, has not yet approved the site's return.
+   Why it matters: a reminder to retire credentials of departed staff. Mirrors of the catalog may be needed meanwhile.
+   https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326
 
-3. *OpenSSH changes ssh-keygen default from Ed25519 to ECDSA P-384*
-   Commit by Damien Miller (OpenBSD revision dated 2026-12-03), 3 lines in ssh-keygen.c. The commit message gives no rationale.
-   Why it matters: new keys generated after upgrading will differ; pin `-t ed25519` in scripts if you depend on the old default.
-   https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
-
-4. *EFF: STOP CSAM Act may ride the NDAA vote next week*
-   S. 1829 would allow private suits against services accused of "facilitating" exploitation under a recklessness standard, including encrypted messengers that cannot read content. Congress is likely to vote the week after Dec 4.
-   Why it matters: liability exposure for E2EE providers; EFF is asking that it not be attached to the NDAA.
-   https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote
-
-*Also worth a glance:* Google Play Integrity locking out alternative OSes (https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) · OpenAI mcpfs MCP filesystem tools (https://github.com/openai/mcpfs)
+*Quiet news day. Dropped: Tencent "65 unsolved math problems" claim (primary page was empty, so it couldn't be verified), OpenAI ad run-rate tweet (secondary).*

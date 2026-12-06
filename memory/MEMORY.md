@@ -20,6 +20,7 @@
 | 2026-12-03 | general | Cloudflare PQ 2027, Tailscale ML-KEM, Prelude 9B |
 | 2026-12-04 | general | eMudhra tiny CA keys, Thunderbird rename, Claude jailbreak claim (unverified) |
 | 2026-12-05 | general | Anthropic/OpenAI crypto statement, OpenEMR exploitation, OpenSSH ECDSA default |
+| 2026-12-06 | general | Intel HT erratum no-fix, Minisign 2 SLH-DSA, Project Gutenberg outage |
 
 ## Skills Built
 | Skill | Date | Notes |

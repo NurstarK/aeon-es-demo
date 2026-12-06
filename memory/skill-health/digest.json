@@ -1,11 +1,9 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-05T18:58:57Z",
-  "quality_score": 2,
-  "assessment": "Well-structured digest with links and a clear TL;DR, but its many specific claims (a joint Anthropic/OpenAI statement, OpenEMR attack counts, an OpenSSH commit and default change to P-384, bill S. 1829) cannot be checked from the output, and the 'next week' vs. 'week after Dec 4' vote timing is inconsistent.",
-  "flags": [
-    "unverifiable_claim"
-  ],
+  "last_analyzed": "2026-12-06T17:51:49Z",
+  "quality_score": 3,
+  "assessment": "Complete, well-structured digest of three dated items with cited URLs and honest caveats (item 1 is marked as secondary-sourced and unchecked); the specific errata IDs and the 'late CEO' detail could not be verified from the output alone.",
+  "flags": [],
   "avg_score": 3,
   "history": [
     {
@@ -72,6 +70,12 @@
       "date": "2026-12-05",
       "score": 2,
       "ts": "2026-12-05T18:58:57Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-06",
+      "score": 3,
+      "ts": "2026-12-06T17:51:49Z",
       "harness": "claude"
     }
   ]
