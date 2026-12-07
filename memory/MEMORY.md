@@ -21,6 +21,7 @@
 | 2026-12-04 | general | eMudhra tiny CA keys, Thunderbird rename, Claude jailbreak claim (unverified) |
 | 2026-12-05 | general | Anthropic/OpenAI crypto statement, OpenEMR exploitation, OpenSSH ECDSA default |
 | 2026-12-06 | general | Intel HT erratum no-fix, Minisign 2 SLH-DSA, Project Gutenberg outage |
+| 2026-12-07 | general | TeamViewer CVSS 10 RCE, Linux TCP port hijack, Hex.pm incident follow-up |
 
 ## Skills Built
 | Skill | Date | Notes |

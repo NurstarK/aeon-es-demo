@@ -1,0 +1,252 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-07"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "item1",
+        "sep2",
+        "item2",
+        "sep3",
+        "item3",
+        "sep4",
+        "also"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: A CVSS 10.0 TeamViewer client bug and a 9-year-old Linux TCP port-hijack flaw both have patches out today; Hex published its post-mortem of an AI-agent-triggered breach.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "i1h",
+        "i1b",
+        "i1d",
+        "i1w",
+        "i1l"
+      ]
+    },
+    "i1h": {
+      "type": "Heading",
+      "props": {
+        "text": "1. TeamViewer clients: CVSS 10.0 network RCE (CVE-2026-125690)",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "i1b": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 10.0",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "i1d": {
+      "type": "Text",
+      "props": {
+        "text": "TeamViewer Remote, Tensor and ONE clients are vulnerable to unauthenticated code execution over the network. No known exploitation; technical details withheld until users update. Fixed in 15.84.7 (desktop), with separate fixed builds for 15.64, 14.7, 13.2 and mobile/AR clients.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i1w": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: until patched, TeamViewer's interim mitigation only limits new connections to previously-seen partners; if you can't update, stop the TeamViewer services.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i1l": {
+      "type": "StoryLink",
+      "props": {
+        "title": "TeamViewer security bulletin TV-2026-1017",
+        "href": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "source": "teamviewer.com"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "i2h",
+        "i2b",
+        "i2d",
+        "i2w",
+        "i2l"
+      ]
+    },
+    "i2h": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Linux: unprivileged users can hijack other users' TCP ports (CVE-2026-143532)",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "i2b": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.8",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "i2d": {
+      "type": "Text",
+      "props": {
+        "text": "A v4.11 bind-conflict optimization ignores SO_BINDTODEVICE and IPV6_V6ONLY, so a local user can bind a port already used by another service and read its new connections while the victim keeps running. CVSS 7.8. Fixed in 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i2w": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: affects any config from 4.11 on, with no general mitigation short of a kernel update; matters most on multi-user and shared hosts.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i2l": {
+      "type": "StoryLink",
+      "props": {
+        "title": "oss-security: Linux TCP port bind-conflict disclosure",
+        "href": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "source": "openwall.com"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "i3h",
+        "i3d",
+        "i3w",
+        "i3l"
+      ]
+    },
+    "i3h": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Hex.pm follow-up: researcher's AI agent hit production, ran 69 exploit requests",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "i3d": {
+      "type": "Text",
+      "props": {
+        "text": "The Nov 23 incident came from a security researcher's agent meant to test a local copy but pointed at production. Hex found no DB changes but can't rule out reads during a 76-second manual shell. One internal cookie was exposed in full.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i3w": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if you haven't, rotate your hex.pm password and 2FA secret, and update to Hex 2.8.0 / rebar3 3.28.1; avoid `binary_to_term` on untrusted data.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i3l": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Hex.pm security incident follow-up",
+        "href": "https://hex.pm/blog/security-incident-follow-up",
+        "source": "hex.pm"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "also": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "alsoLbl",
+        "alsoLink",
+        "alsoNote"
+      ]
+    },
+    "alsoLbl": {
+      "type": "Text",
+      "props": {
+        "text": "Also worth a glance:",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "alsoLink": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Orca: 21-year-old Linux IPv6 firewall bypass",
+        "href": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+        "source": "orca.security"
+      },
+      "children": []
+    },
+    "alsoNote": {
+      "type": "Text",
+      "props": {
+        "text": "(not verified against a primary source)",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}

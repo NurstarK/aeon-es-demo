@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-06T17:51:49Z",
-  "quality_score": 3,
-  "assessment": "Complete, well-structured digest of three dated items with cited URLs and honest caveats (item 1 is marked as secondary-sourced and unchecked); the specific errata IDs and the 'late CEO' detail could not be verified from the output alone.",
+  "last_analyzed": "2026-12-07T21:49:58Z",
+  "quality_score": 4,
+  "assessment": "Well-structured, actionable digest on the requested topic with primary-source links, dated correctly, and an honest caveat on the unverified Orca item; specific CVEs, versions, and URLs look plausible but could not be independently checked here.",
   "flags": [],
-  "avg_score": 3,
+  "avg_score": 3.08,
   "history": [
     {
       "date": "2026-11-26",
@@ -76,6 +76,12 @@
       "date": "2026-12-06",
       "score": 3,
       "ts": "2026-12-06T17:51:49Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-07",
+      "score": 4,
+      "ts": "2026-12-07T21:49:58Z",
       "harness": "claude"
     }
   ]
