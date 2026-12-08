@@ -1,0 +1,165 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-08"
+      },
+      "children": [
+        "tldr",
+        "sep0",
+        "h1",
+        "body1",
+        "why1",
+        "link1",
+        "sep1",
+        "h2",
+        "body2",
+        "stat2",
+        "why2",
+        "link2",
+        "sep2",
+        "h3",
+        "alert3",
+        "nb_text",
+        "nb_link",
+        "sep3",
+        "quiet"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: HashiCorp is freezing releases after a CI compromise, and Cloudflare is raising R2 storage prices 23% from January.",
+        "variant": "lead"
+      }
+    },
+    "sep0": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. HashiCorp investigating CI compromise, releases paused",
+        "level": "h2"
+      }
+    },
+    "body1": {
+      "type": "Text",
+      "props": {
+        "text": "On Dec 5 HashiCorp detected malicious activity in its CI systems and is checking whether build, signing and distribution credentials were accessed. It has found no evidence that published releases were tampered with, and it is rotating credentials and restricting new releases.",
+        "variant": "body"
+      }
+    },
+    "why1": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: pin Terraform and provider versions with lock files, skip automated upgrades until signing keys are rotated, and check logs against the published IOCs.",
+        "variant": "body"
+      }
+    },
+    "link1": {
+      "type": "Link",
+      "props": {
+        "label": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "href": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Cloudflare raises R2 Standard storage to $0.0185/GB-month",
+        "level": "h2"
+      }
+    },
+    "body2": {
+      "type": "Text",
+      "props": {
+        "text": "The price rises from $0.015. It applies to new pay-as-you-go accounts from Jan 1, 2027. Existing pay-as-you-go accounts keep the old rate until Mar 15, 2027, and contract customers keep it until renewal. Egress stays free.",
+        "variant": "body"
+      }
+    },
+    "stat2": {
+      "type": "Stat",
+      "props": {
+        "label": "R2 Standard storage (per GB-month)",
+        "value": "$0.0185",
+        "delta": "+23% from $0.015",
+        "trend": "up"
+      }
+    },
+    "why2": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: about 23% more on storage bills, with a dated window to budget for it.",
+        "variant": "body"
+      }
+    },
+    "link2": {
+      "type": "Link",
+      "props": {
+        "label": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+        "href": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h3": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      }
+    },
+    "alert3": {
+      "type": "Alert",
+      "props": {
+        "title": "Australia Post breach (unverified)",
+        "message": "Australia Post reports a breach exposing data on about 5M customers (single secondary report, not verified).",
+        "type": "warning"
+      }
+    },
+    "nb_text": {
+      "type": "Text",
+      "props": {
+        "text": "Nano Banana 3 from Google:",
+        "variant": "body"
+      }
+    },
+    "nb_link": {
+      "type": "Link",
+      "props": {
+        "label": "Nano Banana 3 from Google",
+        "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "quiet": {
+      "type": "Text",
+      "props": {
+        "text": "Quiet news day: only two items cleared the bar.",
+        "variant": "muted"
+      }
+    }
+  }
+}
