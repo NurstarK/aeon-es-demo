@@ -1,0 +1,302 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-09"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "item1",
+        "sep2",
+        "item2",
+        "sep3",
+        "item3",
+        "sep4",
+        "glance"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: HashiCorp widened its incident to HCP Terraform and suspended the service, a Google-authored paper shortens quantum ECC key recovery to about 21 seconds, and Google shipped Nano Banana 3.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i1h",
+        "i1badge",
+        "i1desc",
+        "i1why",
+        "i1link"
+      ]
+    },
+    "i1h": {
+      "type": "Heading",
+      "props": {
+        "text": "1. HashiCorp: unauthorized access in HCP Terraform, service suspended (HCSEC-2026-64 update)",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "i1badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Service suspended",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "i1desc": {
+      "type": "Text",
+      "props": {
+        "text": "The Dec 9 update adds a new finding beyond the CI compromise reported yesterday: access inside the HCP Terraform environment. HashiCorp suspended HCP Terraform services while it investigates. Self-managed products (Vault, Terraform, Packer, Consul, Nomad) are out of scope, and official releases and HashiCorp-maintained providers are verified authentic. No client data impact confirmed yet.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i1why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: HCP Terraform users have runs blocked now and should review activity logs, pin provider versions with lock files, and hold off on automated upgrades.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "i1link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "HCSEC-2026-64 Security Update Regarding HashiCorp CI Systems (updated December 9, 2026)",
+        "href": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+        "source": "discuss.hashicorp.com"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i2h",
+        "i2desc",
+        "i2stats",
+        "i2why",
+        "i2link"
+      ]
+    },
+    "i2h": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Paper: quantum ECC attack fits inside most cryptocurrency block times",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "i2desc": {
+      "type": "Text",
+      "props": {
+        "text": "Khattar, Zalcman, Ekerå, Babbush and Gidney (arXiv 2612.13694, submitted Dec 8) show that distributing Shor's post-key phase across primed machines (at most 13 quantum-networked or 37 classically networked) recovers a secp256k1 private key in about 21 seconds on a fast-clock superconducting architecture. They put Bitcoin on-spend attack success at about 96%, up from about 61%, and call it a concern for Ethereum for the first time.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i2stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "i2stat1",
+        "i2stat2"
+      ]
+    },
+    "i2stat1": {
+      "type": "Stat",
+      "props": {
+        "label": "secp256k1 key recovery (fast-clock superconducting)",
+        "value": "~21 seconds"
+      },
+      "children": []
+    },
+    "i2stat2": {
+      "type": "Stat",
+      "props": {
+        "label": "Bitcoin on-spend attack success",
+        "value": "~96%",
+        "delta": "up from ~61%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "i2why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: it strengthens the case for post-quantum migration of spend paths. It is a theoretical resource estimate, not a demonstrated attack.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "i2link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "arXiv 2612.13694 (submitted Dec 8)",
+        "href": "https://arxiv.org/abs/2612.13694",
+        "source": "arXiv"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i3h",
+        "i3desc",
+        "i3badges",
+        "i3why",
+        "i3link"
+      ]
+    },
+    "i3h": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Google launches Nano Banana 3 image model",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "i3desc": {
+      "type": "Text",
+      "props": {
+        "text": "Rolling out from Dec 8: tap or prompt-based object isolation, layer splitting into background/objects/text, hex-code recoloring, transparent backgrounds, and editable SVG output via the API and Flow. Native 1K/2K with upscaling to 4K/8K. Available in the Gemini API (paid tier), AI Studio and Antigravity. Pricing was not stated. Outputs carry SynthID and C2PA.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "i3badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "i3badge1",
+        "i3badge2"
+      ]
+    },
+    "i3badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "SynthID",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "i3badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "C2PA",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "i3why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: editable layered and SVG output makes it usable in design pipelines, not just for one-shot generation.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "i3link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Nano Banana 3 (Google blog)",
+        "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "source": "blog.google"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "glance": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "glanceH",
+        "glanceLink1",
+        "glanceLink2"
+      ]
+    },
+    "glanceH": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "glanceLink1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Soghoian on keeping NSA out of choosing new internet encryption standards",
+        "href": "https://soghoian.net/blog/internet-needs-new-locks/",
+        "source": "soghoian.net"
+      },
+      "children": []
+    },
+    "glanceLink2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Google's Anneal, formal verification of Rust in Lean 4",
+        "href": "https://github.com/google/anneal",
+        "source": "github.com"
+      },
+      "children": []
+    }
+  }
+}

@@ -23,6 +23,7 @@
 | 2026-12-06 | general | Intel HT erratum no-fix, Minisign 2 SLH-DSA, Project Gutenberg outage |
 | 2026-12-07 | general | TeamViewer CVSS 10 RCE, Linux TCP port hijack, Hex.pm incident follow-up |
 | 2026-12-08 | general | HashiCorp CI compromise, Cloudflare R2 price rise, Australia Post breach (unverified) |
+| 2026-12-09 | general | HCP Terraform access, quantum ECC 21s paper, Nano Banana 3 |
 
 ## Skills Built
 | Skill | Date | Notes |

@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-08T19:49:31Z",
-  "quality_score": 4,
-  "assessment": "Concise, well-structured digest with dated, linked sources and actionable guidance; specifics are checkable via the cited URLs, and the single unverified item is explicitly labeled as such.",
+  "last_analyzed": "2026-12-09T18:54:44Z",
+  "quality_score": 3,
+  "assessment": "Completes the digest job with three sourced items, a TL;DR, and a why-it-matters line each, but I could not verify the specific figures and IDs (arXiv 2612.13694, HCSEC-2026-64, 21 s, 96%/61%) from here, so it stays at 3.",
   "flags": [],
-  "avg_score": 3.14,
+  "avg_score": 3.13,
   "history": [
     {
       "date": "2026-11-26",
@@ -88,6 +88,12 @@
       "date": "2026-12-08",
       "score": 4,
       "ts": "2026-12-08T19:49:31Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-09",
+      "score": 3,
+      "ts": "2026-12-09T18:54:44Z",
       "harness": "claude"
     }
   ]
