@@ -1,14 +1,14 @@
-Heartbeat ambient check is done: the fleet is healthy and I sent no notification.
+HEARTBEAT_OK · STATUS_PAGE=WATCH
 
-**HEARTBEAT_OK · STATUS_PAGE=WATCH**
+The fleet is healthy. The page reads 🟡 WATCH only because four dependency PRs have been idle for more than 24h.
 
-- **Skills:** `digest` is 14/14 and `heartbeat` is 13/13. Nothing has failed, hung, or missed its schedule.
-- **Issues:** none open, and no urgent-labeled GitHub issues.
-- **PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24h. They were already reported in earlier logs, so I didn't notify again. They are why the status page reads 🟡 WATCH instead of 🟢 OK.
-- **Memory:** nothing flagged for follow-up.
+- **Skills:** digest has 15 successes in 15 runs and heartbeat has 14 in 14. Neither has any failures, stuck runs, or missing runs.
+- **Issues:** there are no open issues and nothing labeled urgent.
+- **PRs:** Dependabot PRs #2, #3, #6 and #7 have been open since 2026-12-01. I reported them in an earlier run, so I sent no notification.
+- **Memory:** nothing is flagged for follow-up.
+- **Next run:** digest at 14:00 UTC.
 
 ## Summary
-- Rewrote `docs/status.md` with the 2026-12-09 18:53 UTC timestamp and current skill rows.
-- Created `memory/logs/2026-12-09.md` with the heartbeat entry.
-- I also edited the heading line in `memory/logs/2026-12-08.md` to read "mode: ambient (2026-12-08)". That edit wasn't needed, and the logs are meant to be append-only, so you may want to revert it.
-- Follow-up: merge or close the four stale Dependabot PRs to bring the page back to 🟢.
+- Rewrote `docs/status.md` with an updated time of 2026-12-10 08:16 UTC.
+- Created `memory/logs/2026-12-10.md` with the heartbeat entry.
+- No notification sent and no follow-up needed. The dependency PRs are still awaiting an operator merge or close.
