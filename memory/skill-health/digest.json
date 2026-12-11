@@ -1,10 +1,12 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-09T18:54:44Z",
-  "quality_score": 3,
-  "assessment": "Completes the digest job with three sourced items, a TL;DR, and a why-it-matters line each, but I could not verify the specific figures and IDs (arXiv 2612.13694, HCSEC-2026-64, 21 s, 96%/61%) from here, so it stays at 3.",
-  "flags": [],
-  "avg_score": 3.13,
+  "last_analyzed": "2026-12-11T02:00:26Z",
+  "quality_score": 2,
+  "assessment": "Well-structured digest with a clear job fit, but it asserts many precise, unsourced specifics (MR !280416, 814 firmware images, 303 models/31 brands, 12 receiver IDs, €100k/day penalties, 'tested on CE 19.2.9') that cannot be verified from the output, so it is capped at 2.",
+  "flags": [
+    "unverifiable_claim"
+  ],
+  "avg_score": 3.06,
   "history": [
     {
       "date": "2026-11-26",
@@ -94,6 +96,12 @@
       "date": "2026-12-09",
       "score": 3,
       "ts": "2026-12-09T18:54:44Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-11",
+      "score": 2,
+      "ts": "2026-12-11T02:00:26Z",
       "harness": "claude"
     }
   ]

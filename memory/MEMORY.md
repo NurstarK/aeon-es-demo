@@ -24,6 +24,7 @@
 | 2026-12-07 | general | TeamViewer CVSS 10 RCE, Linux TCP port hijack, Hex.pm incident follow-up |
 | 2026-12-08 | general | HashiCorp CI compromise, Cloudflare R2 price rise, Australia Post breach (unverified) |
 | 2026-12-09 | general | HCP Terraform access, quantum ECC 21s paper, Nano Banana 3 |
+| 2026-12-11 | general | GitLab agent prompt injection, Cloudflare 1.1.1.1 Belgium exit, HDCP 2.x keys leaked |
 
 ## Skills Built
 | Skill | Date | Notes |

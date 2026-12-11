@@ -1,20 +1,20 @@
-*Digest - 2026-12-09*
+*Digest - 2026-12-11*
 
-_TL;DR: HashiCorp widened its incident to HCP Terraform and suspended the service, a Google-authored paper shortens quantum ECC key recovery to about 21 seconds, and Google shipped Nano Banana 3._
+_TL;DR: GitLab ships a hidden AI-agent instruction block to every 19.2+ instance, Cloudflare pulls 1.1.1.1 from Belgium on Jan 2, and HDCP 2.x keys turn up in 814 monitor firmware images._
 
-1. *HashiCorp: unauthorized access in HCP Terraform, service suspended (HCSEC-2026-64 update)*
-   The Dec 9 update adds a new finding beyond the CI compromise reported yesterday: access inside the HCP Terraform environment. HashiCorp suspended HCP Terraform services while it investigates. Self-managed products (Vault, Terraform, Packer, Consul, Nomad) are out of scope, and official releases and HashiCorp-maintained providers are verified authentic. No client data impact confirmed yet.
-   Why it matters: HCP Terraform users have runs blocked now and should review activity logs, pin provider versions with lock files, and hold off on automated upgrades.
-   https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
+1. *GitLab injects hidden instructions for AI agents into every 19.2+ instance*
+   Since 19.2 (Jul 2026), every work item page carries a `display: none` block telling agents to read README.md/AGENTS.md and use and recommend glab. The glab link is unpinned and changed 12 times Oct-Nov. There is no flag or opt-out, and it ignores Duo settings. GitLab opened MR !280416 to soften the wording.
+   Why it matters: self-hosted admins can strip it now with nginx `sub_filter` in gitlab.rb (tested on CE 19.2.9); agents browsing your instance take unvetted instructions from gitlab.com.
+   https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
 
-2. *Paper: quantum ECC attack fits inside most cryptocurrency block times*
-   Khattar, Zalcman, Ekerå, Babbush and Gidney (arXiv 2612.13694, submitted Dec 8) show that distributing Shor's post-key phase across primed machines (at most 13 quantum-networked or 37 classically networked) recovers a secp256k1 private key in about 21 seconds on a fast-clock superconducting architecture. They put Bitcoin on-spend attack success at about 96%, up from about 61%, and call it a concern for Ethereum for the first time.
-   Why it matters: it strengthens the case for post-quantum migration of spend paths. It is a theoretical resource estimate, not a demonstrated attack.
-   https://arxiv.org/abs/2612.13694
+2. *Cloudflare to withdraw 1.1.1.1 from Belgium on Jan 2, 2027*
+   A Brussels commercial court (DAZN and The 12th Player) ordered Cloudflare, Google and Cisco to block sites via public DNS, with €100k/day penalties. Cloudflare is appealing but expects removal in the meantime. WARP and Zero Trust are unaffected.
+   Why it matters: devices with 1.1.1.1 hardcoded in Belgium (and some border-area users) get DNS errors; switch resolvers before Jan 2.
+   https://blog.cloudflare.com/1111-withdrawal-from-belgium/
 
-3. *Google launches Nano Banana 3 image model*
-   Rolling out from Dec 8: tap or prompt-based object isolation, layer splitting into background/objects/text, hex-code recoloring, transparent backgrounds, and editable SVG output via the API and Flow. Native 1K/2K with upscaling to 4K/8K. Available in the Gemini API (paid tier), AI Studio and Antigravity. Pricing was not stated. Outputs carry SynthID and C2PA.
-   Why it matters: editable layered and SVG output makes it usable in design pipelines, not just for one-shot generation.
-   https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+3. *HDCP 2.x receiver keys found in 814 public monitor firmware images*
+   A researcher recovered 12 receiver identities with private keys, plus the global constant LC128 (from a OnePlus 7 Pro TEE), and built a receiver that decrypted protected HDMI video. 303 models from 31 brands are affected, mostly Samsung and LG.
+   Why it matters: DCP's revocation list has no revoked receiver IDs, and revoking would break legitimate monitors.
+   https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
 
-*Also worth a glance:* Soghoian on keeping NSA out of choosing new internet encryption standards (https://soghoian.net/blog/internet-needs-new-locks/) · Google's Anneal, formal verification of Rust in Lean 4 (https://github.com/google/anneal)
+*Also worth a glance:* Grafana open-weight observability models (https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/) · Spafford preprint on vulnerability flood as technical debt (https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
