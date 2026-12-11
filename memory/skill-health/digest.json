@@ -1,11 +1,9 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-11T02:00:26Z",
-  "quality_score": 2,
-  "assessment": "Well-structured digest with a clear job fit, but it asserts many precise, unsourced specifics (MR !280416, 814 firmware images, 303 models/31 brands, 12 receiver IDs, €100k/day penalties, 'tested on CE 19.2.9') that cannot be verified from the output, so it is capped at 2.",
-  "flags": [
-    "unverifiable_claim"
-  ],
+  "last_analyzed": "2026-12-11T18:03:23Z",
+  "quality_score": 3,
+  "assessment": "Completed a legitimate dedup no-op: it found today's digest already sent, avoided a duplicate send, and cited verifiable repo log and memory entries. It produced no new digest content, but the skip is justified.",
+  "flags": [],
   "avg_score": 3.06,
   "history": [
     {
@@ -102,6 +100,12 @@
       "date": "2026-12-11",
       "score": 2,
       "ts": "2026-12-11T02:00:26Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-11",
+      "score": 3,
+      "ts": "2026-12-11T18:03:23Z",
       "harness": "claude"
     }
   ]

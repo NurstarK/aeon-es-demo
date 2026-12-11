@@ -1,20 +1,22 @@
-*Digest - 2026-12-11*
+Today's digest (2026-12-11) has already run, so I stopped without sending anything. Re-running it would repeat the same items. I made no changes to files and sent no notification.
 
-_TL;DR: GitLab ships a hidden AI-agent instruction block to every 19.2+ instance, Cloudflare pulls 1.1.1.1 from Belgium on Jan 2, and HDCP 2.x keys turn up in 814 monitor firmware images._
+**What's already recorded for today:**
+- `memory/logs/2026-12-11.md` has a `### digest` entry with 3 items sent.
+- `memory/MEMORY.md` already has the 2026-12-11 row in the Recent Digests table.
 
-1. *GitLab injects hidden instructions for AI agents into every 19.2+ instance*
-   Since 19.2 (Jul 2026), every work item page carries a `display: none` block telling agents to read README.md/AGENTS.md and use and recommend glab. The glab link is unpinned and changed 12 times Oct-Nov. There is no flag or opt-out, and it ignores Duo settings. GitLab opened MR !280416 to soften the wording.
-   Why it matters: self-hosted admins can strip it now with nginx `sub_filter` in gitlab.rb (tested on CE 19.2.9); agents browsing your instance take unvetted instructions from gitlab.com.
-   https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+**Today's three items:**
+- GitLab hidden AI-agent instruction block on 19.2+ instances (the lead item).
+- Cloudflare 1.1.1.1 Belgium exit.
+- HDCP 2.x keys leaked.
 
-2. *Cloudflare to withdraw 1.1.1.1 from Belgium on Jan 2, 2027*
-   A Brussels commercial court (DAZN and The 12th Player) ordered Cloudflare, Google and Cisco to block sites via public DNS, with €100k/day penalties. Cloudflare is appealing but expects removal in the meantime. WARP and Zero Trust are unaffected.
-   Why it matters: devices with 1.1.1.1 hardcoded in Belgium (and some border-area users) get DNS errors; switch resolvers before Jan 2.
-   https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+**Gaps in that earlier run, noted for follow-up:**
+- It skipped the xAI X signal because `XAI_API_KEY` wasn't in that run's keys (`fallback:key-unset`). The X layer was missing as a result.
+- Its web search returned stale or undated results.
+- The log heading was `digest ()` because `var` was empty.
 
-3. *HDCP 2.x receiver keys found in 814 public monitor firmware images*
-   A researcher recovered 12 receiver identities with private keys, plus the global constant LC128 (from a OnePlus 7 Pro TEE), and built a receiver that decrypted protected HDMI video. 303 models from 31 brands are affected, mostly Samsung and LG.
-   Why it matters: DCP's revocation list has no revoked receiver IDs, and revoking would break legitimate monitors.
-   https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
+**Follow-up for the operator:** if you want the X signal in future digests, add `XAI_API_KEY` to the repo secrets.
 
-*Also worth a glance:* Grafana open-weight observability models (https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/) · Spafford preprint on vulnerability flood as technical debt (https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf)
+## Summary
+- Read the skill, `memory/MEMORY.md` and the recent logs, and found today's digest already done.
+- Skipped the run to avoid a duplicate send.
+- Files created or modified: none.
