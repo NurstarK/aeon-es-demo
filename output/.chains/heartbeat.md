@@ -1,14 +1,13 @@
 HEARTBEAT_OK · STATUS_PAGE=WATCH
 
-The fleet is healthy. The page reads 🟡 WATCH only because four dependency PRs have been idle for more than 24h.
+**Fleet:** healthy. Digest is at 16/16 successes and heartbeat at 15/15. Nothing is failed or stuck, and there are no open or urgent issues.
 
-- **Skills:** digest has 15 successes in 15 runs and heartbeat has 14 in 14. Neither has any failures, stuck runs, or missing runs.
-- **Issues:** there are no open issues and nothing labeled urgent.
-- **PRs:** Dependabot PRs #2, #3, #6 and #7 have been open since 2026-12-01. I reported them in an earlier run, so I sent no notification.
-- **Memory:** nothing is flagged for follow-up.
-- **Next run:** digest at 14:00 UTC.
+**Watch item:** dependency PRs #2, #3, #6 and #7 have been open for more than 24h. They were already reported in earlier runs, so I sent no notification. They are what keep the status page at 🟡 WATCH.
+
+**Memory:** nothing in memory needs follow-up.
 
 ## Summary
-- Rewrote `docs/status.md` with an updated time of 2026-12-10 08:16 UTC.
-- Created `memory/logs/2026-12-10.md` with the heartbeat entry.
-- No notification sent and no follow-up needed. The dependency PRs are still awaiting an operator merge or close.
+- Regenerated `docs/status.md` with the 2026-12-11 18:03 UTC timestamp.
+- Appended a `### heartbeat` entry to `memory/logs/2026-12-11.md`.
+- No notification was sent. The only finding is the stale-PR watch item, already reported.
+- Follow-up: someone should merge or close the four dependency PRs, which would clear the WATCH status.
