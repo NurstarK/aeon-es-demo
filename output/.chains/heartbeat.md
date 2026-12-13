@@ -1,17 +1,11 @@
-HEARTBEAT_OK · STATUS_PAGE=WATCH
+HEARTBEAT_OK · STATUS_PAGE=WATCH. I sent no notification.
 
-The fleet is healthy and I sent no notification. The page reads 🟡 WATCH only because of four Dependabot PRs that have sat idle for more than 24 hours.
-
-- **Skills:**
-  - `digest` has 17 successes in 17 runs.
-  - `heartbeat` has 16 in 16.
-  - Nothing is failed, stuck or degraded.
-- **Issues:** there are no open issues and none labelled urgent.
-- **PRs:** #2, #3, #6 and #7 are all dependency bumps, last touched on 2026-11-26 or 2026-12-01. They were already reported in the 12-11 log, so I didn't re-notify.
-- **Memory:** nothing in `MEMORY.md` is flagged for follow-up.
-- **Missing skills:** none. The only other enabled skill is `digest`, and its last success was 2026-12-11 at 18:03 UTC.
+- **Fleet:** `digest` has run 18 of 18 times and `heartbeat` 17 of 17. Nothing has failed or is stuck, and there are no open issues.
+- **PRs:** The four dependency PRs (#2, #3, #6, #7) have been open for more than 24 hours. That keeps the page at WATCH. I skipped the notification because the 2026-12-12 log already reported them.
+- **Memory:** Nothing in `memory/MEMORY.md` is flagged for follow-up.
+- **Skipped checks:** The missed-skill check found nothing, and there is no token report, so the status page has no token section.
 
 ## Summary
-- Regenerated `docs/status.md` with Updated 2026-12-12 09:29 UTC and the next scheduled run as `digest` at 14:00 UTC.
-- Created `memory/logs/2026-12-12.md` with the heartbeat entry.
-- Follow-up for the operator: merge or close the four stale Dependabot PRs to clear the WATCH state.
+- Rewrote `docs/status.md` (updated 2026-12-13 15:00 UTC, overall WATCH).
+- Appended a `### heartbeat` entry to `memory/logs/2026-12-13.md`.
+- Follow-up: someone needs to merge or close the dependency PRs to clear the WATCH.
