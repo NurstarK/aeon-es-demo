@@ -25,6 +25,7 @@
 | 2026-12-08 | general | HashiCorp CI compromise, Cloudflare R2 price rise, Australia Post breach (unverified) |
 | 2026-12-09 | general | HCP Terraform access, quantum ECC 21s paper, Nano Banana 3 |
 | 2026-12-11 | general | GitLab agent prompt injection, Cloudflare 1.1.1.1 Belgium exit, HDCP 2.x keys leaked |
+| 2026-12-13 | general | Home Assistant orjson RCE, MediaTek mt_wifi WPA bypass, STOP CSAM Act |
 
 ## Skills Built
 | Skill | Date | Notes |

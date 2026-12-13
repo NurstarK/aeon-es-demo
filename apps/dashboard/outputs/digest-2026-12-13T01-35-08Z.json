@@ -1,0 +1,173 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-13"
+      },
+      "children": [
+        "tldr",
+        "sep0",
+        "h1",
+        "desc1",
+        "why1",
+        "story1",
+        "sep1",
+        "h2",
+        "desc2",
+        "why2",
+        "story2",
+        "sep2",
+        "h3",
+        "desc3",
+        "why3",
+        "story3",
+        "sep3",
+        "alsoHeading",
+        "alsoText",
+        "alsoLink"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: A Python JSON library flaw forced a Home Assistant emergency release, unpatched MediaTek router Wi-Fi bugs went public, and the STOP CSAM Act is heading for a House vote.",
+        "variant": "lead"
+      }
+    },
+    "sep0": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Home Assistant 2026.12.2 fixes critical orjson flaws (RCE on serialization)",
+        "level": "h2"
+      }
+    },
+    "desc1": {
+      "type": "Text",
+      "props": {
+        "text": "Trail of Bits disclosed orjson bugs on Dec 10 that can allow code execution when serializing untrusted data. HA swapped in a fork (meteorjson); Nabu Casa disabled remote access via Link on 2026.12.1 and older. No known exploitation.",
+        "variant": "body"
+      }
+    },
+    "why1": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if you run HA, Music Assistant or ESPHome, update today; remote access stays off until you do.",
+        "variant": "muted"
+      }
+    },
+    "story1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Home Assistant 2026.12.2 fixes critical orjson flaws (RCE on serialization)",
+        "href": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+        "source": "home-assistant.io"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. MediaTek mt_wifi AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS",
+        "level": "h2"
+      }
+    },
+    "desc2": {
+      "type": "Text",
+      "props": {
+        "text": "Uncoordinated disclosure on oss-security covers the proprietary driver in stock firmware from GL.iNet, ASUS, Xiaomi, TP-Link, Cudy and others. Tested on GL-MT6000 (mt_wifi 7.6.7.1); the author found no fix in the examined firmware for the auth bypasses, the brute-forceable WPA3 RNG or the DoS.",
+        "variant": "body"
+      }
+    },
+    "why2": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: no vendor patch yet; the author suggests OpenWrt with the open mt76 driver.",
+        "variant": "muted"
+      }
+    },
+    "story2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "MediaTek mt_wifi AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS",
+        "href": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "source": "openwall.com"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "h3": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Green: STOP CSAM Act reportedly attached to the FY2027 NDAA",
+        "level": "h2"
+      }
+    },
+    "desc3": {
+      "type": "Text",
+      "props": {
+        "text": "Per Matthew Green, the bill strips provider liability protections, pushing Apple and Google to scan encrypted cloud content, with minimal E2EE exceptions. It is reportedly held up in the House alongside FISA 702 renewal.",
+        "variant": "body"
+      }
+    },
+    "why3": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: the House is the pressure point; the post urges contacting representatives. This is an advocacy source, so check the bill text.",
+        "variant": "muted"
+      }
+    },
+    "story3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Green: STOP CSAM Act reportedly attached to the FY2027 NDAA",
+        "href": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+        "source": "blog.cryptographyengineering.com"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "alsoHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      }
+    },
+    "alsoText": {
+      "type": "Text",
+      "props": {
+        "text": "OpenAI posted math preprints (abc conjecture, odd zeta independence) and an Extended Riemann Hypothesis proof claimed to pass Lean checks; all unverified by independent mathematicians",
+        "variant": "body"
+      }
+    },
+    "alsoLink": {
+      "type": "Link",
+      "props": {
+        "label": "Acorn co-founder Chris Curry dies at 80",
+        "href": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o"
+      }
+    }
+  }
+}

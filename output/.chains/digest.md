@@ -1,22 +1,20 @@
-Today's digest (2026-12-11) has already run, so I stopped without sending anything. Re-running it would repeat the same items. I made no changes to files and sent no notification.
+*Digest - 2026-12-13*
 
-**What's already recorded for today:**
-- `memory/logs/2026-12-11.md` has a `### digest` entry with 3 items sent.
-- `memory/MEMORY.md` already has the 2026-12-11 row in the Recent Digests table.
+_TL;DR: A Python JSON library flaw forced a Home Assistant emergency release, unpatched MediaTek router Wi-Fi bugs went public, and the STOP CSAM Act is heading for a House vote._
 
-**Today's three items:**
-- GitLab hidden AI-agent instruction block on 19.2+ instances (the lead item).
-- Cloudflare 1.1.1.1 Belgium exit.
-- HDCP 2.x keys leaked.
+1. *Home Assistant 2026.12.2 fixes critical orjson flaws (RCE on serialization)*
+   Trail of Bits disclosed orjson bugs on Dec 10 that can allow code execution when serializing untrusted data. HA swapped in a fork (meteorjson); Nabu Casa disabled remote access via Link on 2026.12.1 and older. No known exploitation.
+   Why it matters: if you run HA, Music Assistant or ESPHome, update today; remote access stays off until you do.
+   https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/
 
-**Gaps in that earlier run, noted for follow-up:**
-- It skipped the xAI X signal because `XAI_API_KEY` wasn't in that run's keys (`fallback:key-unset`). The X layer was missing as a result.
-- Its web search returned stale or undated results.
-- The log heading was `digest ()` because `var` was empty.
+2. *MediaTek mt_wifi AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS*
+   Uncoordinated disclosure on oss-security covers the proprietary driver in stock firmware from GL.iNet, ASUS, Xiaomi, TP-Link, Cudy and others. Tested on GL-MT6000 (mt_wifi 7.6.7.1); the author found no fix in the examined firmware for the auth bypasses, the brute-forceable WPA3 RNG or the DoS.
+   Why it matters: no vendor patch yet; the author suggests OpenWrt with the open mt76 driver.
+   https://www.openwall.com/lists/oss-security/2026/12/12/5
 
-**Follow-up for the operator:** if you want the X signal in future digests, add `XAI_API_KEY` to the repo secrets.
+3. *Green: STOP CSAM Act reportedly attached to the FY2027 NDAA*
+   Per Matthew Green, the bill strips provider liability protections, pushing Apple and Google to scan encrypted cloud content, with minimal E2EE exceptions. It is reportedly held up in the House alongside FISA 702 renewal.
+   Why it matters: the House is the pressure point; the post urges contacting representatives. This is an advocacy source, so check the bill text.
+   https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
 
-## Summary
-- Read the skill, `memory/MEMORY.md` and the recent logs, and found today's digest already done.
-- Skipped the run to avoid a duplicate send.
-- Files created or modified: none.
+*Also worth a glance:* OpenAI posted math preprints (abc conjecture, odd zeta independence) and an Extended Riemann Hypothesis proof claimed to pass Lean checks; all unverified by independent mathematicians · [Acorn co-founder Chris Curry dies at 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)

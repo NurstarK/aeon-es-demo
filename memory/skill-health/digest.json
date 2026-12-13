@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-11T18:03:23Z",
-  "quality_score": 3,
-  "assessment": "Completed a legitimate dedup no-op: it found today's digest already sent, avoided a duplicate send, and cited verifiable repo log and memory entries. It produced no new digest content, but the skip is justified.",
+  "last_analyzed": "2026-12-13T01:35:08Z",
+  "quality_score": 4,
+  "assessment": "Substantive, well-structured digest on the requested topic with dated, sourced items (HA orjson advisory, MediaTek mt_wifi disclosure, STOP CSAM Act) that hedge unconfirmed claims; specifics could not be independently checked here, so it stops short of 5.",
   "flags": [],
-  "avg_score": 3.06,
+  "avg_score": 3.11,
   "history": [
     {
       "date": "2026-11-26",
@@ -106,6 +106,12 @@
       "date": "2026-12-11",
       "score": 3,
       "ts": "2026-12-11T18:03:23Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-13",
+      "score": 4,
+      "ts": "2026-12-13T01:35:08Z",
       "harness": "claude"
     }
   ]
