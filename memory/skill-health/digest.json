@@ -1,8 +1,8 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-13T01:35:08Z",
-  "quality_score": 4,
-  "assessment": "Substantive, well-structured digest on the requested topic with dated, sourced items (HA orjson advisory, MediaTek mt_wifi disclosure, STOP CSAM Act) that hedge unconfirmed claims; specifics could not be independently checked here, so it stops short of 5.",
+  "last_analyzed": "2026-12-13T15:00:55Z",
+  "quality_score": 3,
+  "assessment": "Honest, well-grounded no-op: it cites a same-day logged run and the dedup rule, and the referenced stories and the skipped X search trace to its own memory, but it delivers no new digest content.",
   "flags": [],
   "avg_score": 3.11,
   "history": [
@@ -112,6 +112,12 @@
       "date": "2026-12-13",
       "score": 4,
       "ts": "2026-12-13T01:35:08Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-13",
+      "score": 3,
+      "ts": "2026-12-13T15:00:55Z",
       "harness": "claude"
     }
   ]
