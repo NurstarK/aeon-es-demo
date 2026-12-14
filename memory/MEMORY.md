@@ -26,6 +26,7 @@
 | 2026-12-09 | general | HCP Terraform access, quantum ECC 21s paper, Nano Banana 3 |
 | 2026-12-11 | general | GitLab agent prompt injection, Cloudflare 1.1.1.1 Belgium exit, HDCP 2.x keys leaked |
 | 2026-12-13 | general | Home Assistant orjson RCE, MediaTek mt_wifi WPA bypass, STOP CSAM Act |
+| 2026-12-14 | general | French Treasury breach, Kryptos Logic/Predator, keytremor MacBook keystrokes |
 
 ## Skills Built
 | Skill | Date | Notes |

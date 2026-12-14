@@ -1,0 +1,241 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-14"
+      },
+      "children": [
+        "tldr",
+        "sep0",
+        "h1",
+        "d1",
+        "w1",
+        "l1",
+        "sep1",
+        "h2",
+        "d2",
+        "w2",
+        "l2",
+        "sep2",
+        "h3",
+        "d3",
+        "b3",
+        "stat_rate",
+        "prog3",
+        "w3",
+        "l3",
+        "sep3",
+        "also_h",
+        "also_hcp",
+        "l_hcp",
+        "also_ag",
+        "l_ag"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: A French Treasury intrusion via a fresh Microsoft bug, a Predator spyware supply-chain exposé, and a no-permission MacBook keystroke side channel.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep0": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. French Treasury directorate breached via recently disclosed Microsoft flaw",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "d1": {
+      "type": "Text",
+      "props": {
+        "text": "Attacker got into the Direction générale du Trésor system overnight Dec 9-10 by exploiting a recently disclosed critical vulnerability in a Microsoft application. Services were taken offline; the notice does not say what data was accessed.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "w1": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: fast exploitation of a new Microsoft bug against government targets, so patch-lag on internet-facing Microsoft apps is the exposure to check this week.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "l1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Accès illégitime au système d'information de la Direction générale du Trésor",
+        "href": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+        "source": "presse.economie.gouv.fr"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Lighthouse Reports: US firm Kryptos Logic supplied exploits behind Predator spyware",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "d2": {
+      "type": "Text",
+      "props": {
+        "text": "Per Amnesty's Security Lab, exploit files (Smack, Crank, Molly, Yaba) from Kryptos Logic were needed for Intellexa's Predator, and records show use after the first US sanctions. Kryptos Logic disputes parts of the findings and denies a link to downstream use.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "w2": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: puts exploit-broker supply chains, not just spyware vendors, in the sanctions and policy frame.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "l2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Lighthouse Reports: Hidden Exploits investigation",
+        "href": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+        "source": "lighthousereports.com"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h3": {
+      "type": "Heading",
+      "props": {
+        "text": "3. keytremor: MacBook motion sensors can recover typed text, no permissions needed",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "d3": {
+      "type": "Text",
+      "props": {
+        "text": "Open-source research reads the accelerometer/gyroscope at ~800 Hz from any ordinary app; 87.9% character recovery after a language-model step, on one MacBook Air M5 and one typist, with training on the victim's own typing. Includes `keytremor whoreads` to list processes using the sensor.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "b3": {
+      "type": "Badge",
+      "props": {
+        "text": "Risk signal, not proven attack",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "stat_rate": {
+      "type": "Stat",
+      "props": {
+        "label": "Sensor read rate",
+        "value": "~800 Hz"
+      },
+      "children": []
+    },
+    "prog3": {
+      "type": "Progress",
+      "props": {
+        "value": 87.9,
+        "max": 100,
+        "label": "Character recovery after language-model step (one MacBook Air M5, one typist)"
+      },
+      "children": []
+    },
+    "w3": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: a practical detection step exists now, but cross-user generalization is unmeasured, so treat as a risk signal, not a proven attack.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "l3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ds-kimi/keytremor",
+        "href": "https://github.com/ds-kimi/keytremor",
+        "source": "github.com"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "also_h": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "also_hcp": {
+      "type": "Text",
+      "props": {
+        "text": "HCP Terraform still down after the weekend (follow-up to the Dec 8-9 HashiCorp items).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "l_hcp": {
+      "type": "StoryLink",
+      "props": {
+        "title": "HashiCorp status page",
+        "href": "https://status.hashicorp.com",
+        "source": "status.hashicorp.com"
+      },
+      "children": []
+    },
+    "also_ag": {
+      "type": "Text",
+      "props": {
+        "text": "Google Antigravity CLI issue: 287 GB written in ~3.5h for a 25 MB log.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "l_ag": {
+      "type": "StoryLink",
+      "props": {
+        "title": "google-antigravity/antigravity-cli issue #1641",
+        "href": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+        "source": "github.com"
+      },
+      "children": []
+    }
+  }
+}

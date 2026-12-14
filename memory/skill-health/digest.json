@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-13T15:00:55Z",
+  "last_analyzed": "2026-12-14T23:30:34Z",
   "quality_score": 3,
-  "assessment": "Honest, well-grounded no-op: it cites a same-day logged run and the dedup rule, and the referenced stories and the skipped X search trace to its own memory, but it delivers no new digest content.",
+  "assessment": "Completes the digest job with a dated structure, cited URLs, and a 'why it matters' for each item; specific figures and links could not be checked from here, so the score stays at adequate rather than good.",
   "flags": [],
-  "avg_score": 3.11,
+  "avg_score": 3.1,
   "history": [
     {
       "date": "2026-11-26",
@@ -118,6 +118,12 @@
       "date": "2026-12-13",
       "score": 3,
       "ts": "2026-12-13T15:00:55Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-14",
+      "score": 3,
+      "ts": "2026-12-14T23:30:34Z",
       "harness": "claude"
     }
   ]
