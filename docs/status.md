@@ -7,7 +7,7 @@ permalink: /status/
 # Agent Status
 
 **Overall:** 🟡 WATCH
-**Updated:** 2026-12-13 15:00 UTC
+**Updated:** 2026-12-14 23:29 UTC
 **Open issues:** 0
 **Next scheduled run:** heartbeat at 08:00 UTC
 
@@ -19,8 +19,8 @@ Watch item: 4 open dependency PRs (#2, #3, #6, #7) have been idle for more than 
 
 | Skill | Last run | Status | Success rate | Consecutive failures |
 |-------|----------|--------|-------------:|---------------------:|
-| digest | 2026-12-13 01:34 UTC | ✅ success | 100% | 0 |
-| heartbeat | 2026-12-12 09:28 UTC | ⏳ dispatched | 100% | 0 |
+| heartbeat | 2026-12-13 15:01 UTC | ⏳ dispatched | 100% | 0 |
+| digest | 2026-12-13 15:00 UTC | ✅ success | 100% | 0 |
 
 ## Open issues
 

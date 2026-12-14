@@ -1,11 +1,13 @@
-HEARTBEAT_OK · STATUS_PAGE=WATCH. I sent no notification.
+HEARTBEAT_OK · STATUS_PAGE=WATCH
 
-- **Fleet:** `digest` has run 18 of 18 times and `heartbeat` 17 of 17. Nothing has failed or is stuck, and there are no open issues.
-- **PRs:** The four dependency PRs (#2, #3, #6, #7) have been open for more than 24 hours. That keeps the page at WATCH. I skipped the notification because the 2026-12-12 log already reported them.
-- **Memory:** Nothing in `memory/MEMORY.md` is flagged for follow-up.
-- **Skipped checks:** The missed-skill check found nothing, and there is no token report, so the status page has no token section.
+The ambient fleet check found nothing new, so I sent no notification.
+
+- **Skills:** digest has 19 successes in 19 runs and heartbeat 18 in 18. Nothing has failed or is stuck.
+- **Issues:** there are no open issues and none labeled urgent.
+- **Open PRs:** the four Dependabot PRs (#2, #3, #6, #7) are still open past 24h. I reported them on 2026-12-12, so I deduped them. They are the only reason the status page reads WATCH instead of OK.
+- **Status page:** I regenerated `docs/status.md` with the current run time (2026-12-14 23:29 UTC).
 
 ## Summary
-- Rewrote `docs/status.md` (updated 2026-12-13 15:00 UTC, overall WATCH).
-- Appended a `### heartbeat` entry to `memory/logs/2026-12-13.md`.
-- Follow-up: someone needs to merge or close the dependency PRs to clear the WATCH.
+- Modified `docs/status.md`.
+- Created `memory/logs/2026-12-14.md` with the heartbeat entry.
+- Follow-up: someone should merge or close the four stale Dependabot PRs to clear the WATCH.
