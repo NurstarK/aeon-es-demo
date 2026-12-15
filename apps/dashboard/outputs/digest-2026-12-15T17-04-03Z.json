@@ -1,0 +1,261 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-15"
+      },
+      "children": [
+        "tldr",
+        "sep0",
+        "s1",
+        "sep1",
+        "s2",
+        "sep2",
+        "s3",
+        "sep3",
+        "sep4",
+        "glance"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: An unpatched iOS sandbox escape went public after five months of Apple silence, Chrome's P-256 CA-key cutoff has a certificate-renewal checklist, and OpenAI shipped a voice-driven computer-use agent.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep0": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "s1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "s1_h",
+        "s1_body",
+        "s1_why",
+        "s1_link"
+      ]
+    },
+    "s1_h": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Researcher publishes iOS sandbox-escape \"hotd0g\" after Apple stalls on report",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "s1_body": {
+      "type": "Text",
+      "props": {
+        "text": "Public repo claims a sandbox escape on iOS 15.0 through 27.3 RC via the siriactionsd XPC service (bookmark resolution without an access check) plus a PhotosFileProvider path traversal. The author says it reads and writes other apps' containers and media but not Keychain, TCC or live Health data. Reported 2026-07-24, no fix shipped. Claims are the author's, unverified, and no full exploit is included.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "s1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: no patch exists, so expect copycat exploit chains; treat sensitive devices as exposed to anything that already has code execution.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "s1_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Repo: lostfnm/hotd0g",
+        "href": "https://github.com/lostfnm/hotd0g",
+        "source": "github.com"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "s2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "s2_h",
+        "s2_body",
+        "s2_why",
+        "s2_link"
+      ]
+    },
+    "s2_h": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Let's Encrypt: moving server keys to P-384 ahead of Chrome's March 15, 2027 P-256 CA cutoff",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "s2_body": {
+      "type": "Text",
+      "props": {
+        "text": "Chrome (announced Dec 3) stops trusting P-256 CA keys from 2027-03-15. Let's Encrypt's own chain is already P-384, so it is unaffected, but the P-256 server key your ACME client generates is the remaining exposure. Certbot 5.11+, acme.sh 3.1.8+ and lego 5.9+ default to P-384. Caddy, Traefik, cert-manager and others need a setting change, and clients with key reuse (`reuse_key`, `rotationPolicy: Never`) keep the old key until that is changed too.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "s2_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: change the client setting, force one renewal, then check every endpoint, including CDNs and load balancers that may serve a different cert.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "s2_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "P-384 certificates post",
+        "href": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+        "source": "sslboard.com"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "s3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "s3_h",
+        "s3_body",
+        "s3_why",
+        "s3_link"
+      ]
+    },
+    "s3_h": {
+      "type": "Heading",
+      "props": {
+        "text": "3. OpenAI ships Skydive, voice/text computer control on GPT-6",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "s3_body": {
+      "type": "Text",
+      "props": {
+        "text": "Sees the screen, clicks, types and navigates apps while you watch. OpenAI claims it is over 10x faster than ChatGPT's existing computer use. It is rolling out in the macOS ChatGPT app to Pro users outside the EEA, Switzerland and the UK, and to Business Premium users globally. Windows is \"coming soon\".",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "s3_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: an agent with full screen control is a new prompt-injection surface for anyone enabling it on a work machine.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "s3_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Meet Skydive",
+        "href": "https://openai.com/index/meet-skydive/",
+        "source": "openai.com"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "glance": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "glance_h",
+        "glance_tweet",
+        "glance_tweet_link",
+        "hcp_link",
+        "hcp_note"
+      ]
+    },
+    "glance_h": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance:",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "glance_tweet": {
+      "type": "TweetCard",
+      "props": {
+        "author": "ProtonVPN",
+        "handle": "ProtonVPN",
+        "text": "Spanish court orders Proton to block sites at LaLiga's request, per Proton's own post"
+      },
+      "children": []
+    },
+    "glance_tweet_link": {
+      "type": "Link",
+      "props": {
+        "label": "View Proton's post",
+        "href": "https://twitter.com/ProtonVPN/status/2132843995231666445"
+      },
+      "children": []
+    },
+    "hcp_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "HCP Terraform outage still on HashiCorp's status page",
+        "href": "https://status.hashicorp.com",
+        "source": "status.hashicorp.com"
+      },
+      "children": []
+    },
+    "hcp_note": {
+      "type": "Text",
+      "props": {
+        "text": "Follow-up to Dec 8-9",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}

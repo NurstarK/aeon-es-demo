@@ -1,20 +1,20 @@
-*Digest - 2026-12-14*
+*Digest - 2026-12-15*
 
-_TL;DR: A French Treasury intrusion via a fresh Microsoft bug, a Predator spyware supply-chain exposé, and a no-permission MacBook keystroke side channel._
+_TL;DR: An unpatched iOS sandbox escape went public after five months of Apple silence, Chrome's P-256 CA-key cutoff has a certificate-renewal checklist, and OpenAI shipped a voice-driven computer-use agent._
 
-1. *French Treasury directorate breached via recently disclosed Microsoft flaw*
-   Attacker got into the Direction générale du Trésor system overnight Dec 9-10 by exploiting a recently disclosed critical vulnerability in a Microsoft application. Services were taken offline; the notice does not say what data was accessed.
-   Why it matters: fast exploitation of a new Microsoft bug against government targets, so patch-lag on internet-facing Microsoft apps is the exposure to check this week.
-   https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
+1. *Researcher publishes iOS sandbox-escape "hotd0g" after Apple stalls on report*
+   Public repo claims a sandbox escape on iOS 15.0 through 27.3 RC via the siriactionsd XPC service (bookmark resolution without an access check) plus a PhotosFileProvider path traversal. The author says it reads and writes other apps' containers and media but not Keychain, TCC or live Health data. Reported 2026-07-24, no fix shipped. Claims are the author's, unverified, and no full exploit is included.
+   Why it matters: no patch exists, so expect copycat exploit chains; treat sensitive devices as exposed to anything that already has code execution.
+   https://github.com/lostfnm/hotd0g
 
-2. *Lighthouse Reports: US firm Kryptos Logic supplied exploits behind Predator spyware*
-   Per Amnesty's Security Lab, exploit files (Smack, Crank, Molly, Yaba) from Kryptos Logic were needed for Intellexa's Predator, and records show use after the first US sanctions. Kryptos Logic disputes parts of the findings and denies a link to downstream use.
-   Why it matters: puts exploit-broker supply chains, not just spyware vendors, in the sanctions and policy frame.
-   https://www.lighthousereports.com/investigation/hidden-exploits/
+2. *Let's Encrypt: moving server keys to P-384 ahead of Chrome's March 15, 2027 P-256 CA cutoff*
+   Chrome (announced Dec 3) stops trusting P-256 CA keys from 2027-03-15. Let's Encrypt's own chain is already P-384, so it is unaffected, but the P-256 server key your ACME client generates is the remaining exposure. Certbot 5.11+, acme.sh 3.1.8+ and lego 5.9+ default to P-384. Caddy, Traefik, cert-manager and others need a setting change, and clients with key reuse (`reuse_key`, `rotationPolicy: Never`) keep the old key until that is changed too.
+   Why it matters: change the client setting, force one renewal, then check every endpoint, including CDNs and load balancers that may serve a different cert.
+   https://sslboard.com/blog/p384-certificates-lets-encrypt.md/
 
-3. *keytremor: MacBook motion sensors can recover typed text, no permissions needed*
-   Open-source research reads the accelerometer/gyroscope at ~800 Hz from any ordinary app; 87.9% character recovery after a language-model step, on one MacBook Air M5 and one typist, with training on the victim's own typing. Includes `keytremor whoreads` to list processes using the sensor.
-   Why it matters: a practical detection step exists now, but cross-user generalization is unmeasured, so treat as a risk signal, not a proven attack.
-   https://github.com/ds-kimi/keytremor
+3. *OpenAI ships Skydive, voice/text computer control on GPT-6*
+   Sees the screen, clicks, types and navigates apps while you watch. OpenAI claims it is over 10x faster than ChatGPT's existing computer use. It is rolling out in the macOS ChatGPT app to Pro users outside the EEA, Switzerland and the UK, and to Business Premium users globally. Windows is "coming soon".
+   Why it matters: an agent with full screen control is a new prompt-injection surface for anyone enabling it on a work machine.
+   https://openai.com/index/meet-skydive/
 
-*Also worth a glance:* HCP Terraform still down after the weekend (follow-up to the Dec 8-9 HashiCorp items), https://status.hashicorp.com · Google Antigravity CLI issue: 287 GB written in ~3.5h for a 25 MB log, https://github.com/google-antigravity/antigravity-cli/issues/1641
+*Also worth a glance:* Spanish court orders Proton to block sites at LaLiga's request, per Proton's own post (https://twitter.com/ProtonVPN/status/2132843995231666445) · HCP Terraform outage still on HashiCorp's status page (https://status.hashicorp.com), follow-up to Dec 8-9

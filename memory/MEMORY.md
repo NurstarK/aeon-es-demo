@@ -27,6 +27,7 @@
 | 2026-12-11 | general | GitLab agent prompt injection, Cloudflare 1.1.1.1 Belgium exit, HDCP 2.x keys leaked |
 | 2026-12-13 | general | Home Assistant orjson RCE, MediaTek mt_wifi WPA bypass, STOP CSAM Act |
 | 2026-12-14 | general | French Treasury breach, Kryptos Logic/Predator, keytremor MacBook keystrokes |
+| 2026-12-15 | general | iOS hotd0g sandbox escape, P-384 Let's Encrypt, OpenAI Skydive |
 
 ## Skills Built
 | Skill | Date | Notes |

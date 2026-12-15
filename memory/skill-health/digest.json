@@ -1,10 +1,12 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-14T23:30:34Z",
-  "quality_score": 3,
-  "assessment": "Completes the digest job with a dated structure, cited URLs, and a 'why it matters' for each item; specific figures and links could not be checked from here, so the score stays at adequate rather than good.",
-  "flags": [],
-  "avg_score": 3.1,
+  "last_analyzed": "2026-12-15T17:04:03Z",
+  "quality_score": 2,
+  "assessment": "Well-structured digest with specific CVE-style claims, product names, tweet and repo URLs, and version cutoffs that cannot be verified from the output and show no retrieval trail, so it is capped at 2.",
+  "flags": [
+    "unverifiable_claim"
+  ],
+  "avg_score": 3.05,
   "history": [
     {
       "date": "2026-11-26",
@@ -124,6 +126,12 @@
       "date": "2026-12-14",
       "score": 3,
       "ts": "2026-12-14T23:30:34Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-15",
+      "score": 2,
+      "ts": "2026-12-15T17:04:03Z",
       "harness": "claude"
     }
   ]
