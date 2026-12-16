@@ -1,6 +1,6 @@
 {
   "digest": {
-    "last_status": "success",
+    "last_status": "dispatched",
     "last_success": "2026-12-15T17:04:28Z",
     "total_runs": 21,
     "total_successes": 21,
@@ -9,7 +9,7 @@
     "success_rate": 1,
     "last_error": null,
     "last_quality_score": 2,
-    "last_dispatch": "2026-12-15T17:02:38Z"
+    "last_dispatch": "2026-12-16T18:54:03Z"
   },
   "heartbeat": {
     "last_dispatch": "2026-12-16T08:00:22Z",
