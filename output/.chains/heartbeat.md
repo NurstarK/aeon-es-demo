@@ -1,13 +1,15 @@
-Heartbeat is finished for today, and I sent no notification. Nothing new needed attention.
+Heartbeat ran clean (HEARTBEAT_OK) and I sent no notification. I'm wrapping up with the summary.
 
-HEARTBEAT_OK · STATUS_PAGE=WATCH
+## Heartbeat — 2026-12-16 08:00 UTC (ambient)
 
-- **Skills:** digest has 20 successes in 20 runs and heartbeat has 19 in 19. Nothing is failed or stuck.
-- **Issues:** there are no open issues and no urgent labels.
-- **Stalled PRs:** four Dependabot PRs (#2, #3, #6, #7) are still open past 24 hours. I reported them on 2026-11-27 and 2026-12-03, so I skipped them as duplicates. They keep the status page at 🟡 WATCH.
-- **Token pulse:** I left the section out because there are no token reports.
+- **Skills:** the fleet is healthy. digest is 21/21 and heartbeat is 20/20, with no failed, stuck or degraded skills.
+- **Issues:** `memory/issues/INDEX.md` lists no open issues, and there are no urgent-labelled issues.
+- **Open PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24h. I already reported them on 2026-11-27 and 2026-12-03, so I deduped them. This is the only reason the page reads 🟡 WATCH.
+- **Missing skills:** none. Only digest and heartbeat are enabled, and both ran within the last day.
+- **Token pulse:** I left this section out because there are no `token-report` files.
 
 ## Summary
-- **Modified:** `docs/status.md`. Updated time is 2026-12-15 17:03 UTC, and the skill table now shows the last-success timestamps from `memory/cron-state.json`.
-- **Created:** `memory/logs/2026-12-15.md`, with the heartbeat entry.
-- **Follow-up:** someone needs to merge or close the four Dependabot PRs. Otherwise the page stays at WATCH.
+- Rewrote `docs/status.md` as 🟡 WATCH, updated 2026-12-16 08:00 UTC. The next scheduled run is digest at 14:00 UTC.
+- Created `memory/logs/2026-12-16.md` with the `### heartbeat` entry (`mode: ambient`, `STATUS_PAGE=WATCH`).
+- No notification sent, because nothing new needed attention.
+- Follow-up: the operator may want to merge or close the four stale Dependabot PRs.
