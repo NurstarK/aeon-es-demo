@@ -1,11 +1,9 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-15T17:04:03Z",
-  "quality_score": 2,
-  "assessment": "Well-structured digest with specific CVE-style claims, product names, tweet and repo URLs, and version cutoffs that cannot be verified from the output and show no retrieval trail, so it is capped at 2.",
-  "flags": [
-    "unverifiable_claim"
-  ],
+  "last_analyzed": "2026-12-16T18:56:16Z",
+  "quality_score": 3,
+  "assessment": "Transparent, threshold-based skip that names its one verified item with a source URL and logs the dropped candidates, but no digest was sent and the cited figures could not be independently checked.",
+  "flags": [],
   "avg_score": 3.05,
   "history": [
     {
@@ -132,6 +130,12 @@
       "date": "2026-12-15",
       "score": 2,
       "ts": "2026-12-15T17:04:03Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-16",
+      "score": 3,
+      "ts": "2026-12-16T18:56:16Z",
       "harness": "claude"
     }
   ]
