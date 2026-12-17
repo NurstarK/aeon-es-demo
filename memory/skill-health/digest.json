@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-16T18:56:16Z",
-  "quality_score": 3,
-  "assessment": "Transparent, threshold-based skip that names its one verified item with a source URL and logs the dropped candidates, but no digest was sent and the cited figures could not be independently checked.",
+  "last_analyzed": "2026-12-17T14:38:06Z",
+  "quality_score": 4,
+  "assessment": "Substantive, well-structured security digest with concrete mitigations and source links; the specific CVEs, versions, and figures are plausible for a web-sourced run but could not be checked against the links here.",
   "flags": [],
-  "avg_score": 3.05,
+  "avg_score": 3.09,
   "history": [
     {
       "date": "2026-11-26",
@@ -136,6 +136,12 @@
       "date": "2026-12-16",
       "score": 3,
       "ts": "2026-12-16T18:56:16Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-17",
+      "score": 4,
+      "ts": "2026-12-17T14:38:06Z",
       "harness": "claude"
     }
   ]

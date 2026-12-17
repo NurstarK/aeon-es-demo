@@ -1,0 +1,232 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "digest - 2026-12-17"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "item1",
+        "sep2",
+        "item2",
+        "sep3",
+        "item3",
+        "sep4",
+        "also_head",
+        "also_pgb",
+        "also_ios"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Redis confirmed a GitHub-token supply-chain breach and rotated its package signing keys, while a kTLS flaw gives local root on every kernel since 4.20.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "story1",
+        "body1",
+        "why1"
+      ]
+    },
+    "story1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Redis breach: malicious GitHub workflows, APT/RPM signing key replaced",
+        "href": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "source": "redis.io"
+      }
+    },
+    "body1": {
+      "type": "Text",
+      "props": {
+        "text": "Attackers used compromised GitHub tokens on Dec 14 to push malicious workflows into Redis repos (9 public) and took 8.4 MB of backups from 26 entry-tier customer databases. Redis found no confirmed tampering of packages or images, but replaced the signing key and re-signed APT/RPM metadata.",
+        "variant": "body"
+      }
+    },
+    "why1": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if you install from packages.redis.io, swap in the new key before your next install or update; review anything installed since Dec 14.",
+        "variant": "muted"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "story2",
+        "body2",
+        "why2"
+      ]
+    },
+    "story2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "\"Dirty Wrap\" (CVE-2026-145930): Linux kTLS local root, kernels since v4.20",
+        "href": "https://seclists.org/oss-sec/2026/q4/1214",
+        "source": "oss-sec"
+      }
+    },
+    "body2": {
+      "type": "Text",
+      "props": {
+        "text": "Unprivileged users can overwrite page cache of read-only files and reach root; exploit confirmed on six major distros, and container-to-host escalation is possible. Stable fixes shipped Dec 14 (6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9).",
+        "variant": "body"
+      }
+    },
+    "why2": {
+      "type": "Alert",
+      "props": {
+        "title": "Why it matters",
+        "message": "Until patched, run `install tls /bin/false` in modprobe.d and unload the module (blacklisting alone is not enough). Ubuntu 22.04/24.04 load it by default.",
+        "type": "warning"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "story3",
+        "body3",
+        "why3"
+      ]
+    },
+    "story3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PHP critical-rated security release, Dec 17",
+        "href": "https://www.php.net/archive/2026.php",
+        "source": "php.net"
+      }
+    },
+    "body3": {
+      "type": "Text",
+      "props": {
+        "text": "PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 shipped in the regular cycle with issues rated critical, though per the announcement they need non-default or uncommon setups.",
+        "variant": "body"
+      }
+    },
+    "why3": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: patch on your normal cadence; check your config against the advisory.",
+        "variant": "muted"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "also_head": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance:",
+        "level": "h3"
+      }
+    },
+    "also_pgb": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "also_pgb_text",
+        "also_pgb_link",
+        "also_pgb_end"
+      ]
+    },
+    "also_pgb_text": {
+      "type": "Text",
+      "props": {
+        "text": "PgBouncer 1.26.2 fixes 10 CVEs (",
+        "variant": "body"
+      }
+    },
+    "also_pgb_link": {
+      "type": "Link",
+      "props": {
+        "label": "changelog",
+        "href": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+      }
+    },
+    "also_pgb_end": {
+      "type": "Text",
+      "props": {
+        "text": ")",
+        "variant": "body"
+      }
+    },
+    "also_ios": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "also_ios_text",
+        "also_ios_link",
+        "also_ios_end"
+      ]
+    },
+    "also_ios_text": {
+      "type": "Text",
+      "props": {
+        "text": "iOS app camera access despite \"Don't Allow\", CVE-2026-86990 (",
+        "variant": "body"
+      }
+    },
+    "also_ios_link": {
+      "type": "Link",
+      "props": {
+        "label": "writeup",
+        "href": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+      }
+    },
+    "also_ios_end": {
+      "type": "Text",
+      "props": {
+        "text": ")",
+        "variant": "body"
+      }
+    }
+  }
+}
