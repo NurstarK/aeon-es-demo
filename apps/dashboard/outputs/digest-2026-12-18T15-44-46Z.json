@@ -1,0 +1,246 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Daily digest - 2026-12-18"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "i1_stack",
+        "sep2",
+        "i2_stack",
+        "sep3",
+        "i3_stack",
+        "sep4",
+        "also_stack"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: A 1Password autofill side channel still leaks emails on default settings, Contabo customers are still getting answers a month after a breach, and Mistral shipped open-weight 5 Nano/Flash.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "i1_h": {
+      "type": "Heading",
+      "props": {
+        "text": "1. 1Password extension leaks name, email, partial card via autofill",
+        "level": "h3"
+      }
+    },
+    "i1_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Any page loaded while the vault is unlocked could rebuild saved values by measuring the inline autofill menu height, in about 15-30s. Card digits were fixed in 8.12.48.25 and names in 8.12.50.20. Emails still leak on default settings.",
+        "variant": "body"
+      }
+    },
+    "i1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: update to 8.12.50.20+ and turn off \"Show emails and usernames in autofill suggestions\" (Settings > Autofill & save > Suggestions), the only email mitigation.",
+        "variant": "caption"
+      }
+    },
+    "i1_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "1Password autofill leak writeup",
+        "href": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "source": "terra.security"
+      }
+    },
+    "i1_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "i1_h",
+        "i1_desc",
+        "i1_why",
+        "i1_link"
+      ]
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "i2_h": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Contabo breach: customer says disclosure took ~33 days, object storage key dead",
+        "level": "h3"
+      }
+    },
+    "i2_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Per one customer's account, an intruder was inside from 13-14 Nov. Contabo cannot rule out access to his servers and mentions an unspecified \"additional access path\" found after the investigation was closed. His Object Storage key stopped working and his backups have been unreachable for 35 nights. The public incident page still says \"Resolved\".",
+        "variant": "body"
+      }
+    },
+    "i2_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if you host on Contabo, rotate credentials and verify off-site backups now. Single-customer account, not confirmed by Contabo.",
+        "variant": "caption"
+      }
+    },
+    "i2_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Contabo breach customer account",
+        "href": "https://chalmovsky.com/posts/contabo",
+        "source": "chalmovsky.com"
+      }
+    },
+    "i2_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "i2_h",
+        "i2_desc",
+        "i2_why",
+        "i2_link"
+      ]
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "i3_h": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Mistral 5 Nano (95B/7B active) and Flash (422B/24B active) in preview, open weights",
+        "level": "h3"
+      }
+    },
+    "i3_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Weights on Hugging Face under a modified MIT license that is free unless you earn significant revenue from hosting them. API pricing is $0.105/$0.30 (Nano) and $0.21/$0.60 (Flash) per M tokens in/out. Mistral reports Flash at 40.4 on the Artificial Analysis Intelligence Index. All benchmarks are vendor-reported.",
+        "variant": "body"
+      }
+    },
+    "i3_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Model",
+          "Input ($/M tokens)",
+          "Output ($/M tokens)"
+        ],
+        "rows": [
+          [
+            "Nano",
+            "$0.105",
+            "$0.30"
+          ],
+          [
+            "Flash",
+            "$0.21",
+            "$0.60"
+          ]
+        ]
+      }
+    },
+    "i3_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Flash, Artificial Analysis Intelligence Index (vendor-reported)",
+        "value": "40.4"
+      }
+    },
+    "i3_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: cheap open-weight coding/cyber model option, but check the revenue clause before commercial hosting.",
+        "variant": "caption"
+      }
+    },
+    "i3_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Mistral 5 announcement",
+        "href": "https://mistral.ai/news/mistral-5/",
+        "source": "mistral.ai"
+      }
+    },
+    "i3_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "i3_h",
+        "i3_desc",
+        "i3_table",
+        "i3_stat",
+        "i3_why",
+        "i3_link"
+      ]
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "also_h": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      }
+    },
+    "also_link1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Germany approves ISP IP-address retention",
+        "href": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+        "source": "bundestag.de"
+      }
+    },
+    "also_link2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Magnolia, a free post-quantum CA in Europe",
+        "href": "https://blog.magnolia-ca.eu/hello/",
+        "source": "blog.magnolia-ca.eu"
+      }
+    },
+    "also_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "also_h",
+        "also_link1",
+        "also_link2"
+      ]
+    }
+  }
+}

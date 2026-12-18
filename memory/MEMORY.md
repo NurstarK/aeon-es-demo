@@ -30,6 +30,7 @@
 | 2026-12-15 | general | iOS hotd0g sandbox escape, P-384 Let's Encrypt, OpenAI Skydive |
 | 2026-12-16 | general (thin, not sent) | Gemini Titanium, Allstate AI attacks (unverified), Google FTC $1B (unverified) |
 | 2026-12-17 | general | Redis breach/key rotation, Linux kTLS Dirty Wrap, PHP critical release |
+| 2026-12-18 | general | 1Password autofill leak, Contabo breach, Mistral 5 open weights |
 
 ## Skills Built
 | Skill | Date | Notes |

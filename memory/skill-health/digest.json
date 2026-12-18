@@ -1,10 +1,12 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-17T14:38:06Z",
-  "quality_score": 4,
-  "assessment": "Substantive, well-structured security digest with concrete mitigations and source links; the specific CVEs, versions, and figures are plausible for a web-sourced run but could not be checked against the links here.",
-  "flags": [],
-  "avg_score": 3.09,
+  "last_analyzed": "2026-12-18T15:44:46Z",
+  "quality_score": 2,
+  "assessment": "Well-structured and appropriately hedged digest, but its many specific figures, dates, prices, and URLs cannot be verified from the output alone and no fetch provenance is shown, so it stays at fluent-but-unverifiable.",
+  "flags": [
+    "unverifiable_claim"
+  ],
+  "avg_score": 3.04,
   "history": [
     {
       "date": "2026-11-26",
@@ -142,6 +144,12 @@
       "date": "2026-12-17",
       "score": 4,
       "ts": "2026-12-17T14:38:06Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-18",
+      "score": 2,
+      "ts": "2026-12-18T15:44:46Z",
       "harness": "claude"
     }
   ]

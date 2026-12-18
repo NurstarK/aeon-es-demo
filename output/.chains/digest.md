@@ -1,20 +1,20 @@
-*digest - 2026-12-17*
+*Daily digest - 2026-12-18*
 
-_TL;DR: Redis confirmed a GitHub-token supply-chain breach and rotated its package signing keys, while a kTLS flaw gives local root on every kernel since 4.20._
+_TL;DR: A 1Password autofill side channel still leaks emails on default settings, Contabo customers are still getting answers a month after a breach, and Mistral shipped open-weight 5 Nano/Flash._
 
-1. *Redis breach: malicious GitHub workflows, APT/RPM signing key replaced*
-   Attackers used compromised GitHub tokens on Dec 14 to push malicious workflows into Redis repos (9 public) and took 8.4 MB of backups from 26 entry-tier customer databases. Redis found no confirmed tampering of packages or images, but replaced the signing key and re-signed APT/RPM metadata.
-   Why it matters: if you install from packages.redis.io, swap in the new key before your next install or update; review anything installed since Dec 14.
-   https://redis.io/blog/security-incident-redis-development-systems-122026/
+1. *1Password extension leaks name, email, partial card via autofill*
+   Any page loaded while the vault is unlocked could rebuild saved values by measuring the inline autofill menu height, in about 15-30s. Card digits were fixed in 8.12.48.25 and names in 8.12.50.20. Emails still leak on default settings.
+   Why it matters: update to 8.12.50.20+ and turn off "Show emails and usernames in autofill suggestions" (Settings > Autofill & save > Suggestions), the only email mitigation.
+   https://www.terra.security/blog/1leak-1password-autofill-leak
 
-2. *"Dirty Wrap" (CVE-2026-145930): Linux kTLS local root, kernels since v4.20*
-   Unprivileged users can overwrite page cache of read-only files and reach root; exploit confirmed on six major distros, and container-to-host escalation is possible. Stable fixes shipped Dec 14 (6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9).
-   Why it matters: until patched, run `install tls /bin/false` in modprobe.d and unload the module (blacklisting alone is not enough). Ubuntu 22.04/24.04 load it by default.
-   https://seclists.org/oss-sec/2026/q4/1214
+2. *Contabo breach: customer says disclosure took ~33 days, object storage key dead*
+   Per one customer's account, an intruder was inside from 13-14 Nov. Contabo cannot rule out access to his servers and mentions an unspecified "additional access path" found after the investigation was closed. His Object Storage key stopped working and his backups have been unreachable for 35 nights. The public incident page still says "Resolved".
+   Why it matters: if you host on Contabo, rotate credentials and verify off-site backups now. Single-customer account, not confirmed by Contabo.
+   https://chalmovsky.com/posts/contabo
 
-3. *PHP critical-rated security release, Dec 17*
-   PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 shipped in the regular cycle with issues rated critical, though per the announcement they need non-default or uncommon setups.
-   Why it matters: patch on your normal cadence; check your config against the advisory.
-   https://www.php.net/archive/2026.php
+3. *Mistral 5 Nano (95B/7B active) and Flash (422B/24B active) in preview, open weights*
+   Weights on Hugging Face under a modified MIT license that is free unless you earn significant revenue from hosting them. API pricing is $0.105/$0.30 (Nano) and $0.21/$0.60 (Flash) per M tokens in/out. Mistral reports Flash at 40.4 on the Artificial Analysis Intelligence Index. All benchmarks are vendor-reported.
+   Why it matters: cheap open-weight coding/cyber model option, but check the revenue clause before commercial hosting.
+   https://mistral.ai/news/mistral-5/
 
-*Also worth a glance:* PgBouncer 1.26.2 fixes 10 CVEs ([changelog](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)) · iOS app camera access despite "Don't Allow", CVE-2026-86990 ([writeup](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/))
+*Also worth a glance:* Germany approves ISP IP-address retention (https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) · Magnolia, a free post-quantum CA in Europe (https://blog.magnolia-ca.eu/hello/)
