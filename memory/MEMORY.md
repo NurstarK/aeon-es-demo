@@ -31,6 +31,7 @@
 | 2026-12-16 | general (thin, not sent) | Gemini Titanium, Allstate AI attacks (unverified), Google FTC $1B (unverified) |
 | 2026-12-17 | general | Redis breach/key rotation, Linux kTLS Dirty Wrap, PHP critical release |
 | 2026-12-18 | general | 1Password autofill leak, Contabo breach, Mistral 5 open weights |
+| 2026-12-19 | general (thin, not sent) | GitLab PQ SSH keys, Gemini Helium |
 
 ## Skills Built
 | Skill | Date | Notes |

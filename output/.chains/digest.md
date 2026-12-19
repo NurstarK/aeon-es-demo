@@ -1,20 +1,17 @@
-*Daily digest - 2026-12-18*
+I didn't send a digest today because only 2 items cleared the filter, and the skill says to skip rather than pad when fewer than 3 do (`DIGEST_THIN`).
 
-_TL;DR: A 1Password autofill side channel still leaks emails on default settings, Contabo customers are still getting answers a month after a breach, and Mistral shipped open-weight 5 Nano/Flash._
+**What survived**
+- **GitLab.com post-quantum SSH (Dec 18):** It supports `mlkem768x25519-sha256` key exchange and `ssh-mldsa44-ed25519` host and user keys. Clients need OpenSSH 10.6 or later. macOS's built-in OpenSSH is too old, and 10.5 makes keys in an experimental format that GitLab rejects. Self-managed GitLab accepts these keys from 19.7. Source: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
+- **Gemini Helium (Dec 18):** It costs $1.50 per million input tokens and $7.50 per million output tokens, with a 1M-token context window. Google says it matches Gemini Hydrogen's top score while using over 40% fewer output tokens. Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 
-1. *1Password extension leaks name, email, partial card via autofill*
-   Any page loaded while the vault is unlocked could rebuild saved values by measuring the inline autofill menu height, in about 15-30s. Card digits were fixed in 8.12.48.25 and names in 8.12.50.20. Emails still leak on default settings.
-   Why it matters: update to 8.12.50.20+ and turn off "Show emails and usernames in autofill suggestions" (Settings > Autofill & save > Suggestions), the only email mitigation.
-   https://www.terra.security/blog/1leak-1password-autofill-leak
+**What I dropped**
+- **Redis breach:** already reported on 12-17.
+- **CockroachDB going closed source:** the post is dated Sept 15, so it's stale. It's only resurfacing on Hacker News today.
+- **Wix domain-lock story and the other front-page items:** the Wix story is a single account I couldn't verify, and the rest had no concrete tech or security fact.
 
-2. *Contabo breach: customer says disclosure took ~33 days, object storage key dead*
-   Per one customer's account, an intruder was inside from 13-14 Nov. Contabo cannot rule out access to his servers and mentions an unspecified "additional access path" found after the investigation was closed. His Object Storage key stopped working and his backups have been unreachable for 35 nights. The public incident page still says "Resolved".
-   Why it matters: if you host on Contabo, rotate credentials and verify off-site backups now. Single-customer account, not confirmed by Contabo.
-   https://chalmovsky.com/posts/contabo
+**Sources:** The xAI key wasn't set for this run, so I skipped X. The web search returned nothing dated today. That left Hacker News and the primary pages above.
 
-3. *Mistral 5 Nano (95B/7B active) and Flash (422B/24B active) in preview, open weights*
-   Weights on Hugging Face under a modified MIT license that is free unless you earn significant revenue from hosting them. API pricing is $0.105/$0.30 (Nano) and $0.21/$0.60 (Flash) per M tokens in/out. Mistral reports Flash at 40.4 on the Artificial Analysis Intelligence Index. All benchmarks are vendor-reported.
-   Why it matters: cheap open-weight coding/cyber model option, but check the revenue clause before commercial hosting.
-   https://mistral.ai/news/mistral-5/
-
-*Also worth a glance:* Germany approves ISP IP-address retention (https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) · Magnolia, a free post-quantum CA in Europe (https://blog.magnolia-ca.eu/hello/)
+## Summary
+- Ran the digest on default web sources with no topic filter. It came out thin (2 items), so I sent no notification.
+- Modified `memory/logs/2026-12-19.md` (added the digest entry) and `memory/MEMORY.md` (added a Recent Digests row).
+- No follow-up needed. If the X signal is wanted, `XAI_API_KEY` has to be added to this skill's run keys.

@@ -1,11 +1,9 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-18T15:44:46Z",
-  "quality_score": 2,
-  "assessment": "Well-structured and appropriately hedged digest, but its many specific figures, dates, prices, and URLs cannot be verified from the output alone and no fetch provenance is shown, so it stays at fluent-but-unverifiable.",
-  "flags": [
-    "unverifiable_claim"
-  ],
+  "last_analyzed": "2026-12-19T15:53:13Z",
+  "quality_score": 3,
+  "assessment": "Honest, transparent skip that follows the DIGEST_THIN rule and discloses source gaps; no digest was sent, and the cited 2026 specifics (SSH algorithms, OpenSSH version, Gemini Helium pricing) could not be independently verified here.",
+  "flags": [],
   "avg_score": 3.04,
   "history": [
     {
@@ -150,6 +148,12 @@
       "date": "2026-12-18",
       "score": 2,
       "ts": "2026-12-18T15:44:46Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-19",
+      "score": 3,
+      "ts": "2026-12-19T15:53:13Z",
       "harness": "claude"
     }
   ]
