@@ -32,6 +32,7 @@
 | 2026-12-17 | general | Redis breach/key rotation, Linux kTLS Dirty Wrap, PHP critical release |
 | 2026-12-18 | general | 1Password autofill leak, Contabo breach, Mistral 5 open weights |
 | 2026-12-19 | general (thin, not sent) | GitLab PQ SSH keys, Gemini Helium |
+| 2026-12-20 | general (thin, not sent) | 1Password fake-recruiter RCA, TypeScript 7.1 Content Mappers |
 
 ## Skills Built
 | Skill | Date | Notes |

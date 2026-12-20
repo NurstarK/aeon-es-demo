@@ -1,17 +1,19 @@
-I didn't send a digest today because only 2 items cleared the filter, and the skill says to skip rather than pad when fewer than 3 do (`DIGEST_THIN`).
+Only two items cleared the filter today, so I classified it `DIGEST_THIN` and sent no notification.
 
-**What survived**
-- **GitLab.com post-quantum SSH (Dec 18):** It supports `mlkem768x25519-sha256` key exchange and `ssh-mldsa44-ed25519` host and user keys. Clients need OpenSSH 10.6 or later. macOS's built-in OpenSSH is too old, and 10.5 makes keys in an experimental format that GitLab rejects. Self-managed GitLab accepts these keys from 19.7. Source: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
-- **Gemini Helium (Dec 18):** It costs $1.50 per million input tokens and $7.50 per million output tokens, with a 1M-token context window. Google says it matches Gemini Hydrogen's top score while using over 40% fewer output tokens. Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+**Survivors**
+1. **1Password root-cause analysis.** A fake LinkedIn recruiter's coding exercise compromised a developer's personal machine on Nov 14. The attacker then moved to the corporate Linux machine and stole a GitHub token. Private repos were downloaded from Nov 17. Malicious code ran in production for 24 minutes on Nov 19 before rollback. Only the US environment was affected, and 1Password says no vault data was accessed. It is retiring corporate Linux devices and moving recovery codes from six digits to ten alphanumeric characters. Source: [The Register](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662).
+2. **TypeScript 7.1 Content Mappers.** This is a plugin system in `tsc` that lets `.sql`, `.toml`, `.vue` and `.graphql` files be imported into `.ts` with full type checking and no generated `.d.ts` files. You still need a bundler or loader to run the code. Source: [colinhacks.com](https://colinhacks.com/essays/typescript-content-mappers).
 
-**What I dropped**
-- **Redis breach:** already reported on 12-17.
-- **CockroachDB going closed source:** the post is dated Sept 15, so it's stale. It's only resurfacing on Hacker News today.
-- **Wix domain-lock story and the other front-page items:** the Wix story is a single account I couldn't verify, and the rest had no concrete tech or security fact.
+**Dropped**
+- Cloudflare fingerprinting: the only source was an image.
+- Anthropic and Opus 5.5 threads: opinion, not verifiable facts.
+- Birch and Swinnerton-Dyer rank conjecture preprint: unverified.
+- Google sign-in for search: no verifiable detail fetched.
 
-**Sources:** The xAI key wasn't set for this run, so I skipped X. The web search returned nothing dated today. That left Hacker News and the primary pages above.
+The xAI X search was skipped because `XAI_API_KEY` wasn't in this run's keys (`key-unset`). The WebSearch query returned only stale, undated results.
 
 ## Summary
-- Ran the digest on default web sources with no topic filter. It came out thin (2 items), so I sent no notification.
-- Modified `memory/logs/2026-12-19.md` (added the digest entry) and `memory/MEMORY.md` (added a Recent Digests row).
-- No follow-up needed. If the X signal is wanted, `XAI_API_KEY` has to be added to this skill's run keys.
+- Read the skill, memory and recent logs, then gathered from the HN front page, one WebSearch and two WebFetch reads of primary sources.
+- Created `memory/logs/2026-12-20.md` with the digest entry.
+- Added a row to the "Recent Digests" table in `memory/MEMORY.md`.
+- Follow-up: set `XAI_API_KEY` for this skill if you want X coverage. Thin days have been recurring (12-16, 12-19, 12-20).

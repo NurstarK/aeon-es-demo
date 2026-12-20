@@ -1,8 +1,8 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-19T15:53:13Z",
+  "last_analyzed": "2026-12-20T14:28:41Z",
   "quality_score": 3,
-  "assessment": "Honest, transparent skip that follows the DIGEST_THIN rule and discloses source gaps; no digest was sent, and the cited 2026 specifics (SSH algorithms, OpenSSH version, Gemini Helium pricing) could not be independently verified here.",
+  "assessment": "Completed the digest with two cited, specific items and disclosed its dropped items and skipped X source, but it sent no notification, so the send half of the job was not done; the cited claims could not be checked here.",
   "flags": [],
   "avg_score": 3.04,
   "history": [
@@ -154,6 +154,12 @@
       "date": "2026-12-19",
       "score": 3,
       "ts": "2026-12-19T15:53:13Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-20",
+      "score": 3,
+      "ts": "2026-12-20T14:28:41Z",
       "harness": "claude"
     }
   ]
