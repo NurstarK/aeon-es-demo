@@ -1,12 +1,16 @@
-HEARTBEAT_OK · STATUS_PAGE=WATCH. Nothing needs the operator's attention, so I sent no notification.
+HEARTBEAT_OK · STATUS_PAGE=WATCH
 
-- **Skills:** `digest` has run 25 of 25 times and `heartbeat` 24 of 24. Nothing has failed, nothing is stuck, and neither skill is overdue.
-- **PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24 hours. I didn't re-report them, because they were already reported on 2026-11-27 and 2026-12-03. They are why the page reads WATCH.
-- **Issues:** No urgent GitHub issues, and `memory/issues/INDEX.md` has no open issues.
-- **Memory:** Nothing in `memory/MEMORY.md` is flagged for follow-up.
-- **Next run:** The next scheduled run is heartbeat at 08:00 UTC tomorrow.
+Nothing is failed or stuck. The fleet has 2 skills, and both are healthy:
+- **digest:** 26/26 runs succeeded. Its last success was 2026-12-20 14:28 UTC.
+- **heartbeat:** 25/25 runs succeeded. Its last success was 2026-12-20 14:28 UTC, about 27h ago, which is inside the 36h self-check limit.
+
+There are no open issues and no urgent-labeled issues. Four Dependabot PRs (#2, #3, #6, #7) have been open for more than 24h. I already reported them on 2026-11-27 and 2026-12-03, so I deduped them and sent no notification.
+
+`docs/status.md` now reads 🟡 WATCH (because of the four PRs) with Updated 2026-12-21 17:52 UTC. There was no token report, so I left out the Token pulse section.
 
 ## Summary
-- I regenerated `docs/status.md`, updated 2026-12-20 14:27 UTC, with the overall status at 🟡 WATCH.
-- I created `memory/logs/2026-12-20.md` with the heartbeat entry.
-- No follow-up is needed. The dependency PRs are still waiting on a merge or close decision.
+- Ran the ambient fleet check with P0–P3 reviewed. P3 was not flagged.
+- Rewrote `docs/status.md`.
+- Created `memory/logs/2026-12-21.md` with the heartbeat entry.
+- No notification sent, because nothing new needed attention.
+- Follow-up: the operator may want to merge or close the stale Dependabot PRs.

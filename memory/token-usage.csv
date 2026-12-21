@@ -50,3 +50,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-19,digest,claude-haiku-5-5,14,3124,179998,43806
 2026-12-20,heartbeat,claude-sonnet-5-5,12,2544,185288,42112
 2026-12-20,digest,claude-haiku-5-5,16,3041,233947,31657
+2026-12-21,heartbeat,claude-sonnet-5-5,12,2377,197408,29539
