@@ -33,6 +33,7 @@
 | 2026-12-18 | general | 1Password autofill leak, Contabo breach, Mistral 5 open weights |
 | 2026-12-19 | general (thin, not sent) | GitLab PQ SSH keys, Gemini Helium |
 | 2026-12-20 | general (thin, not sent) | 1Password fake-recruiter RCA, TypeScript 7.1 Content Mappers |
+| 2026-12-21 | general | skills.sh infostealer, OpenAI EIM1 incident, yubikey-agent PQ SSH |
 
 ## Skills Built
 | Skill | Date | Notes |
