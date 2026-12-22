@@ -1,0 +1,283 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-22"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "item1",
+        "sep2",
+        "item2",
+        "sep3",
+        "item3"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: OpenWrt patched an unauthenticated root RCE in uHTTPd, Anthropic shipped Opus/Sonnet 5.6 with new routing classifiers, and Moonshot launched a $0.30/M-token 1M-context Kimi K3.2 Flash.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i1_h",
+        "i1_badge",
+        "i1_desc",
+        "i1_alert",
+        "i1_why",
+        "i1_link"
+      ]
+    },
+    "i1_h": {
+      "type": "Heading",
+      "props": {
+        "text": "1. OpenWrt 25.12.7 fixes unauthenticated root RCE in uHTTPd",
+        "level": "h3"
+      }
+    },
+    "i1_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Security",
+        "variant": "destructive"
+      }
+    },
+    "i1_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Anyone who can reach the router's web interface can run commands as root without authentication. The default firewall blocks WAN access to uHTTPd, so exposure is mainly LAN or other reachable networks. No CVE ID given in the announcement.",
+        "variant": "body"
+      }
+    },
+    "i1_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Security advisory",
+        "message": "Unauthenticated root RCE in uHTTPd. No CVE ID given in the announcement.",
+        "type": "warning"
+      }
+    },
+    "i1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: upgrade now, and check whether the web UI is exposed beyond the LAN.",
+        "variant": "body"
+      }
+    },
+    "i1_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "OpenWrt 25.12.7 fixes unauthenticated root RCE in uHTTPd",
+        "href": "https://lwn.net/Articles/1115634/",
+        "source": "lwn.net"
+      }
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i2_h",
+        "i2_badge",
+        "i2_desc",
+        "i2_grid",
+        "i2_why",
+        "i2_link"
+      ]
+    },
+    "i2_h": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Anthropic releases Opus 5.6 and Sonnet 5.6",
+        "level": "h3"
+      }
+    },
+    "i2_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Model release",
+        "variant": "default"
+      }
+    },
+    "i2_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Pricing is unchanged ($4/$20 and $2/$10 per M tokens). Thinking is always on, and requests that disable it return an error. Classifiers now reroute cryptography/number theory queries (both models) and LLM pretraining research (Opus only) to the 5.5 models. Sonnet 5.6 is slightly lower on Terminal-Bench 4.1 (67.9% vs 68.8%).",
+        "variant": "body"
+      }
+    },
+    "i2_grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "i2_stat_opus",
+        "i2_stat_sonnet",
+        "i2_stat_tb"
+      ]
+    },
+    "i2_stat_opus": {
+      "type": "Stat",
+      "props": {
+        "label": "Opus 5.6 price (input / output per M tokens)",
+        "value": "$4 / $20"
+      }
+    },
+    "i2_stat_sonnet": {
+      "type": "Stat",
+      "props": {
+        "label": "Sonnet 5.6 price (input / output per M tokens)",
+        "value": "$2 / $10"
+      }
+    },
+    "i2_stat_tb": {
+      "type": "Stat",
+      "props": {
+        "label": "Sonnet 5.6 Terminal-Bench 4.1",
+        "value": "67.9%",
+        "delta": "vs 68.8% for 5.5",
+        "trend": "down"
+      }
+    },
+    "i2_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: API code that sets thinking off will break, and crypto or pretraining work may silently run on 5.5. Sonnet 5.6 costs about 10% more than 5.5 in Claude Code at default effort.",
+        "variant": "body"
+      }
+    },
+    "i2_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Anthropic releases Opus 5.6 and Sonnet 5.6",
+        "href": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "source": "anthropic.com"
+      }
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i3_h",
+        "i3_badge",
+        "i3_desc",
+        "i3_grid",
+        "i3_why",
+        "i3_link"
+      ]
+    },
+    "i3_h": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Moonshot launches Kimi K3.2 Flash",
+        "level": "h3"
+      }
+    },
+    "i3_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Model launch",
+        "variant": "secondary"
+      }
+    },
+    "i3_desc": {
+      "type": "Text",
+      "props": {
+        "text": "$0.30 input / $1.20 output per M tokens, cached input $0.006, 1M context, image and video input. Live in Kimi apps and Kimi Code. API and open weights are promised \"in the coming weeks\".",
+        "variant": "body"
+      }
+    },
+    "i3_grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "i3_stat_in",
+        "i3_stat_out",
+        "i3_stat_cached",
+        "i3_stat_ctx"
+      ]
+    },
+    "i3_stat_in": {
+      "type": "Stat",
+      "props": {
+        "label": "Input price per M tokens",
+        "value": "$0.30"
+      }
+    },
+    "i3_stat_out": {
+      "type": "Stat",
+      "props": {
+        "label": "Output price per M tokens",
+        "value": "$1.20"
+      }
+    },
+    "i3_stat_cached": {
+      "type": "Stat",
+      "props": {
+        "label": "Cached input price per M tokens",
+        "value": "$0.006"
+      }
+    },
+    "i3_stat_ctx": {
+      "type": "Stat",
+      "props": {
+        "label": "Context window",
+        "value": "1M"
+      }
+    },
+    "i3_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: a cheap long-context option to benchmark once the API opens. Page gives no numeric scores.",
+        "variant": "body"
+      }
+    },
+    "i3_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Moonshot launches Kimi K3.2 Flash",
+        "href": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "source": "kimi.ai"
+      }
+    }
+  }
+}

@@ -1,10 +1,12 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-21T17:53:04Z",
-  "quality_score": 3,
-  "assessment": "Four cited items with source URLs, a coherent TL;DR, and the right date, but the specific facts and IDs can't be verified from the output, and the TL;DR's blanket framing of Meta's ad feed overstates the item's off-by-default detail.",
-  "flags": [],
-  "avg_score": 3.04,
+  "last_analyzed": "2026-12-22T14:57:59Z",
+  "quality_score": 2,
+  "assessment": "Well-structured digest, but its specific model releases, pricing, benchmark figures, and URLs cannot be verified from the output, and the Opus/Sonnet 5.6 claims are absent from the current model list, so the output is capped at 2.",
+  "flags": [
+    "unverifiable_claim"
+  ],
+  "avg_score": 3,
   "history": [
     {
       "date": "2026-11-26",
@@ -166,6 +168,12 @@
       "date": "2026-12-21",
       "score": 3,
       "ts": "2026-12-21T17:53:04Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-22",
+      "score": 2,
+      "ts": "2026-12-22T14:57:59Z",
       "harness": "claude"
     }
   ]

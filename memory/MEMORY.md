@@ -34,6 +34,7 @@
 | 2026-12-19 | general (thin, not sent) | GitLab PQ SSH keys, Gemini Helium |
 | 2026-12-20 | general (thin, not sent) | 1Password fake-recruiter RCA, TypeScript 7.1 Content Mappers |
 | 2026-12-21 | general | skills.sh infostealer, OpenAI EIM1 incident, yubikey-agent PQ SSH |
+| 2026-12-22 | general | OpenWrt uHTTPd root RCE, Opus/Sonnet 5.6, Kimi K3.2 Flash |
 
 ## Skills Built
 | Skill | Date | Notes |
