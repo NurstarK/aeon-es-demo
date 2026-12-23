@@ -1,0 +1,174 @@
+{
+  "root": "card_digest",
+  "state": {},
+  "elements": {
+    "card_digest": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-23"
+      },
+      "children": [
+        "tldr",
+        "sep_1",
+        "item1_heading",
+        "item1_body",
+        "item1_why",
+        "item1_story",
+        "sep_2",
+        "item2_heading",
+        "item2_body",
+        "item2_why",
+        "item2_story",
+        "sep_3",
+        "also_heading",
+        "also_text",
+        "also_hn_link",
+        "also_other_items",
+        "sep_4",
+        "thin_day"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Anthropic dropped guaranteed schema-valid JSON on Claude 5.6+ and bills failed responses; GLM-5.4 weights landed; Cloudflare quietly removed a \"we don't train LLMs\" line.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item1_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Claude 5.6+ no longer guarantees schema-valid JSON, and failures are billed",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "item1_body": {
+      "type": "Text",
+      "props": {
+        "text": "Anthropic's Structured Outputs docs now warn output may not match your schema on Claude 5.6 and later. The API returns success with a `schema_enforcement_failed` flag, SDKs don't auto-retry, and failed (even batch \"succeeded\") responses are charged. Hidden pre-JSON tokens count toward max_tokens; Anthropic suggests roughly doubling it. Claude 5.5, Fable 5.2 and Mythos Preview are unaffected, and no silent rerouting happens without opt-in.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "item1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: pipelines moving to 5.6 need their own validation and retry, and a bigger max_tokens budget, or they will pay for broken output.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "item1_story": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Anthropic announces Claude 5.6, kills guaranteed JSON outputs and bills you when it fails",
+        "href": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "source": "notebookcheck.net"
+      },
+      "children": []
+    },
+    "sep_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item2_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Z.ai publishes GLM-5.4 weights (754B, Loop Transformer)",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "item2_body": {
+      "type": "Text",
+      "props": {
+        "text": "The model card claims a first flagship on a Loop Transformer architecture, with quality comparable to 2T-3T-parameter models. It supports SGLang, vLLM and Transformers. The license is listed only as \"other\" and the card has no benchmarks, so the capability claim is the developers' own.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "item2_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: another large open-weights option for self-hosting, but check the license terms first.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "item2_story": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GLM-5.4 model card",
+        "href": "https://huggingface.co/zai-org/GLM-5.4",
+        "source": "huggingface.co"
+      },
+      "children": []
+    },
+    "sep_3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "also_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "also_text": {
+      "type": "Text",
+      "props": {
+        "text": "Cloudflare's Responsible AI page dropped its \"we do not train LLMs ourselves\" sentence between Dec 8 and Dec 15 archive snapshots; the replacement wording and what is trained on customer data are unconfirmed.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "also_hn_link": {
+      "type": "Link",
+      "props": {
+        "label": "HN",
+        "href": "https://news.ycombinator.com/item?id=51016411"
+      },
+      "children": []
+    },
+    "also_other_items": {
+      "type": "Text",
+      "props": {
+        "text": "Moonshot and OpenWrt items from yesterday not repeated.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep_4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "thin_day": {
+      "type": "Text",
+      "props": {
+        "text": "Thin day: two items cleared the bar.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}
