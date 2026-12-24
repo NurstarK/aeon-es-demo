@@ -1,17 +1,19 @@
-*Digest - 2026-12-23*
+*Digest - 2026-12-24*
 
-_TL;DR: Anthropic dropped guaranteed schema-valid JSON on Claude 5.6+ and bills failed responses; GLM-5.4 weights landed; Cloudflare quietly removed a "we don't train LLMs" line._
+_TL;DR: A Dutch court banned Meta camera-glasses sales on GDPR grounds, Nvidia said it will build frontier language models, and Rust 1.101.0 shipped._
 
-1. *Claude 5.6+ no longer guarantees schema-valid JSON, and failures are billed*
-   Anthropic's Structured Outputs docs now warn output may not match your schema on Claude 5.6 and later. The API returns success with a `schema_enforcement_failed` flag, SDKs don't auto-retry, and failed (even batch "succeeded") responses are charged. Hidden pre-JSON tokens count toward max_tokens; Anthropic suggests roughly doubling it. Claude 5.5, Fable 5.2 and Mythos Preview are unaffected, and no silent rerouting happens without opt-in.
-   Why it matters: pipelines moving to 5.6 need their own validation and retry, and a bigger max_tokens budget, or they will pay for broken output.
-   https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
+1. *Amsterdam court bans Meta camera-glasses sales in the Netherlands*
+   In preliminary injunction proceedings, the court found the glasses violate the GDPR because bystanders' data goes to Meta's servers without consent. It ordered an immediate sales ban and barred further processing of stored recordings, including AI training. Penalties are EUR 100,000 per day (sales ban capped at EUR 10M). The ruling is provisionally enforceable even if Meta appeals.
+   Why it matters: this is the first court-ordered halt on camera wearables under the GDPR. Other EU regulators and plaintiffs now have a template, and the training-data bar affects Meta's AI pipeline.
+   https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct
 
-2. *Z.ai publishes GLM-5.4 weights (754B, Loop Transformer)*
-   The model card claims a first flagship on a Loop Transformer architecture, with quality comparable to 2T-3T-parameter models. It supports SGLang, vLLM and Transformers. The license is listed only as "other" and the card has no benchmarks, so the capability claim is the developers' own.
-   Why it matters: another large open-weights option for self-hosting, but check the license terms first.
-   https://huggingface.co/zai-org/GLM-5.4
+2. *Rust 1.101.0 released*
+   Adds configurable default build profiles (`build.profile`, `install.profile`), stable `#[optimize(size|speed|none)]`, stable `trim-paths`, and `SyncView`. Cargo now fetches git dependencies through the `git` CLI by default; `net.git-fetch-with-cli=false` restores the old behavior.
+   Why it matters: the git CLI default can change SSH and credential behavior in CI. Check builds that use git dependencies.
+   https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/
 
-*Also worth a glance:* Cloudflare's Responsible AI page dropped its "we do not train LLMs ourselves" sentence between Dec 8 and Dec 15 archive snapshots; the replacement wording and what is trained on customer data are unconfirmed ([HN](https://news.ycombinator.com/item?id=51016411)) · Moonshot and OpenWrt items from yesterday not repeated.
+3. *Huang: Nvidia will be a frontier AI model company*
+   In a No Priors interview released Dec 22, Huang said Nvidia is pushing Nemotron-4 toward the language-model frontier, with partners such as Mistral, Perplexity and Cognition fine-tuning the base models. The claims are single-source (Huang's own interview).
+   https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
 
-_Thin day: two items cleared the bar._
+*Also worth a glance:* Samsung moves SmartThings API access for Home Assistant behind a paywall (https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)

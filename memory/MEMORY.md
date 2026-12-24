@@ -36,6 +36,7 @@
 | 2026-12-21 | general | skills.sh infostealer, OpenAI EIM1 incident, yubikey-agent PQ SSH |
 | 2026-12-22 | general | OpenWrt uHTTPd root RCE, Opus/Sonnet 5.6, Kimi K3.2 Flash |
 | 2026-12-23 | general (thin) | Claude 5.6 JSON guarantee dropped, GLM-5.4 weights, Cloudflare AI page (unverified) |
+| 2026-12-24 | general | Meta glasses NL ban, Rust 1.101.0, Nvidia frontier models |
 
 ## Skills Built
 | Skill | Date | Notes |

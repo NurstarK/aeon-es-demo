@@ -1,0 +1,215 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-24"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "item1",
+        "sep2",
+        "item2",
+        "sep3",
+        "item3",
+        "sep4",
+        "glance"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: A Dutch court banned Meta camera-glasses sales on GDPR grounds, Nvidia said it will build frontier language models, and Rust 1.101.0 shipped.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "story1",
+        "d1a",
+        "d1b"
+      ]
+    },
+    "story1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Amsterdam court bans Meta camera-glasses sales in the Netherlands",
+        "href": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+        "source": "thefirewall.eu"
+      },
+      "children": []
+    },
+    "d1a": {
+      "type": "Text",
+      "props": {
+        "text": "In preliminary injunction proceedings, the court found the glasses violate the GDPR because bystanders' data goes to Meta's servers without consent. It ordered an immediate sales ban and barred further processing of stored recordings, including AI training. Penalties are EUR 100,000 per day (sales ban capped at EUR 10M). The ruling is provisionally enforceable even if Meta appeals.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "d1b": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: this is the first court-ordered halt on camera wearables under the GDPR. Other EU regulators and plaintiffs now have a template, and the training-data bar affects Meta's AI pipeline.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "story2",
+        "d2a",
+        "d2b"
+      ]
+    },
+    "story2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Rust 1.101.0 released",
+        "href": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+        "source": "blog.rust-lang.org"
+      },
+      "children": []
+    },
+    "d2a": {
+      "type": "Text",
+      "props": {
+        "text": "Adds configurable default build profiles (`build.profile`, `install.profile`), stable `#[optimize(size|speed|none)]`, stable `trim-paths`, and `SyncView`. Cargo now fetches git dependencies through the `git` CLI by default; `net.git-fetch-with-cli=false` restores the old behavior.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "d2b": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: the git CLI default can change SSH and credential behavior in CI. Check builds that use git dependencies.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "story3",
+        "d3a",
+        "badge3",
+        "d3b"
+      ]
+    },
+    "story3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Huang: Nvidia will be a frontier AI model company",
+        "href": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "source": "vectorwire.ai"
+      },
+      "children": []
+    },
+    "d3a": {
+      "type": "Text",
+      "props": {
+        "text": "In a No Priors interview released Dec 22, Huang said Nvidia is pushing Nemotron-4 toward the language-model frontier, with partners such as Mistral, Perplexity and Cognition fine-tuning the base models.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "badge3": {
+      "type": "Badge",
+      "props": {
+        "text": "Single-source",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "d3b": {
+      "type": "Text",
+      "props": {
+        "text": "The claims are single-source (Huang's own interview).",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "glance": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "glanceHead",
+        "glanceText",
+        "glanceLink"
+      ]
+    },
+    "glanceHead": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "glanceText": {
+      "type": "Text",
+      "props": {
+        "text": "Samsung moves SmartThings API access for Home Assistant behind a paywall.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "glanceLink": {
+      "type": "Link",
+      "props": {
+        "label": "Changes to the SmartThings integration for Home Assistant",
+        "href": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942"
+      },
+      "children": []
+    }
+  }
+}

@@ -1,10 +1,10 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-23T15:47:06Z",
-  "quality_score": 3,
-  "assessment": "Completes the digest job with two sourced items, appropriate hedging on the unconfirmed GLM license and Cloudflare wording, and a thin-day note; specifics and URLs could not be checked from this output alone, so no flag is raised.",
+  "last_analyzed": "2026-12-24T16:27:24Z",
+  "quality_score": 4,
+  "assessment": "Completes the digest job with a TL;DR, specific items, cited URLs, and a flagged single-source claim; I could not open the links to confirm the details, so the score is not higher.",
   "flags": [],
-  "avg_score": 3,
+  "avg_score": 3.03,
   "history": [
     {
       "date": "2026-11-26",
@@ -178,6 +178,12 @@
       "date": "2026-12-23",
       "score": 3,
       "ts": "2026-12-23T15:47:06Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-24",
+      "score": 4,
+      "ts": "2026-12-24T16:27:24Z",
       "harness": "claude"
     }
   ]
