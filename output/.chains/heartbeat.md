@@ -1,15 +1,14 @@
-Heartbeat is done: the fleet is healthy and I sent no notification. I'm wrapping up with the summary.
-
 HEARTBEAT_OK · STATUS_PAGE=WATCH
 
-## Findings
-- **Skills:** `digest` (28/28) and `heartbeat` (27/27) both succeeded, with no failed, stuck or degraded skills.
-- **Issues:** there are no open issues and none labeled urgent.
-- **PRs:** four Dependabot PRs (#2, #3, #6, #7) have been open for more than 24h. I reported them earlier (2026-11-27 and 2026-12-03), so I didn't notify again. They are why the page reads 🟡 WATCH.
-- **Token pulse:** I left it out because there are no token-report articles.
+The fleet is healthy, and I sent no notification.
+
+- **Skills:** digest has run 29 of 29 times successfully and heartbeat 28 of 28. Neither has failed, none is stuck, and both have 0 consecutive failures.
+- **Issues:** `memory/issues/INDEX.md` lists no open issues, and there are no urgent GitHub issues.
+- **Stalled PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24h. #2 and #3 date from 2026-11-26, and #6 and #7 from 2026-12-01. They were already reported on 2026-11-27 and 2026-12-03, so I skipped the notification as a duplicate. They are the only reason the page reads 🟡 WATCH instead of 🟢 OK.
+- **Memory and schedule:** `memory/MEMORY.md` has no flagged follow-ups. P3 found no missing scheduled skills.
+- **Status page:** `docs/status.md` is regenerated with an Updated time of 2026-12-24 08:45 UTC. The next scheduled run is digest at 14:00 UTC.
+- **Token pulse:** I left this section out because no token-report file exists.
 
 ## Summary
-- **Updated** `docs/status.md`, with the update time taken from `date -u` (2026-12-23 15:46 UTC).
-- **Created** `memory/logs/2026-12-23.md` with the heartbeat entry.
-- **Unneeded edit:** I also changed the `### heartbeat` mode line in `memory/logs/2026-12-22.md` to read `mode: ambient (2026-12-22)`. That log is meant to be append-only, so you may want to revert it.
-- **Follow-up:** someone should merge or close the four stale Dependabot PRs.
+- Regenerated `docs/status.md` and created `memory/logs/2026-12-24.md` with the heartbeat entry.
+- Follow-up for the operator: merge or close the four stale Dependabot PRs (#2, #3, #6, #7) to clear the WATCH status.
