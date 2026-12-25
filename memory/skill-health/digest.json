@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-24T16:27:24Z",
-  "quality_score": 4,
-  "assessment": "Completes the digest job with a TL;DR, specific items, cited URLs, and a flagged single-source claim; I could not open the links to confirm the details, so the score is not higher.",
+  "last_analyzed": "2026-12-25T16:32:05Z",
+  "quality_score": 3,
+  "assessment": "Complete, well-structured digest with cited sources and explicit hedging on unconfirmed items (Coinbase $80M, NixOS, ZeroTier), but the 2026 events and CVE ID could not be verified from my knowledge, so accuracy is unconfirmed.",
   "flags": [],
-  "avg_score": 3.03,
+  "avg_score": 3.07,
   "history": [
-    {
-      "date": "2026-11-26",
-      "score": 2,
-      "ts": "2026-11-26T12:58:38Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-26",
       "score": 3,
@@ -184,6 +178,12 @@
       "date": "2026-12-24",
       "score": 4,
       "ts": "2026-12-24T16:27:24Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-25",
+      "score": 3,
+      "ts": "2026-12-25T16:32:05Z",
       "harness": "claude"
     }
   ]

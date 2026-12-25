@@ -1,0 +1,186 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-25"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "i1_title",
+        "i1_body",
+        "i1_why",
+        "i1_link",
+        "sep2",
+        "i2_title",
+        "i2_body",
+        "i2_why",
+        "i2_link",
+        "sep3",
+        "i3_title",
+        "i3_body",
+        "i3_why",
+        "i3_link",
+        "sep4",
+        "also",
+        "also_nix",
+        "also_nix_link",
+        "also_zt",
+        "also_zt_link"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: A year-old root backdoor was found in Debian's anacron, Apple patched a zero-click AirDrop identity bug, and Coinbase confirmed a platform bug let attackers take corporate funds.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "i1_title": {
+      "type": "Heading",
+      "props": {
+        "text": "Backdoor in upstream anacron 2.3-46 to 2.3-53 (since Dec 2025)",
+        "level": "h3"
+      }
+    },
+    "i1_body": {
+      "type": "Text",
+      "props": {
+        "text": "Google Security found it during a Debian package audit. A hidden hash check lets a 4KB /tmp/anacron-XXXXXXX file matching a specific sha256 run as root. The payload is unknown. It was reported to Debian on Dec 23.",
+        "variant": "body"
+      }
+    },
+    "i1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: it landed in Debian Testing and Ubuntu 26.10, so check your hosts now: dpkg -l anacron, and look for 4KB /tmp/anacron-* files.",
+        "variant": "body"
+      }
+    },
+    "i1_link": {
+      "type": "Link",
+      "props": {
+        "label": "oss-security post",
+        "href": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "i2_title": {
+      "type": "Heading",
+      "props": {
+        "text": "Zero-click AirDrop identity spoof via a BoringSSL certificate bug (CVE-2026-114015)",
+        "level": "h3"
+      }
+    },
+    "i2_body": {
+      "type": "Text",
+      "props": {
+        "text": "libboringssl silently drops a malformed leaf certificate, so the next certificate in the chain becomes the peer identity. An attacker can pose as the victim's own account, and AirDrop then auto-accepts files even in Contacts Only mode. The researchers chained it to kernel code execution on iOS 27.3 but did not publish the exploits.",
+        "variant": "body"
+      }
+    },
+    "i2_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: update every device on the account to iOS 27.3.1. A separate key-theft issue is unpatched, so use Receiving Off on devices you can't update.",
+        "variant": "body"
+      }
+    },
+    "i2_link": {
+      "type": "Link",
+      "props": {
+        "label": "calif.io AirDrop research",
+        "href": "https://calif.io/research/airdrop"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "i3_title": {
+      "type": "Heading",
+      "props": {
+        "text": "Coinbase confirms corporate funds taken through a trading-platform bug",
+        "level": "h3"
+      }
+    },
+    "i3_body": {
+      "type": "Text",
+      "props": {
+        "text": "Coinbase says a small amount of corporate cash was taken, that the bug is patched, and that customer funds were not affected. Press reports of about $80M, mostly USDC swapped to ETH and DAI, are not confirmed by Coinbase.",
+        "variant": "body"
+      }
+    },
+    "i3_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: this was a logic flaw in the platform, not a breach of its systems. The affected function has not been disclosed.",
+        "variant": "body"
+      }
+    },
+    "i3_link": {
+      "type": "Link",
+      "props": {
+        "label": "crypto.news report",
+        "href": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "also": {
+      "type": "Text",
+      "props": {
+        "text": "Also worth a glance:",
+        "variant": "caption"
+      }
+    },
+    "also_nix": {
+      "type": "Text",
+      "props": {
+        "text": "NixOS user reports a backdoor disguised as a nix update service (unverified).",
+        "variant": "muted"
+      }
+    },
+    "also_nix_link": {
+      "type": "Link",
+      "props": {
+        "label": "HN thread: NixOS backdoor report",
+        "href": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+      }
+    },
+    "also_zt": {
+      "type": "Text",
+      "props": {
+        "text": "ZeroTier posted a data security incident notice (page content not retrievable).",
+        "variant": "muted"
+      }
+    },
+    "also_zt_link": {
+      "type": "Link",
+      "props": {
+        "label": "ZeroTier status notice",
+        "href": "https://status.zerotier.com/posts/details/PEAUZTB"
+      }
+    }
+  }
+}
