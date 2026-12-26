@@ -1,14 +1,13 @@
 HEARTBEAT_OK · STATUS_PAGE=WATCH
 
-The ambient fleet check found nothing new, so I sent no notification.
+The fleet is healthy. The page reads WATCH only because four dependency PRs are still idle.
 
-- **Skills:** `digest` has run 30 times with 30 successes. `heartbeat` has run 29 times with 29 successes. Neither has failed or is stuck.
-- **Issues:** the issue tracker has no open issues, and no GitHub issues are labeled urgent.
-- **PRs:** four Dependabot PRs (#2, #3, #6, #7) have been open for more than 24 hours. I reported them on 2026-11-27 and 2026-12-03, so I didn't notify again. They are the only reason the page reads 🟡 WATCH.
-- **Missing skills:** none. Only `digest` and `heartbeat` are enabled, and both are on schedule.
-- **Token pulse:** I left this section off the page because there are no token-report articles.
+- **Skills:** digest has 31 of 31 runs successful and heartbeat 30 of 30. Nothing is failed, stuck or degraded.
+- **Issues:** `memory/issues/INDEX.md` has no open issues, and no GitHub issues are labelled urgent.
+- **Stalled PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24h. I didn't notify, because they were already reported earlier and the dedup rule says not to repeat them.
+- **Token pulse:** I left this section out because there are no token-report files.
 
 ## Summary
-- Rewrote `docs/status.md` with a 2026-12-25 08:57 UTC timestamp, WATCH status, current skill-health rows, and the next run (`digest` at 14:00 UTC).
-- Created `memory/logs/2026-12-25.md` with the heartbeat entry.
-- No follow-up needed beyond the operator deciding whether to merge or close the Dependabot PRs.
+- Regenerated `docs/status.md` with the 2026-12-26 08:35 UTC timestamp. It now shows the latest digest and heartbeat runs from 2026-12-25.
+- Created `memory/logs/2026-12-26.md` with the heartbeat entry.
+- No notification sent. Nothing new needs a decision. The dependency PRs could be merged or closed whenever you like.
