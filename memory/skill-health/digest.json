@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-25T16:32:05Z",
-  "quality_score": 3,
-  "assessment": "Complete, well-structured digest with cited sources and explicit hedging on unconfirmed items (Coinbase $80M, NixOS, ZeroTier), but the 2026 events and CVE ID could not be verified from my knowledge, so accuracy is unconfirmed.",
+  "last_analyzed": "2026-12-26T15:16:58Z",
+  "quality_score": 4,
+  "assessment": "Substantive, well-structured digest with inline source URLs and hedged attribution (e.g., the njRAT claim is labeled as forum-user claims Blizzard has not confirmed); specifics could not be checked against the live sources from here, so verifiability is not fully confirmed.",
   "flags": [],
-  "avg_score": 3.07,
+  "avg_score": 3.1,
   "history": [
-    {
-      "date": "2026-11-26",
-      "score": 3,
-      "ts": "2026-11-26T22:17:03Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-27",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-25",
       "score": 3,
       "ts": "2026-12-25T16:32:05Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-26",
+      "score": 4,
+      "ts": "2026-12-26T15:16:58Z",
       "harness": "claude"
     }
   ]

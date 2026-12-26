@@ -38,6 +38,7 @@
 | 2026-12-23 | general (thin) | Claude 5.6 JSON guarantee dropped, GLM-5.4 weights, Cloudflare AI page (unverified) |
 | 2026-12-24 | general | Meta glasses NL ban, Rust 1.101.0, Nvidia frontier models |
 | 2026-12-25 | general | anacron root backdoor, AirDrop 0-click TLS bug, Coinbase platform bug |
+| 2026-12-26 | general | Gem security incident, SC2 malware files, TRACE Act fight |
 
 ## Skills Built
 | Skill | Date | Notes |

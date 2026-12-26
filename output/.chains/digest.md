@@ -1,20 +1,20 @@
-*Digest - 2026-12-25*
+*Digest - 2026-12-26*
 
-_TL;DR: A year-old root backdoor was found in Debian's anacron, Apple patched a zero-click AirDrop identity bug, and Coinbase confirmed a platform bug let attackers take corporate funds._
+_TL;DR: Gem's recruiting platform is offline after a security incident, Blizzard is cleaning up suspected malware in StarCraft 2 custom-game files, and open-source AI backers are organizing against the TRACE Act._
 
-1. *Backdoor in upstream anacron 2.3-46 to 2.3-53 (since Dec 2025)*
-   Google Security found it during a Debian package audit. A hidden hash check lets a 4KB `/tmp/anacron-XXXXXXX` file matching a specific sha256 run as root. The payload is unknown. It was reported to Debian on Dec 23.
-   Why it matters: it landed in Debian Testing and Ubuntu 26.10, so check your hosts now: `dpkg -l anacron`, and look for 4KB `/tmp/anacron-*` files.
-   https://www.openwall.com/lists/oss-security/2026/12/24/12
+1. *Gem recruiting platform offline after security incident*
+   Gem took its platform offline on Dec 24, ended all sessions and revoked API and integration credentials. ATS, Slack and other integrations are interrupted. The status page showed Major Outage on all components and no customer steps yet; Gem says it will contact affected customers directly.
+   Why it matters: if you use Gem, expect to reconnect integrations and watch for direct outreach before trusting any related email.
+   https://status.gem.com
 
-2. *Zero-click AirDrop identity spoof via a BoringSSL certificate bug (CVE-2026-114015)*
-   `libboringssl` silently drops a malformed leaf certificate, so the next certificate in the chain becomes the peer identity. An attacker can pose as the victim's own account, and AirDrop then auto-accepts files even in Contacts Only mode. The researchers chained it to kernel code execution on iOS 27.3 but did not publish the exploits.
-   Why it matters: update every device on the account to iOS 27.3.1. A separate key-theft issue is unpatched, so use Receiving Off on devices you can't update.
-   https://calif.io/research/airdrop
+2. *Blizzard disables StarCraft 2 map publishing over suspicious cached files*
+   Blizzard banned accounts and deleted their maps. It says a small number of players had suspicious files cached and it has no evidence they were run. Forum users claim the files are njRAT hidden in preview images, in the Battle.net Cache\TMP folder. Blizzard has not confirmed this.
+   Why it matters: SC2 players who browsed Arcade custom games should run an AV scan and check that folder.
+   https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305
 
-3. *Coinbase confirms corporate funds taken through a trading-platform bug*
-   Coinbase says a small amount of corporate cash was taken, that the bug is patched, and that customer funds were not affected. Press reports of about $80M, mostly USDC swapped to ETH and DAI, are not confirmed by Coinbase.
-   Why it matters: this was a logic flaw in the platform, not a breach of its systems. The affected function has not been disclosed.
-   https://crypto.news/coinbase-confirms-corporate-funds-theft/
+3. *Open-source AI backers organize to fight the TRACE Act*
+   A coalition (Hugging Face, Mozilla, Finney Foundation, Open Intelligence Foundation, DeFi Education Fund) is building a Washington presence before the new Congress. The TRACE Act would force platforms like Hugging Face and GitHub to verify the identity of users who upload or download certain models from adversary nations.
+   Why it matters: if it passes, it would add ID checks for model hosting and downloads in the US.
+   https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
 
-*Also worth a glance:* NixOS user reports a backdoor disguised as a nix update service (unverified, HN thread: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) · ZeroTier posted a data security incident notice (page content not retrievable: https://status.zerotier.com/posts/details/PEAUZTB)
+*Also worth a glance:* Freenet 1.0 released Dec 25, with backwards-compatibility commitment for apps (https://freenet.org/about/news/freenet-1-0/) · Glibc cbrt is not monotonic (https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic)
