@@ -39,6 +39,7 @@
 | 2026-12-24 | general | Meta glasses NL ban, Rust 1.101.0, Nvidia frontier models |
 | 2026-12-25 | general | anacron root backdoor, AirDrop 0-click TLS bug, Coinbase platform bug |
 | 2026-12-26 | general | Gem security incident, SC2 malware files, TRACE Act fight |
+| 2026-12-27 | general | Gemini cryptanalysis safeguards, Epoch open-model lag, Asahi 7.4 |
 
 ## Skills Built
 | Skill | Date | Notes |

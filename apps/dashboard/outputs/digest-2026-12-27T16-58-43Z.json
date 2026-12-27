@@ -1,0 +1,277 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest: General - 2026-12-27"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "item1",
+        "sep2",
+        "item2",
+        "sep3",
+        "item3",
+        "sep4",
+        "glance"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Google adds crypto-breaking guardrails to Gemini, Epoch puts the open-model lag behind the frontier at about 11 months, and Asahi Linux makes progress on M3 and M5 Macs.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h1",
+        "t1a",
+        "t1b",
+        "l1"
+      ]
+    },
+    "h1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Google DeepMind adds cryptanalysis safeguards to Gemini",
+        "level": "h3"
+      }
+    },
+    "t1a": {
+      "type": "Text",
+      "props": {
+        "text": "Google will update its prohibited-use policy to ban using its models to weaken widely used cryptography. Safeguards are rolling out on its latest models (Carbon, Neon). Defensive work such as PQC porting and proof checking stays allowed, and Google admits the guardrails may refuse some legitimate requests.",
+        "variant": "body"
+      }
+    },
+    "t1b": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if you do legitimate crypto research or PQC migration with Gemini, expect false-positive refusals.",
+        "variant": "muted"
+      }
+    },
+    "l1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "href": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "source": "Google DeepMind"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h2",
+        "t2a",
+        "g2",
+        "t2b",
+        "l2"
+      ]
+    },
+    "h2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Epoch: laptop-sized open models trail the frontier by about 11 months",
+        "level": "h3"
+      }
+    },
+    "t2a": {
+      "type": "Text",
+      "props": {
+        "text": "Open-weight models under 40B parameters reach frontier capability about 11.2 months later (90% CI 9.8-12.2). The lag has widened from 6.3 months in Jan 2024 to 16.2 months now. Meta's Muse Glimmer 1.5 (30B) leads at 156.3 ECI. Epoch forecasts a laptop-sized match for Claude Fable 5 around mid-2027.",
+        "variant": "body"
+      }
+    },
+    "g2": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "s2a",
+        "s2b",
+        "s2c",
+        "s2d"
+      ]
+    },
+    "s2a": {
+      "type": "Stat",
+      "props": {
+        "label": "Average lag, open models under 40B (90% CI 9.8-12.2)",
+        "value": "11.2 months"
+      }
+    },
+    "s2b": {
+      "type": "Stat",
+      "props": {
+        "label": "Lag in Jan 2024",
+        "value": "6.3 months"
+      }
+    },
+    "s2c": {
+      "type": "Stat",
+      "props": {
+        "label": "Lag now",
+        "value": "16.2 months",
+        "delta": "widened from 6.3 months",
+        "trend": "up"
+      }
+    },
+    "s2d": {
+      "type": "Stat",
+      "props": {
+        "label": "Meta Muse Glimmer 1.5 (30B) ECI, leader",
+        "value": "156.3"
+      }
+    },
+    "t2b": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: this is a planning baseline for local-inference and on-device agent roadmaps.",
+        "variant": "muted"
+      }
+    },
+    "l2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Epoch: laptop-sized open models ECI gap",
+        "href": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "source": "Epoch AI"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h3",
+        "t3a",
+        "t3b",
+        "l3"
+      ]
+    },
+    "h3": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Asahi Linux 7.4 progress report: M5 boots, M3 virtualization",
+        "level": "h3"
+      }
+    },
+    "t3a": {
+      "type": "Text",
+      "props": {
+        "text": "Initial M5 DeviceTrees are enough to boot to a framebuffer. M3 gets CPU operating-point data and the virtualization workarounds, so hardware-accelerated VMs should work on M3. A TAS2770 clock-edge fix landed in Linux 7.4 and resolves speakersafetyd crashes at 96 kHz.",
+        "variant": "body"
+      }
+    },
+    "t3b": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: M3 owners are closer to a usable Asahi setup.",
+        "variant": "muted"
+      }
+    },
+    "l3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Asahi Linux 7.4 progress report",
+        "href": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "source": "Asahi Linux"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "glance": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "hg",
+        "sp",
+        "alert",
+        "tg",
+        "dav"
+      ]
+    },
+    "hg": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      }
+    },
+    "sp": {
+      "type": "StoryLink",
+      "props": {
+        "title": "New SHA-512 collision paper (eprint 2026/3595)",
+        "href": "https://eprint.iacr.org/2026/3595",
+        "source": "eprint.iacr.org",
+        "score": "335 pts on HN"
+      }
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Unverified claims",
+        "message": "I couldn't fetch the paper (403), so the claims are unverified.",
+        "type": "warning"
+      }
+    },
+    "tg": {
+      "type": "Text",
+      "props": {
+        "text": "Prior work covers only reduced-round variants (about 38 of 80 steps), not full SHA-512.",
+        "variant": "body"
+      }
+    },
+    "dav": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Dav1d 1.6.0 released",
+        "href": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "source": "jbkempf.com"
+      }
+    }
+  }
+}

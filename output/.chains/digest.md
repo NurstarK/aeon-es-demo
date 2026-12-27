@@ -1,20 +1,20 @@
-*Digest - 2026-12-26*
+*General - 2026-12-27*
 
-_TL;DR: Gem's recruiting platform is offline after a security incident, Blizzard is cleaning up suspected malware in StarCraft 2 custom-game files, and open-source AI backers are organizing against the TRACE Act._
+_TL;DR: Google adds crypto-breaking guardrails to Gemini, Epoch puts the open-model lag behind the frontier at about 11 months, and Asahi Linux makes progress on M3 and M5 Macs._
 
-1. *Gem recruiting platform offline after security incident*
-   Gem took its platform offline on Dec 24, ended all sessions and revoked API and integration credentials. ATS, Slack and other integrations are interrupted. The status page showed Major Outage on all components and no customer steps yet; Gem says it will contact affected customers directly.
-   Why it matters: if you use Gem, expect to reconnect integrations and watch for direct outreach before trusting any related email.
-   https://status.gem.com
+1. *Google DeepMind adds cryptanalysis safeguards to Gemini*
+   Google will update its prohibited-use policy to ban using its models to weaken widely used cryptography. Safeguards are rolling out on its latest models (Carbon, Neon). Defensive work such as PQC porting and proof checking stays allowed, and Google admits the guardrails may refuse some legitimate requests.
+   Why it matters: if you do legitimate crypto research or PQC migration with Gemini, expect false-positive refusals.
+   https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
 
-2. *Blizzard disables StarCraft 2 map publishing over suspicious cached files*
-   Blizzard banned accounts and deleted their maps. It says a small number of players had suspicious files cached and it has no evidence they were run. Forum users claim the files are njRAT hidden in preview images, in the Battle.net Cache\TMP folder. Blizzard has not confirmed this.
-   Why it matters: SC2 players who browsed Arcade custom games should run an AV scan and check that folder.
-   https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305
+2. *Epoch: laptop-sized open models trail the frontier by about 11 months*
+   Open-weight models under 40B parameters reach frontier capability about 11.2 months later (90% CI 9.8-12.2). The lag has widened from 6.3 months in Jan 2024 to 16.2 months now. Meta's Muse Glimmer 1.5 (30B) leads at 156.3 ECI. Epoch forecasts a laptop-sized match for Claude Fable 5 around mid-2027.
+   Why it matters: this is a planning baseline for local-inference and on-device agent roadmaps.
+   https://epoch.ai/data-insights/laptop-open-models-eci-gap
 
-3. *Open-source AI backers organize to fight the TRACE Act*
-   A coalition (Hugging Face, Mozilla, Finney Foundation, Open Intelligence Foundation, DeFi Education Fund) is building a Washington presence before the new Congress. The TRACE Act would force platforms like Hugging Face and GitHub to verify the identity of users who upload or download certain models from adversary nations.
-   Why it matters: if it passes, it would add ID checks for model hosting and downloads in the US.
-   https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+3. *Asahi Linux 7.4 progress report: M5 boots, M3 virtualization*
+   Initial M5 DeviceTrees are enough to boot to a framebuffer. M3 gets CPU operating-point data and the virtualization workarounds, so hardware-accelerated VMs should work on M3. A TAS2770 clock-edge fix landed in Linux 7.4 and resolves speakersafetyd crashes at 96 kHz.
+   Why it matters: M3 owners are closer to a usable Asahi setup.
+   https://asahilinux.org/2026/12/progress-report-7-4/
 
-*Also worth a glance:* Freenet 1.0 released Dec 25, with backwards-compatibility commitment for apps (https://freenet.org/about/news/freenet-1-0/) · Glibc cbrt is not monotonic (https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic)
+*Also worth a glance:* New SHA-512 collision paper is on HN (335 pts, [eprint 2026/3595](https://eprint.iacr.org/2026/3595)). I couldn't fetch it (403), so the claims are unverified. Prior work covers only reduced-round variants (about 38 of 80 steps), not full SHA-512. · [Dav1d 1.6.0](https://jbkempf.com/blog/2026/dav1d-1.6.0/) released.

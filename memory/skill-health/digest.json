@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-26T15:16:58Z",
-  "quality_score": 4,
-  "assessment": "Substantive, well-structured digest with inline source URLs and hedged attribution (e.g., the njRAT claim is labeled as forum-user claims Blizzard has not confirmed); specifics could not be checked against the live sources from here, so verifiability is not fully confirmed.",
+  "last_analyzed": "2026-12-27T16:58:43Z",
+  "quality_score": 3,
+  "assessment": "Complete, well-structured digest with source URLs and honest flagging of one failed fetch, but several precise figures and the unsourced SHA-512 prior-work claim cannot be checked from the output alone.",
   "flags": [],
-  "avg_score": 3.1,
+  "avg_score": 3.07,
   "history": [
-    {
-      "date": "2026-11-27",
-      "score": 4,
-      "ts": "2026-11-27T14:21:00Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-28",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-26",
       "score": 4,
       "ts": "2026-12-26T15:16:58Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-27",
+      "score": 3,
+      "ts": "2026-12-27T16:58:43Z",
       "harness": "claude"
     }
   ]
