@@ -1,13 +1,11 @@
-HEARTBEAT_OK · STATUS_PAGE=WATCH
+HEARTBEAT_OK · STATUS_PAGE=WATCH (2026-12-27 10:08 UTC). I sent no notification.
 
-The fleet is healthy. The page reads WATCH only because four dependency PRs are still idle.
-
-- **Skills:** digest has 31 of 31 runs successful and heartbeat 30 of 30. Nothing is failed, stuck or degraded.
-- **Issues:** `memory/issues/INDEX.md` has no open issues, and no GitHub issues are labelled urgent.
-- **Stalled PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24h. I didn't notify, because they were already reported earlier and the dedup rule says not to repeat them.
-- **Token pulse:** I left this section out because there are no token-report files.
+- **Skills:** digest has 32/32 runs succeeded and heartbeat has 31/31. Neither has failed or is stuck. Nothing is overdue.
+- **Issues:** There are no open or urgent issues.
+- **PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24h. They were already reported earlier, so the dedup rule suppressed a repeat notification. They are why the page reads 🟡 WATCH instead of 🟢 OK.
+- **Token pulse:** I left the section out because there is no `token-report` file.
 
 ## Summary
-- Regenerated `docs/status.md` with the 2026-12-26 08:35 UTC timestamp. It now shows the latest digest and heartbeat runs from 2026-12-25.
-- Created `memory/logs/2026-12-26.md` with the heartbeat entry.
-- No notification sent. Nothing new needs a decision. The dependency PRs could be merged or closed whenever you like.
+- Rewrote `docs/status.md` with the current timestamp and the latest run data from `cron-state.json`.
+- Created `memory/logs/2026-12-27.md` with the heartbeat entry.
+- Follow-up: someone should merge or close the four stale Dependabot PRs to clear the WATCH status.
