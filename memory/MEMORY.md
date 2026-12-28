@@ -40,6 +40,7 @@
 | 2026-12-25 | general | anacron root backdoor, AirDrop 0-click TLS bug, Coinbase platform bug |
 | 2026-12-26 | general | Gem security incident, SC2 malware files, TRACE Act fight |
 | 2026-12-27 | general | Gemini cryptanalysis safeguards, Epoch open-model lag, Asahi 7.4 |
+| 2026-12-28 | general (thin) | Ansible Galaxy compromise, OpenSSH 10.7, Mistral breach (unverified) |
 
 ## Skills Built
 | Skill | Date | Notes |

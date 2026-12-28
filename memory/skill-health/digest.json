@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-27T16:58:43Z",
-  "quality_score": 3,
-  "assessment": "Complete, well-structured digest with source URLs and honest flagging of one failed fetch, but several precise figures and the unsourced SHA-512 prior-work claim cannot be checked from the output alone.",
+  "last_analyzed": "2026-12-28T20:48:33Z",
+  "quality_score": 4,
+  "assessment": "Substantive, well-sourced digest with actionable guidance and honest hedging on unverified items; specific claims are cited but not independently checked here.",
   "flags": [],
   "avg_score": 3.07,
   "history": [
-    {
-      "date": "2026-11-28",
-      "score": 4,
-      "ts": "2026-11-28T14:09:02Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-11-29",
       "score": 2,
@@ -184,6 +178,12 @@
       "date": "2026-12-27",
       "score": 3,
       "ts": "2026-12-27T16:58:43Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-28",
+      "score": 4,
+      "ts": "2026-12-28T20:48:33Z",
       "harness": "claude"
     }
   ]

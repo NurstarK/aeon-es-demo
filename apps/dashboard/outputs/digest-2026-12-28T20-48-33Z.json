@@ -1,0 +1,218 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-28"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "sec1",
+        "sep2",
+        "sec2",
+        "sep3",
+        "also",
+        "sep4",
+        "thin"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Ansible Galaxy's production infrastructure was compromised and is offline, and OpenSSH 10.7 shipped a batch of security fixes. Quiet news day otherwise.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sec1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h1",
+        "s1_body",
+        "s1_why",
+        "s1_link"
+      ]
+    },
+    "h1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Ansible Galaxy compromised via zero-day; registry offline",
+        "level": "h3"
+      }
+    },
+    "s1_body": {
+      "type": "Text",
+      "props": {
+        "text": "Lava says the attack happened Dec 7 and it found the compromise Dec 26. It reported the issue to Red Hat the same day. The Ansible Community team confirmed the incident today, and Galaxy stays offline during the investigation. Lava is withholding technical details while it coordinates disclosure.",
+        "variant": "body"
+      }
+    },
+    "s1_why": {
+      "type": "Alert",
+      "props": {
+        "title": "Why it matters",
+        "message": "any collection pulled since Dec 7 (directly, or through CI, a mirror or a cache) is suspect, and version pinning alone doesn't prove the code is unchanged. Compare saved archive SHA-256 values against the values recorded at release approval. If you can't explain a mismatch, rotate the credentials your automation could reach.",
+        "type": "warning"
+      }
+    },
+    "s1_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Ansible Galaxy compromise",
+        "href": "https://lava.security/blog/ansible-galaxy-compromise",
+        "source": "Lava",
+        "score": ""
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sec2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h2",
+        "s2_body",
+        "s2_why",
+        "s2_link"
+      ]
+    },
+    "h2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. OpenSSH 10.7 released with many security fixes",
+        "level": "h3"
+      }
+    },
+    "s2_body": {
+      "type": "Text",
+      "props": {
+        "text": "It fixes a remotely exploitable client-side use-after-free in `ssh -O proxy` multiplexing when connecting to a hostile server. It also fixes Kerberos ticket-substitution and verification issues in sshd, several host-key check bypasses (`@revoked`, `CheckHostIP`), and an RSA/SHA-1 bypass of `PubkeyAcceptedAlgorithms`. `ssh-keygen` now defaults to ECDSA P-384, and post-quantum hybrid signatures are preferred by default.",
+        "variant": "body"
+      }
+    },
+    "s2_why": {
+      "type": "Alert",
+      "props": {
+        "title": "Why it matters",
+        "message": "upgrade soon if you use ControlMaster proxy mode or Kerberos. Check for breakage first: old ControlPath sockets won't match, and a failing `KnownHostsCommand` is now fatal.",
+        "type": "warning"
+      }
+    },
+    "s2_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "OpenSSH 10.7 release notes",
+        "href": "https://www.openssh.org/releasenotes.html",
+        "source": "openssh.org",
+        "score": ""
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "also": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "also_h",
+        "also_1",
+        "also_2"
+      ]
+    },
+    "also_h": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      }
+    },
+    "also_1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "also_1_text",
+        "also_1_link"
+      ]
+    },
+    "also_1_text": {
+      "type": "Text",
+      "props": {
+        "text": "Mistral AI reportedly disclosed a breach and asked Vibe Sandbox users to rotate credentials (from the BleepingComputer headline only; the page returned 403, so details are unverified).",
+        "variant": "body"
+      }
+    },
+    "also_1_link": {
+      "type": "Link",
+      "props": {
+        "label": "BleepingComputer headline",
+        "href": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      }
+    },
+    "also_2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "also_2_text",
+        "also_2_link"
+      ]
+    },
+    "also_2_text": {
+      "type": "Text",
+      "props": {
+        "text": "Linux man-pages are no longer maintained due to lack of funding (per an LWN mailing-list post that was not readable, so this is unverified).",
+        "variant": "body"
+      }
+    },
+    "also_2_link": {
+      "type": "Link",
+      "props": {
+        "label": "LWN mailing-list post",
+        "href": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "thin": {
+      "type": "Text",
+      "props": {
+        "text": "Thin day: two items cleared the bar.",
+        "variant": "caption"
+      }
+    }
+  }
+}

@@ -1,20 +1,17 @@
-*General - 2026-12-27*
+*Digest - 2026-12-28*
 
-_TL;DR: Google adds crypto-breaking guardrails to Gemini, Epoch puts the open-model lag behind the frontier at about 11 months, and Asahi Linux makes progress on M3 and M5 Macs._
+_TL;DR: Ansible Galaxy's production infrastructure was compromised and is offline, and OpenSSH 10.7 shipped a batch of security fixes. Quiet news day otherwise._
 
-1. *Google DeepMind adds cryptanalysis safeguards to Gemini*
-   Google will update its prohibited-use policy to ban using its models to weaken widely used cryptography. Safeguards are rolling out on its latest models (Carbon, Neon). Defensive work such as PQC porting and proof checking stays allowed, and Google admits the guardrails may refuse some legitimate requests.
-   Why it matters: if you do legitimate crypto research or PQC migration with Gemini, expect false-positive refusals.
-   https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+1. *Ansible Galaxy compromised via zero-day; registry offline*
+   Lava says the attack happened Dec 7 and it found the compromise Dec 26. It reported the issue to Red Hat the same day. The Ansible Community team confirmed the incident today, and Galaxy stays offline during the investigation. Lava is withholding technical details while it coordinates disclosure.
+   Why it matters: any collection pulled since Dec 7 (directly, or through CI, a mirror or a cache) is suspect, and version pinning alone doesn't prove the code is unchanged. Compare saved archive SHA-256 values against the values recorded at release approval. If you can't explain a mismatch, rotate the credentials your automation could reach.
+   https://lava.security/blog/ansible-galaxy-compromise
 
-2. *Epoch: laptop-sized open models trail the frontier by about 11 months*
-   Open-weight models under 40B parameters reach frontier capability about 11.2 months later (90% CI 9.8-12.2). The lag has widened from 6.3 months in Jan 2024 to 16.2 months now. Meta's Muse Glimmer 1.5 (30B) leads at 156.3 ECI. Epoch forecasts a laptop-sized match for Claude Fable 5 around mid-2027.
-   Why it matters: this is a planning baseline for local-inference and on-device agent roadmaps.
-   https://epoch.ai/data-insights/laptop-open-models-eci-gap
+2. *OpenSSH 10.7 released with many security fixes*
+   It fixes a remotely exploitable client-side use-after-free in `ssh -O proxy` multiplexing when connecting to a hostile server. It also fixes Kerberos ticket-substitution and verification issues in sshd, several host-key check bypasses (`@revoked`, `CheckHostIP`), and an RSA/SHA-1 bypass of `PubkeyAcceptedAlgorithms`. `ssh-keygen` now defaults to ECDSA P-384, and post-quantum hybrid signatures are preferred by default.
+   Why it matters: upgrade soon if you use ControlMaster proxy mode or Kerberos. Check for breakage first: old ControlPath sockets won't match, and a failing `KnownHostsCommand` is now fatal.
+   https://www.openssh.org/releasenotes.html
 
-3. *Asahi Linux 7.4 progress report: M5 boots, M3 virtualization*
-   Initial M5 DeviceTrees are enough to boot to a framebuffer. M3 gets CPU operating-point data and the virtualization workarounds, so hardware-accelerated VMs should work on M3. A TAS2770 clock-edge fix landed in Linux 7.4 and resolves speakersafetyd crashes at 96 kHz.
-   Why it matters: M3 owners are closer to a usable Asahi setup.
-   https://asahilinux.org/2026/12/progress-report-7-4/
+*Also worth a glance:* Mistral AI reportedly disclosed a breach and asked Vibe Sandbox users to rotate credentials (from the [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) headline only; the page returned 403, so details are unverified) · Linux man-pages are no longer maintained due to lack of funding (per an [LWN mailing-list post](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) that was not readable, so this is unverified)
 
-*Also worth a glance:* New SHA-512 collision paper is on HN (335 pts, [eprint 2026/3595](https://eprint.iacr.org/2026/3595)). I couldn't fetch it (403), so the claims are unverified. Prior work covers only reduced-round variants (about 38 of 80 steps), not full SHA-512. · [Dav1d 1.6.0](https://jbkempf.com/blog/2026/dav1d-1.6.0/) released.
+_Thin day: two items cleared the bar._
