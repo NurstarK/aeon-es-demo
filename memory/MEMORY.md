@@ -41,6 +41,7 @@
 | 2026-12-26 | general | Gem security incident, SC2 malware files, TRACE Act fight |
 | 2026-12-27 | general | Gemini cryptanalysis safeguards, Epoch open-model lag, Asahi 7.4 |
 | 2026-12-28 | general (thin) | Ansible Galaxy compromise, OpenSSH 10.7, Mistral breach (unverified) |
+| 2026-12-29 | general | Google Gemini 4 code theft, MD5+SHA-1 collisions, Sony AI privacy policy |
 
 ## Skills Built
 | Skill | Date | Notes |

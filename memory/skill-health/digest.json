@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-28T20:48:33Z",
-  "quality_score": 4,
-  "assessment": "Substantive, well-sourced digest with actionable guidance and honest hedging on unverified items; specific claims are cited but not independently checked here.",
+  "last_analyzed": "2026-12-29T19:54:33Z",
+  "quality_score": 3,
+  "assessment": "Substantive, well-structured digest with sourced items and why-it-matters notes, but the claims are not verifiable from the output alone, the one unconfirmed item is honestly hedged, and there is no confirmation that the digest was sent.",
   "flags": [],
-  "avg_score": 3.07,
+  "avg_score": 3.1,
   "history": [
-    {
-      "date": "2026-11-29",
-      "score": 2,
-      "ts": "2026-11-29T20:27:25Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-01",
       "score": 2,
@@ -184,6 +178,12 @@
       "date": "2026-12-28",
       "score": 4,
       "ts": "2026-12-28T20:48:33Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-29",
+      "score": 3,
+      "ts": "2026-12-29T19:54:33Z",
       "harness": "claude"
     }
   ]

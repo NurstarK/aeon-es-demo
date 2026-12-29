@@ -1,0 +1,253 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-29"
+      },
+      "children": [
+        "tldr",
+        "sep0",
+        "item1",
+        "sep1",
+        "item2",
+        "sep2",
+        "item3",
+        "sep3",
+        "also"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Google disclosed a Dec 24-25 theft of Gemini 4 model code from a test environment, and a researcher published fast MD5+SHA-1 collisions.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep0": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h1",
+        "b1",
+        "w1",
+        "l1"
+      ]
+    },
+    "h1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Google: attacker copied code of Gemini 4 Hydrogen and Carbon from a test environment",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "b1": {
+      "type": "Text",
+      "props": {
+        "text": "Intruder used a vulnerability plus an employee credential in a standalone cloud testing environment on Dec 24-25. Google reports no sign of model tampering, insider involvement, or access to customer or training data, and says it has blocked access and is working with law enforcement.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "w1": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: model-weight/code theft from non-production environments is now a confirmed attack path; audit credential scope on your own test and eval environments.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "l1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Google: attacker copied code of Gemini 4 Hydrogen and Carbon from a test environment",
+        "href": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "source": "blog.google"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h2",
+        "b2",
+        "w2",
+        "l2"
+      ]
+    },
+    "h2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. First MD5+SHA-1 and MD5+SHA-0 collisions published (self-reported)",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "b2": {
+      "type": "Text",
+      "props": {
+        "text": "Extends the existing SHAttered PDFs to also collide under MD5 in under 20s on 16 cores; 1,024-way MD5+SHA-0 multicollision in the repo. Not independently reviewed yet.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "w2": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: concatenated-hash combiners (e.g. MD5||SHA-1 as in TLS 1.0/1.1) no longer give the assumed collision resistance. Live TLS sessions are not directly at risk (nonces, deprecated protocol), but any legacy dual-hash integrity check is.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "l2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "First MD5+SHA-1 and MD5+SHA-0 collisions published (self-reported)",
+        "href": "https://github.com/kpdyer/dualcoll",
+        "source": "github.com"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h3",
+        "b3",
+        "w3",
+        "l3"
+      ]
+    },
+    "h3": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Sony PlayStation privacy policy now allows AI training on personal data, no opt-out",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "b3": {
+      "type": "Text",
+      "props": {
+        "text": "Policy v10 took effect Sep 29 but emails only went out in late December. Covers voice/text chat, support call recordings, and gameplay recordings; continued use counts as consent.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "w3": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: EU/UK users may have grounds to challenge the delayed notice; no dedicated AI opt-out exists.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "l3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Sony PlayStation privacy policy now allows AI training on personal data, no opt-out",
+        "href": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "source": "notebookcheck.net"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "also": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "alsoH",
+        "alsoBadge",
+        "alsoT1",
+        "verge",
+        "sbcl"
+      ]
+    },
+    "alsoH": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "alsoBadge": {
+      "type": "Badge",
+      "props": {
+        "text": "Unverified",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "alsoT1": {
+      "type": "Text",
+      "props": {
+        "text": "HN reports Anthropic removed a Claude \"umber finch\" device-scanner module (unverified, Verge fetch blocked):",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "verge": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Anthropic removes Claude \"umber finch\" device-scanner module",
+        "href": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "source": "theverge.com"
+      },
+      "children": []
+    },
+    "sbcl": {
+      "type": "StoryLink",
+      "props": {
+        "title": "SBCL 2.7.0 released",
+        "href": "https://sbcl.org/news.html#2.7.0",
+        "source": "sbcl.org"
+      },
+      "children": []
+    }
+  }
+}

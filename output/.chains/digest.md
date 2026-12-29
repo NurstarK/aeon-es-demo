@@ -1,17 +1,20 @@
-*Digest - 2026-12-28*
+*Digest - 2026-12-29*
 
-_TL;DR: Ansible Galaxy's production infrastructure was compromised and is offline, and OpenSSH 10.7 shipped a batch of security fixes. Quiet news day otherwise._
+_TL;DR: Google disclosed a Dec 24-25 theft of Gemini 4 model code from a test environment, and a researcher published fast MD5+SHA-1 collisions._
 
-1. *Ansible Galaxy compromised via zero-day; registry offline*
-   Lava says the attack happened Dec 7 and it found the compromise Dec 26. It reported the issue to Red Hat the same day. The Ansible Community team confirmed the incident today, and Galaxy stays offline during the investigation. Lava is withholding technical details while it coordinates disclosure.
-   Why it matters: any collection pulled since Dec 7 (directly, or through CI, a mirror or a cache) is suspect, and version pinning alone doesn't prove the code is unchanged. Compare saved archive SHA-256 values against the values recorded at release approval. If you can't explain a mismatch, rotate the credentials your automation could reach.
-   https://lava.security/blog/ansible-galaxy-compromise
+1. *Google: attacker copied code of Gemini 4 Hydrogen and Carbon from a test environment*
+   Intruder used a vulnerability plus an employee credential in a standalone cloud testing environment on Dec 24-25. Google reports no sign of model tampering, insider involvement, or access to customer or training data, and says it has blocked access and is working with law enforcement.
+   Why it matters: model-weight/code theft from non-production environments is now a confirmed attack path; audit credential scope on your own test and eval environments.
+   https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
 
-2. *OpenSSH 10.7 released with many security fixes*
-   It fixes a remotely exploitable client-side use-after-free in `ssh -O proxy` multiplexing when connecting to a hostile server. It also fixes Kerberos ticket-substitution and verification issues in sshd, several host-key check bypasses (`@revoked`, `CheckHostIP`), and an RSA/SHA-1 bypass of `PubkeyAcceptedAlgorithms`. `ssh-keygen` now defaults to ECDSA P-384, and post-quantum hybrid signatures are preferred by default.
-   Why it matters: upgrade soon if you use ControlMaster proxy mode or Kerberos. Check for breakage first: old ControlPath sockets won't match, and a failing `KnownHostsCommand` is now fatal.
-   https://www.openssh.org/releasenotes.html
+2. *First MD5+SHA-1 and MD5+SHA-0 collisions published (self-reported)*
+   Extends the existing SHAttered PDFs to also collide under MD5 in under 20s on 16 cores; 1,024-way MD5+SHA-0 multicollision in the repo. Not independently reviewed yet.
+   Why it matters: concatenated-hash combiners (e.g. MD5||SHA-1 as in TLS 1.0/1.1) no longer give the assumed collision resistance. Live TLS sessions are not directly at risk (nonces, deprecated protocol), but any legacy dual-hash integrity check is.
+   https://github.com/kpdyer/dualcoll
 
-*Also worth a glance:* Mistral AI reportedly disclosed a breach and asked Vibe Sandbox users to rotate credentials (from the [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) headline only; the page returned 403, so details are unverified) · Linux man-pages are no longer maintained due to lack of funding (per an [LWN mailing-list post](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) that was not readable, so this is unverified)
+3. *Sony PlayStation privacy policy now allows AI training on personal data, no opt-out*
+   Policy v10 took effect Sep 29 but emails only went out in late December. Covers voice/text chat, support call recordings, and gameplay recordings; continued use counts as consent.
+   Why it matters: EU/UK users may have grounds to challenge the delayed notice; no dedicated AI opt-out exists.
+   https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html
 
-_Thin day: two items cleared the bar._
+*Also worth a glance:* HN reports Anthropic removed a Claude "umber finch" device-scanner module (unverified, Verge fetch blocked): https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner · SBCL 2.7.0 released: https://sbcl.org/news.html#2.7.0
