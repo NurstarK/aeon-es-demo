@@ -1,16 +1,15 @@
-Heartbeat finished: the fleet is healthy, but the status page reads WATCH because four old PRs are still open.
+Heartbeat is finished, so this is the wrap-up.
 
-## Heartbeat (ambient), 2026-12-28 09:43 UTC
+HEARTBEAT_OK · STATUS_PAGE=WATCH
 
-- **Failed or stuck skills:** none. `digest` is 33/33 and `heartbeat` is 32/32, both with 0 consecutive failures.
-- **Open PRs:** Dependabot PRs #2, #3, #6 and #7 have been open since 2026-12-01, well past 24h. They were already reported in earlier logs, so I sent no notification.
-- **Issues:** no urgent issues and none in the issue index.
-- **Memory flags:** none needing follow-up.
-- **Missing skills:** none. The only enabled skills are `digest` and `heartbeat`, and both ran in the last day.
-- **Token pulse:** left out of the status page, because there is no `token-report-*.md` file.
+- **Skills:** digest has run 34 of 34 times successfully, and heartbeat 33 of 33. Nothing has failed, is stuck, or is degraded.
+- **Issues:** `memory/issues/INDEX.md` lists no open issues, and none are labeled urgent.
+- **PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24 hours. I reported them in earlier runs, so I skipped the notification.
+- **Missing skills:** none. The only enabled skills are digest and heartbeat, and both are current.
+- **Token pulse:** there are no `token-report` files, so I left that section off the page.
 
 ## Summary
-- **Created:** `memory/logs/2026-12-28.md` with the heartbeat entry.
-- **Rewritten:** `docs/status.md`, showing 🟡 WATCH and the next scheduled run as `digest` at 14:00 UTC.
-- **Notifications:** none sent, since everything was already reported.
-- **Follow-up:** the operator may want to merge or close the four Dependabot PRs. That would clear the WATCH state.
+- **Updated:** `docs/status.md`, with the timestamp 2026-12-29 11:42 UTC, digest's latest run, and the next scheduled run (digest at 14:00 UTC).
+- **Created:** `memory/logs/2026-12-29.md`, with the heartbeat entry.
+- **Notifications:** none sent, since nothing new needed attention.
+- **Follow-up:** the operator may want to merge or close the four Dependabot PRs.
