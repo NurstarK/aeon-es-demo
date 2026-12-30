@@ -1,17 +1,13 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-29T19:54:33Z",
-  "quality_score": 3,
-  "assessment": "Substantive, well-structured digest with sourced items and why-it-matters notes, but the claims are not verifiable from the output alone, the one unconfirmed item is honestly hedged, and there is no confirmation that the digest was sent.",
-  "flags": [],
+  "last_analyzed": "2026-12-30T16:32:15Z",
+  "quality_score": 2,
+  "assessment": "Well-structured and honest about unfetched secondary items, but the lead item's CVE ID, commit hash, distro matrix, and wakefield.co source are specific claims with no fetched evidence in the run, so they cannot be verified and cap the score at 2.",
+  "flags": [
+    "unverifiable_claim"
+  ],
   "avg_score": 3.1,
   "history": [
-    {
-      "date": "2026-12-01",
-      "score": 2,
-      "ts": "2026-12-01T03:11:33Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-01",
       "score": 3,
@@ -184,6 +180,12 @@
       "date": "2026-12-29",
       "score": 3,
       "ts": "2026-12-29T19:54:33Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-30",
+      "score": 2,
+      "ts": "2026-12-30T16:32:15Z",
       "harness": "claude"
     }
   ]

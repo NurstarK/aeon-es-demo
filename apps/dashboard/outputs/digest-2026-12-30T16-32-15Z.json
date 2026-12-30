@@ -1,0 +1,161 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-30"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "item1_heading",
+        "item1_badges",
+        "item1_p1",
+        "item1_p2",
+        "item1_p3",
+        "item1_why",
+        "item1_link",
+        "sep2",
+        "also_label",
+        "also_unverified",
+        "spain_link",
+        "ca_link",
+        "sep3",
+        "thin_news"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: A 26-year-old glibc bug gives local root on most mainstream Linux distros; the fix has been out since Dec 8. Quiet day otherwise.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item1_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "1. glibc local root via OUTPUT_CHARSET (CVE-2026-136270)",
+        "level": "h3"
+      }
+    },
+    "item1_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_cve",
+        "badge_local_root"
+      ]
+    },
+    "badge_cve": {
+      "type": "Badge",
+      "props": {
+        "text": "CVE-2026-136270",
+        "variant": "destructive"
+      }
+    },
+    "badge_local_root": {
+      "type": "Badge",
+      "props": {
+        "text": "Local root",
+        "variant": "outline"
+      }
+    },
+    "item1_p1": {
+      "type": "Text",
+      "props": {
+        "text": "Researchers show an unprivileged user can get a root shell through `su` and other setuid binaries. The UTF-7 converter fails to null-terminate output, which leads to a format-string flaw.",
+        "variant": "body"
+      }
+    },
+    "item1_p2": {
+      "type": "Text",
+      "props": {
+        "text": "Debian 11-13, Ubuntu 20.04-26.04 desktop, RHEL 8/9, Fedora 45, Amazon Linux 2023, Arch and openSUSE 15.6 were tested as exploitable.",
+        "variant": "body"
+      }
+    },
+    "item1_p3": {
+      "type": "Text",
+      "props": {
+        "text": "It needs at least one language's translations installed. Alpine/musl, most containers and server images without language packs are not affected. No exploit code is published.",
+        "variant": "body"
+      }
+    },
+    "item1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: upstream fixed it on Dec 8 (commit 360590d3), so the action today is to update glibc on multi-user Linux hosts and workstations.",
+        "variant": "body"
+      }
+    },
+    "item1_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "glibc local privilege escalation",
+        "href": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "source": "wakefield.co"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "also_label": {
+      "type": "Text",
+      "props": {
+        "text": "Also worth a glance (unverified, primary not fetched):",
+        "variant": "lead"
+      }
+    },
+    "also_unverified": {
+      "type": "Alert",
+      "props": {
+        "title": "Unverified items",
+        "message": "Primary sources were not fetched; fetch was blocked for both links below.",
+        "type": "info"
+      }
+    },
+    "spain_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Spain arrests a man suspected of an AI-powered cyberattack on its traffic authority",
+        "href": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+        "source": "Reuters (fetch blocked)"
+      }
+    },
+    "ca_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "California to give customers a right to speak to a human",
+        "href": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+        "source": "WaPo (fetch blocked)"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "thin_news": {
+      "type": "Text",
+      "props": {
+        "text": "Thin news day: one verified item cleared the bar. The Google Gemini exfiltration story, still at the top of HN, was covered yesterday.",
+        "variant": "muted"
+      }
+    }
+  }
+}
