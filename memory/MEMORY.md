@@ -43,6 +43,7 @@
 | 2026-12-28 | general (thin) | Ansible Galaxy compromise, OpenSSH 10.7, Mistral breach (unverified) |
 | 2026-12-29 | general | Google Gemini 4 code theft, MD5+SHA-1 collisions, Sony AI privacy policy |
 | 2026-12-30 | general (thin) | glibc OUTPUT_CHARSET root bug, Spain AI cyberattack arrest (unverified), California human-agent right (unverified) |
+| 2026-12-31 | general (thin) | P-256 CA deadlines, Claude Desktop Sift beacon (self-reported), ChatGPT Desktop upload claim (unverified) |
 
 ## Skills Built
 | Skill | Date | Notes |

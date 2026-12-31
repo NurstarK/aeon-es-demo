@@ -1,0 +1,160 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2026-12-31"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "i1h",
+        "i1body",
+        "i1why",
+        "i1link",
+        "sep2",
+        "i2h",
+        "i2body",
+        "i2alert",
+        "i2why",
+        "i2link",
+        "sep3",
+        "alsoh",
+        "also1text",
+        "also1link",
+        "also2text",
+        "also2link"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Quiet New Year's Eve; the one dated action is P-256 CA deprecation, and Claude Desktop telemetry drew scrutiny. Thin day.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "i1h": {
+      "type": "Heading",
+      "props": {
+        "text": "1. P-256 CA certs: AWS ACM rejects renewals Jan 6, browsers Mar 15",
+        "level": "h3"
+      }
+    },
+    "i1body": {
+      "type": "Text",
+      "props": {
+        "text": "Feisty Duck's newsletter lists the cutoffs: Chrome/Edge/Firefox/Apple reject chains with any P-256 CA key from Mar 15, 2027, Windows rejects P-256 roots Feb 23, and NIST plus five agencies named DSA, deprecated DH groups and pairing-based crypto as vulnerable on Dec 30. Let's Encrypt plans 64-day certs in Feb.",
+        "variant": "body"
+      }
+    },
+    "i1why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: ACME automation that still requests P-256 chains breaks in six days on AWS ACM. Check your chain and move to P-384 with X25519MLKEM768 first in TLS key exchange.",
+        "variant": "muted"
+      }
+    },
+    "i1link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "P-256 CA certs: AWS ACM rejects renewals Jan 6, browsers Mar 15",
+        "href": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+        "source": "Feisty Duck"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "i2h": {
+      "type": "Heading",
+      "props": {
+        "text": "2. Claude Desktop (macOS) reportedly sends chat titles to Sift via CNAME-cloaked host",
+        "level": "h3"
+      }
+    },
+    "i2body": {
+      "type": "Text",
+      "props": {
+        "text": "A researcher's repo with raw Chromium cache files says `s-cdn.anthropic.com` forwards to Sift's `hexagon-cdn.com`. The beacon carries plaintext chat titles, a chat URL with account UUID and about 75 device fingerprint parameters. Message bodies are not in it. Tom's Hardware covers it, claiming no enterprise exemption. Anthropic lists Sift as a fraud-detection subprocessor.",
+        "variant": "body"
+      }
+    },
+    "i2alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Unverified",
+        "message": "No vendor response found, and the evidence is self-reported (captures dated Sep and Nov).",
+        "type": "warning"
+      }
+    },
+    "i2why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: Chat titles can hold sensitive content, so enterprise users should review the subprocessor terms. You can check your own cache at `~/Library/Application Support/Claude/Cache/Cache_Data`.",
+        "variant": "muted"
+      }
+    },
+    "i2link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Claude Desktop chat-title beacon evidence",
+        "href": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "source": "GitHub: DavidBellamy/claude-sift-beacon-evidence"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "alsoh": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      }
+    },
+    "also1text": {
+      "type": "Text",
+      "props": {
+        "text": "ChatGPT Desktop allegedly uploads local code with training/analytics off (mooth.ai, 403 on fetch, unverified).",
+        "variant": "body"
+      }
+    },
+    "also1link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ChatGPT Desktop privacy switch bypass",
+        "href": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "source": "mooth.ai"
+      }
+    },
+    "also2text": {
+      "type": "Text",
+      "props": {
+        "text": "ARTEX, an AI-driven attack tool, with ATT&CK-mapped defenses (single-source page, updated today).",
+        "variant": "body"
+      }
+    },
+    "also2link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ARTEX: ATT&CK-mapped defenses",
+        "href": "https://stopartex.com/ttps",
+        "source": "stopartex.com"
+      }
+    }
+  }
+}

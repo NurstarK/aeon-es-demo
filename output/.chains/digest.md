@@ -1,12 +1,15 @@
-*Digest - 2026-12-30*
+*Digest - 2026-12-31*
 
-_TL;DR: A 26-year-old glibc bug gives local root on most mainstream Linux distros; the fix has been out since Dec 8. Quiet day otherwise._
+_TL;DR: Quiet New Year's Eve; the one dated action is P-256 CA deprecation, and Claude Desktop telemetry drew scrutiny. Thin day._
 
-1. *glibc local root via OUTPUT_CHARSET (CVE-2026-136270)*
-   Researchers show an unprivileged user can get a root shell through `su` and other setuid binaries. The UTF-7 converter fails to null-terminate output, which leads to a format-string flaw. Debian 11-13, Ubuntu 20.04-26.04 desktop, RHEL 8/9, Fedora 45, Amazon Linux 2023, Arch and openSUSE 15.6 were tested as exploitable. It needs at least one language's translations installed. Alpine/musl, most containers and server images without language packs are not affected. No exploit code is published.
-   Why it matters: upstream fixed it on Dec 8 (commit 360590d3), so the action today is to update glibc on multi-user Linux hosts and workstations.
-   https://wakefield.co/research/glibc-local-privilege-escalation
+1. *P-256 CA certs: AWS ACM rejects renewals Jan 6, browsers Mar 15*
+   Feisty Duck's newsletter lists the cutoffs: Chrome/Edge/Firefox/Apple reject chains with any P-256 CA key from Mar 15, 2027, Windows rejects P-256 roots Feb 23, and NIST plus five agencies named DSA, deprecated DH groups and pairing-based crypto as vulnerable on Dec 30. Let's Encrypt plans 64-day certs in Feb.
+   Why it matters: ACME automation that still requests P-256 chains breaks in six days on AWS ACM. Check your chain and move to P-384 with X25519MLKEM768 first in TLS key exchange.
+   https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256
 
-*Also worth a glance (unverified, primary not fetched):* Spain arrests a man suspected of an AI-powered cyberattack on its traffic authority (Reuters, fetch blocked) https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/ · California to give customers a right to speak to a human (WaPo, fetch blocked) https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/
+2. *Claude Desktop (macOS) reportedly sends chat titles to Sift via CNAME-cloaked host*
+   A researcher's repo with raw Chromium cache files says `s-cdn.anthropic.com` forwards to Sift's `hexagon-cdn.com`. The beacon carries plaintext chat titles, a chat URL with account UUID and about 75 device fingerprint parameters. Message bodies are not in it. Tom's Hardware covers it, claiming no enterprise exemption. Anthropic lists Sift as a fraud-detection subprocessor. No vendor response found, and the evidence is self-reported (captures dated Sep and Nov).
+   Why it matters: Chat titles can hold sensitive content, so enterprise users should review the subprocessor terms. You can check your own cache at `~/Library/Application Support/Claude/Cache/Cache_Data`.
+   https://github.com/DavidBellamy/claude-sift-beacon-evidence
 
-_Thin news day: one verified item cleared the bar. The Google Gemini exfiltration story, still at the top of HN, was covered yesterday._
+*Also worth a glance:* ChatGPT Desktop allegedly uploads local code with training/analytics off (mooth.ai, 403 on fetch, unverified) https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass · ARTEX, an AI-driven attack tool, with ATT&CK-mapped defenses (single-source page, updated today) https://stopartex.com/ttps
