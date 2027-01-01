@@ -1,0 +1,269 @@
+{
+  "root": "digest_card",
+  "state": {},
+  "elements": {
+    "digest_card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2027-01-01"
+      },
+      "children": [
+        "tldr",
+        "sep_1",
+        "h_item1",
+        "item1_body",
+        "item1_why",
+        "item1_link",
+        "sep_2",
+        "h_item2",
+        "item2_body",
+        "grid_item2",
+        "item2_why",
+        "item2_link",
+        "sep_3",
+        "h_item3",
+        "item3_body",
+        "grid_item3",
+        "prog_river",
+        "prog_deepseek",
+        "item3_why",
+        "item3_link",
+        "sep_4",
+        "h_also",
+        "also_text",
+        "also_link"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: Codex Desktop reportedly uploaded raw Git diffs despite analytics being off, 37signals exposed 75,868 accounts via a key left in public code, and a 2.66T open-weight model shipped.",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h_item1": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Codex Desktop sends raw Git diffs to analytics even when disabled",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "item1_body": {
+      "type": "Text",
+      "props": {
+        "text": "A user's tests on Dec 30 (Desktop 26.1218.102019) showed `codex_turn_diff_event` POSTs to chatgpt.com with analytics off, including credential-shaped strings verbatim. A commenter reports the behavior dates to the June 2026 release and quotes an OpenAI Codex team member saying it was a bug, now disabled server-side. No official statement on the issue page, and no evidence of a credential actually leaking.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "item1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: if you used Codex Desktop with secrets in uncommitted files, consider rotating them.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "item1_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Codex Desktop sends raw Git diffs to analytics even when disabled",
+        "href": "https://github.com/openai/codex/issues/71902",
+        "source": "github.com/openai/codex #71902"
+      },
+      "children": []
+    },
+    "sep_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h_item2": {
+      "type": "Heading",
+      "props": {
+        "text": "2. 37signals: billing key hardcoded in public code exposed 75,868 accounts",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "item2_body": {
+      "type": "Text",
+      "props": {
+        "text": "On Dec 30 an outsider used an internal key, published in code over a year ago, to read billing records for about two hours (11:02-13:14 UTC). Exposed: names, emails, plans, and for some accounts billing addresses and card brand/last four. No passwords or full card numbers. Two notes contained bank account numbers.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "grid_item2": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat_accounts",
+        "stat_window"
+      ]
+    },
+    "stat_accounts": {
+      "type": "Stat",
+      "props": {
+        "label": "Accounts exposed",
+        "value": "75,868"
+      },
+      "children": []
+    },
+    "stat_window": {
+      "type": "Stat",
+      "props": {
+        "label": "Access window (UTC)",
+        "value": "11:02-13:14 (about 2 hours)"
+      },
+      "children": []
+    },
+    "item2_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: a reminder to scan old public repos for shared dev/prod keys. 37signals logs only cover about a month, so earlier use can't be ruled out.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "item2_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "37signals: billing key hardcoded in public code exposed 75,868 accounts",
+        "href": "https://37signals.com/notice/2026-12-30/post-mortem",
+        "source": "37signals.com"
+      },
+      "children": []
+    },
+    "sep_3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h_item3": {
+      "type": "Heading",
+      "props": {
+        "text": "3. River-1-Base: 2.66T-parameter open-weight MoE, 52.8B active",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "item3_body": {
+      "type": "Text",
+      "props": {
+        "text": "Released Dec 31 with a 1M-token context and a license allowing commercial use, fine-tuning and distillation (derivatives must include \"River\" in the name). The company reports it beating DeepSeek-V4-Pro-Base on SWE-bench Verified Func (59.9% vs 44.4%) and MATH. Figures are self-reported base-model numbers.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "grid_item3": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat_params",
+        "stat_active"
+      ]
+    },
+    "stat_params": {
+      "type": "Stat",
+      "props": {
+        "label": "Total parameters",
+        "value": "2.66T"
+      },
+      "children": []
+    },
+    "stat_active": {
+      "type": "Stat",
+      "props": {
+        "label": "Active parameters (MoE)",
+        "value": "52.8B"
+      },
+      "children": []
+    },
+    "prog_river": {
+      "type": "Progress",
+      "props": {
+        "value": 59.9,
+        "max": 100,
+        "label": "River-1-Base: SWE-bench Verified Func (self-reported)"
+      },
+      "children": []
+    },
+    "prog_deepseek": {
+      "type": "Progress",
+      "props": {
+        "value": 44.4,
+        "max": 100,
+        "label": "DeepSeek-V4-Pro-Base: SWE-bench Verified Func"
+      },
+      "children": []
+    },
+    "item3_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: a new candidate base for fine-tuning and distillation, pending independent evals.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "item3_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "River-1-Base: 2.66T-parameter open-weight MoE, 52.8B active",
+        "href": "https://river.ai/river-1-base",
+        "source": "river.ai"
+      },
+      "children": []
+    },
+    "sep_4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h_also": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "also_text": {
+      "type": "Text",
+      "props": {
+        "text": "A toy \"Kids Toys Smartphone\" (PH05) on Amazon ships firmware with a dormant check-in/SMS-command program; the author says it likely can't reach a network and its purpose is unproven.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "also_link": {
+      "type": "Link",
+      "props": {
+        "label": "Read the blog post",
+        "href": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+      },
+      "children": []
+    }
+  }
+}

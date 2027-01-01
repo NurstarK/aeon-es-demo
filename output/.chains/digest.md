@@ -1,15 +1,20 @@
-*Digest - 2026-12-31*
+*Digest - 2027-01-01*
 
-_TL;DR: Quiet New Year's Eve; the one dated action is P-256 CA deprecation, and Claude Desktop telemetry drew scrutiny. Thin day._
+_TL;DR: Codex Desktop reportedly uploaded raw Git diffs despite analytics being off, 37signals exposed 75,868 accounts via a key left in public code, and a 2.66T open-weight model shipped._
 
-1. *P-256 CA certs: AWS ACM rejects renewals Jan 6, browsers Mar 15*
-   Feisty Duck's newsletter lists the cutoffs: Chrome/Edge/Firefox/Apple reject chains with any P-256 CA key from Mar 15, 2027, Windows rejects P-256 roots Feb 23, and NIST plus five agencies named DSA, deprecated DH groups and pairing-based crypto as vulnerable on Dec 30. Let's Encrypt plans 64-day certs in Feb.
-   Why it matters: ACME automation that still requests P-256 chains breaks in six days on AWS ACM. Check your chain and move to P-384 with X25519MLKEM768 first in TLS key exchange.
-   https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256
+1. *Codex Desktop sends raw Git diffs to analytics even when disabled*
+   A user's tests on Dec 30 (Desktop 26.1218.102019) showed `codex_turn_diff_event` POSTs to chatgpt.com with analytics off, including credential-shaped strings verbatim. A commenter reports the behavior dates to the June 2026 release and quotes an OpenAI Codex team member saying it was a bug, now disabled server-side. No official statement on the issue page, and no evidence of a credential actually leaking.
+   Why it matters: if you used Codex Desktop with secrets in uncommitted files, consider rotating them.
+   https://github.com/openai/codex/issues/71902
 
-2. *Claude Desktop (macOS) reportedly sends chat titles to Sift via CNAME-cloaked host*
-   A researcher's repo with raw Chromium cache files says `s-cdn.anthropic.com` forwards to Sift's `hexagon-cdn.com`. The beacon carries plaintext chat titles, a chat URL with account UUID and about 75 device fingerprint parameters. Message bodies are not in it. Tom's Hardware covers it, claiming no enterprise exemption. Anthropic lists Sift as a fraud-detection subprocessor. No vendor response found, and the evidence is self-reported (captures dated Sep and Nov).
-   Why it matters: Chat titles can hold sensitive content, so enterprise users should review the subprocessor terms. You can check your own cache at `~/Library/Application Support/Claude/Cache/Cache_Data`.
-   https://github.com/DavidBellamy/claude-sift-beacon-evidence
+2. *37signals: billing key hardcoded in public code exposed 75,868 accounts*
+   On Dec 30 an outsider used an internal key, published in code over a year ago, to read billing records for about two hours (11:02-13:14 UTC). Exposed: names, emails, plans, and for some accounts billing addresses and card brand/last four. No passwords or full card numbers. Two notes contained bank account numbers.
+   Why it matters: a reminder to scan old public repos for shared dev/prod keys. 37signals logs only cover about a month, so earlier use can't be ruled out.
+   https://37signals.com/notice/2026-12-30/post-mortem
 
-*Also worth a glance:* ChatGPT Desktop allegedly uploads local code with training/analytics off (mooth.ai, 403 on fetch, unverified) https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass · ARTEX, an AI-driven attack tool, with ATT&CK-mapped defenses (single-source page, updated today) https://stopartex.com/ttps
+3. *River-1-Base: 2.66T-parameter open-weight MoE, 52.8B active*
+   Released Dec 31 with a 1M-token context and a license allowing commercial use, fine-tuning and distillation (derivatives must include "River" in the name). The company reports it beating DeepSeek-V4-Pro-Base on SWE-bench Verified Func (59.9% vs 44.4%) and MATH. Figures are self-reported base-model numbers.
+   Why it matters: a new candidate base for fine-tuning and distillation, pending independent evals.
+   https://river.ai/river-1-base
+
+*Also worth a glance:* A toy "Kids Toys Smartphone" (PH05) on Amazon ships firmware with a dormant check-in/SMS-command program; the author says it likely can't reach a network and its purpose is unproven (https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)

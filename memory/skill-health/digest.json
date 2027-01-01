@@ -1,17 +1,11 @@
 {
   "skill": "digest",
-  "last_analyzed": "2026-12-31T18:42:01Z",
-  "quality_score": 4,
-  "assessment": "Substantive, well-structured digest with per-item sources and actionable 'why it matters' lines; it honestly marks unverified and single-source items, though its specific dates and figures cannot be checked from the output alone.",
+  "last_analyzed": "2027-01-01T15:48:35Z",
+  "quality_score": 3,
+  "assessment": "Complete, well-structured digest with linked sources and appropriate hedging ('reportedly', 'self-reported'), but the specific figures, dates, and quotes could not be verified against the linked sources in this review, so it stays at adequate.",
   "flags": [],
-  "avg_score": 3.13,
+  "avg_score": 3.1,
   "history": [
-    {
-      "date": "2026-12-02",
-      "score": 4,
-      "ts": "2026-12-02T16:47:49Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-03",
       "score": 4,
@@ -184,6 +178,12 @@
       "date": "2026-12-31",
       "score": 4,
       "ts": "2026-12-31T18:42:01Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2027-01-01",
+      "score": 3,
+      "ts": "2027-01-01T15:48:35Z",
       "harness": "claude"
     }
   ]

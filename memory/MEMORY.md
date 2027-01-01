@@ -44,6 +44,7 @@
 | 2026-12-29 | general | Google Gemini 4 code theft, MD5+SHA-1 collisions, Sony AI privacy policy |
 | 2026-12-30 | general (thin) | glibc OUTPUT_CHARSET root bug, Spain AI cyberattack arrest (unverified), California human-agent right (unverified) |
 | 2026-12-31 | general (thin) | P-256 CA deadlines, Claude Desktop Sift beacon (self-reported), ChatGPT Desktop upload claim (unverified) |
+| 2027-01-01 | general | Codex Desktop diff analytics, 37signals key exposure, River-1-Base open weights |
 
 ## Skills Built
 | Skill | Date | Notes |
