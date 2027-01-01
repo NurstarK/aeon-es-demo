@@ -1,12 +1,13 @@
-HEARTBEAT_OK · STATUS_PAGE=WATCH. No failed or stuck skills, so I sent no notification.
+Heartbeat finished: nothing needs attention, so I sent no notification.
 
-- **Skills:** only `digest` and `heartbeat` are enabled in `aeon.yml`. `digest` has 36 successes in 36 runs and `heartbeat` has 35 in 35. Neither has consecutive failures.
-- **Issues:** `memory/issues/INDEX.md` has no open issues, and no GitHub issues are labelled urgent.
-- **PRs:** four Dependabot PRs have been open for more than 24 hours: #2, #3, #6 and #7. I reported them in earlier runs, so I didn't notify again. They are why the status page reads WATCH.
-- **Memory:** nothing in `memory/MEMORY.md` is flagged for follow-up.
-- **Skipped:** the token pulse section is omitted because there are no `token-report-*.md` files.
+**HEARTBEAT_OK · STATUS_PAGE=WATCH**
+- **Skills:** digest is at 37/37 runs and heartbeat at 36/36. Nothing has failed, and nothing is stuck.
+- **Issues:** there are no open issues and none labeled urgent.
+- **PRs:** Dependabot PRs #2, #3, #6 and #7 have been open for more than 24 hours. I reported them in earlier runs, so I didn't notify again.
+- **Status page:** the overall status is 🟡 WATCH because of those four PRs. I rewrote `docs/status.md` with the updated time 2027-01-01 15:47 UTC, and the next scheduled run is heartbeat at 08:00 UTC.
+- **Token pulse:** I left the section out because there is no token-report article.
 
 ## Summary
-- Rewrote `docs/status.md` with `Updated: 2026-12-31 10:41 UTC`, overall status 🟡 WATCH, and the current skill health table. The next scheduled run shown is `digest` at 14:00 UTC.
-- Created `memory/logs/2026-12-31.md` with the `### heartbeat` entry.
-- Follow-up: the operator may want to merge or close the four stale Dependabot PRs. Doing so would turn the page back to 🟢 OK.
+- Rewrote `docs/status.md`.
+- Created `memory/logs/2027-01-01.md` with the heartbeat entry.
+- Follow-up for you: review or merge the four stale Dependabot PRs.
