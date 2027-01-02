@@ -1,20 +1,19 @@
-*Digest - 2027-01-01*
+*Digest - 2027-01-02*
 
-_TL;DR: Codex Desktop reportedly uploaded raw Git diffs despite analytics being off, 37signals exposed 75,868 accounts via a key left in public code, and a 2.66T open-weight model shipped._
+_TL;DR: A Vim modeline bug gives command execution from a crafted text file, France's ID agency was breached a second time this year, and Anthropic has apologized for sharing Claude chat and location data._
 
-1. *Codex Desktop sends raw Git diffs to analytics even when disabled*
-   A user's tests on Dec 30 (Desktop 26.1218.102019) showed `codex_turn_diff_event` POSTs to chatgpt.com with analytics off, including credential-shaped strings verbatim. A commenter reports the behavior dates to the June 2026 release and quotes an OpenAI Codex team member saying it was a bug, now disabled server-side. No official statement on the issue page, and no evidence of a credential actually leaking.
-   Why it matters: if you used Codex Desktop with secrets in uncommitted files, consider rotating them.
-   https://github.com/openai/codex/issues/71902
+1. *Vim < 9.2.1608: opening a crafted file can run OS commands (CVE-2026-160591)*
+   A modeline can set terminal key codes, which turn the terminal's own replies (such as the cursor position report) into keypresses that run commands. It needs terminal Vim on a Unix-like system with `modeline` enabled. CVSS v4 is 8.5, and the advisory was published Dec 27.
+   Why it matters: `set nomodeline` does not cover every path, according to the advisory as quoted in HN comments, so update to 9.2.1608 or later.
+   https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh
 
-2. *37signals: billing key hardcoded in public code exposed 75,868 accounts*
-   On Dec 30 an outsider used an internal key, published in code over a year ago, to read billing records for about two hours (11:02-13:14 UTC). Exposed: names, emails, plans, and for some accounts billing addresses and card brand/last four. No passwords or full card numbers. Two notes contained bank account numbers.
-   Why it matters: a reminder to scan old public repos for shared dev/prod keys. 37signals logs only cover about a month, so earlier use can't be ruled out.
-   https://37signals.com/notice/2026-12-30/post-mortem
+2. *France Titres (ANTS) breached again, Dec 31*
+   The agency for ID cards, passports and driving licences took its online services down. A hacker calling themselves OxRuby claims 5.4M civil records, about 5M driver's licence applications and 70K ID and passport copies. Le Monde saw a sample with real ID photos. The interior minister first said nothing was exfiltrated, then the ministry said personal data appeared compromised.
+   Why it matters: the breach lands while France pushes ID-based age checks for social media.
+   https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks
 
-3. *River-1-Base: 2.66T-parameter open-weight MoE, 52.8B active*
-   Released Dec 31 with a 1M-token context and a license allowing commercial use, fine-tuning and distillation (derivatives must include "River" in the name). The company reports it beating DeepSeek-V4-Pro-Base on SWE-bench Verified Func (59.9% vs 44.4%) and MATH. Figures are self-reported base-model numbers.
-   Why it matters: a new candidate base for fine-tuning and distillation, pending independent evals.
-   https://river.ai/river-1-base
+3. *Anthropic apologizes for sharing Claude chat and location data*
+   Bloomberg reports the apology. I could not read the article, so what was shared and with whom is unconfirmed. HN commenters (unverified) mention a class action in N.D. Cal. and a Dutch regulator complaint.
+   https://news.ycombinator.com/item?id=51160796
 
-*Also worth a glance:* A toy "Kids Toys Smartphone" (PH05) on Amazon ships firmware with a dormant check-in/SMS-command program; the author says it likely can't reach a network and its purpose is unproven (https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+*Also worth a glance:* Grok terms of use claim an irrevocable right to reproduce and redistribute user work (437 pts, not read) https://news.ycombinator.com/item?id=51152617 · Microsoft TRELLIS.3 (870 pts) https://microsoft.github.io

@@ -1,0 +1,268 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Digest - 2027-01-02"
+      },
+      "children": [
+        "tldr",
+        "sep1",
+        "item1",
+        "sep2",
+        "item2",
+        "sep3",
+        "item3",
+        "sep4",
+        "glance"
+      ]
+    },
+    "tldr": {
+      "type": "Text",
+      "props": {
+        "text": "TL;DR: A Vim modeline bug gives command execution from a crafted text file, France's ID agency was breached a second time this year, and Anthropic has apologized for sharing Claude chat and location data.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i1_h",
+        "i1_desc",
+        "i1_stat",
+        "i1_why",
+        "i1_link"
+      ]
+    },
+    "i1_h": {
+      "type": "Heading",
+      "props": {
+        "text": "1. Vim < 9.2.1608: opening a crafted file can run OS commands (CVE-2026-160591)",
+        "level": "h2"
+      }
+    },
+    "i1_desc": {
+      "type": "Text",
+      "props": {
+        "text": "A modeline can set terminal key codes, which turn the terminal's own replies (such as the cursor position report) into keypresses that run commands. It needs terminal Vim on a Unix-like system with `modeline` enabled. The advisory was published Dec 27.",
+        "variant": "body"
+      }
+    },
+    "i1_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS v4",
+        "value": "8.5"
+      }
+    },
+    "i1_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: `set nomodeline` does not cover every path, according to the advisory as quoted in HN comments, so update to 9.2.1608 or later.",
+        "variant": "body"
+      }
+    },
+    "i1_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Vim security advisory GHSA-f7c2-f595-5frh",
+        "href": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+        "source": "github.com"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i2_h",
+        "i2_desc",
+        "i2_grid",
+        "i2_press",
+        "i2_why",
+        "i2_link"
+      ]
+    },
+    "i2_h": {
+      "type": "Heading",
+      "props": {
+        "text": "2. France Titres (ANTS) breached again, Dec 31",
+        "level": "h2"
+      }
+    },
+    "i2_desc": {
+      "type": "Text",
+      "props": {
+        "text": "The agency for ID cards, passports and driving licences took its online services down. A hacker calling themselves OxRuby claims 5.4M civil records, about 5M driver's licence applications and 70K ID and passport copies.",
+        "variant": "body"
+      }
+    },
+    "i2_grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "s_civil",
+        "s_licence",
+        "s_copies"
+      ]
+    },
+    "s_civil": {
+      "type": "Stat",
+      "props": {
+        "label": "Civil records (claimed)",
+        "value": "5.4M"
+      }
+    },
+    "s_licence": {
+      "type": "Stat",
+      "props": {
+        "label": "Driver's licence applications (claimed)",
+        "value": "~5M"
+      }
+    },
+    "s_copies": {
+      "type": "Stat",
+      "props": {
+        "label": "ID and passport copies (claimed)",
+        "value": "70K"
+      }
+    },
+    "i2_press": {
+      "type": "Text",
+      "props": {
+        "text": "Le Monde saw a sample with real ID photos. The interior minister first said nothing was exfiltrated, then the ministry said personal data appeared compromised.",
+        "variant": "body"
+      }
+    },
+    "i2_why": {
+      "type": "Text",
+      "props": {
+        "text": "Why it matters: the breach lands while France pushes ID-based age checks for social media.",
+        "variant": "body"
+      }
+    },
+    "i2_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "France ANTS ID agency hacked again",
+        "href": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+        "source": "reclaimthenet.org"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "i3_h",
+        "i3_text",
+        "i3_alert",
+        "i3_link"
+      ]
+    },
+    "i3_h": {
+      "type": "Heading",
+      "props": {
+        "text": "3. Anthropic apologizes for sharing Claude chat and location data",
+        "level": "h2"
+      }
+    },
+    "i3_text": {
+      "type": "Text",
+      "props": {
+        "text": "Bloomberg reports the apology. I could not read the article, so what was shared and with whom is unconfirmed.",
+        "variant": "body"
+      }
+    },
+    "i3_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Unverified",
+        "message": "HN commenters (unverified) mention a class action in N.D. Cal. and a Dutch regulator complaint.",
+        "type": "warning"
+      }
+    },
+    "i3_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Anthropic apologizes for sharing Claude chat and location data (HN discussion)",
+        "href": "https://news.ycombinator.com/item?id=51160796",
+        "source": "news.ycombinator.com"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "glance": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "glance_h",
+        "glance_grok",
+        "glance_trellis"
+      ]
+    },
+    "glance_h": {
+      "type": "Heading",
+      "props": {
+        "text": "Also worth a glance",
+        "level": "h3"
+      }
+    },
+    "glance_grok": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Grok terms of use claim an irrevocable right to reproduce and redistribute user work (not read)",
+        "href": "https://news.ycombinator.com/item?id=51152617",
+        "source": "news.ycombinator.com",
+        "score": "437 pts"
+      }
+    },
+    "glance_trellis": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Microsoft TRELLIS.3",
+        "href": "https://microsoft.github.io",
+        "source": "microsoft.github.io",
+        "score": "870 pts"
+      }
+    }
+  }
+}
