@@ -1,9 +1,9 @@
 {
   "digest": {
-    "last_status": "dispatched",
-    "last_success": "2027-01-01T15:48:54Z",
-    "total_runs": 38,
-    "total_successes": 38,
+    "last_status": "success",
+    "last_success": "2027-01-02T17:07:16Z",
+    "total_runs": 39,
+    "total_successes": 39,
     "total_failures": 0,
     "consecutive_failures": 0,
     "success_rate": 1,
